@@ -1,0 +1,44 @@
+#briefLayer{position:fixed;inset:0;z-index:9999;background:#d6e0e7;overflow:auto}
+#briefTools{position:sticky;top:0;left:0;background:#102b41;color:white;display:flex;align-items:center;justify-content:center;gap:12px;padding:12px;flex-wrap:wrap;z-index:4}
+#briefTools button{color:#133347}#briefTools .primary{color:white;background:#087a71}
+#briefTools label{color:white;display:flex;gap:6px;align-items:center}
+#briefTools input{width:auto}
+#briefTools span{font-size:12px}
+.sheet{width:210mm;height:296.5mm;background:white;color:#142f45;margin:20px auto;padding:12mm 14mm 10mm;position:relative;box-shadow:0 4px 22px #122e4230;overflow-wrap:anywhere;font:13px/1.47 'Segoe UI','Nirmala UI',sans-serif;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sheetBody{height:244mm;display:flex;flex-direction:column;gap:11px}
+.sheetBody>*{flex:none;min-width:0}
+.sheetHead,.sheetEnd,.brRow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sheetHead{height:14mm;border-top:4px solid #0e776d;margin-bottom:5mm}
+.sheetHead b{font-size:17px;letter-spacing:2px}.sheetHead span,.sheetEnd{font-size:11px;color:#4c667b}
+.sheetEnd{position:absolute;bottom:9mm;left:14mm;right:14mm;border-top:1px solid #cddbe0;padding-top:9px}
+.sheet .heroB{padding:22px 24px;background:#132f46;color:white;border-radius:11px}
+.sheet .heroB b,.sheet .overB{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#097468;font-weight:700}
+.sheet .heroB b{color:#85e8d8}
+.sheet .heroB strong{display:block;font-size:29px;line-height:1.22;margin:7px 0 10px}
+.sheet .brH{font-size:20px;font-weight:700;letter-spacing:-.3px;margin:2px 0 6px;line-height:1.3}
+.sheet .brSub{color:#51697b;font-size:12px;margin:3px 0}
+.sheet .brCard{border:1px solid #d5e1e7;border-radius:9px;padding:13px 16px}
+.sheet .brQuote{margin:9px 0;padding:9px 13px;background:#f0f6f8;border-left:3px solid #407893;white-space:normal;font-size:14px}
+.sheet .brGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sheet .brGrid div{border-radius:9px;background:#eaf5f2;color:#13665e;padding:10px 16px;font-size:12px;font-weight:600}
+.sheet .brGrid b{display:block;font-size:24px}
+.sheet .brWarn{color:#814316;background:#fff3df;border-left:3px solid #cb8338;padding:10px 14px}
+.sheet .brTag{color:#09695f;font-size:12px;font-weight:700}
+.sheet .brMap{display:grid;grid-template-columns:1.38fr 1fr;gap:16px;align-items:center}
+.sheet .brMap svg{width:100%;background:#f0f6f8;border-radius:8px}
+.sheet .brLine{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:8px 0;border-top:1px solid #dbe5eb}
+.sheet .brLine span{color:#087568;font-weight:700}
+.sheet .brLine b{font-size:14px}
+.sheet .node{background:#f5f9fa;border-radius:8px;padding:0}
+.sheet .node svg{width:100%;min-width:0;height:232px}
+.sheet .legend{font-size:11px;margin:5px 0}
+.sheet .brFields{display:grid;grid-template-columns:1fr 1fr;gap:5px 14px;margin-top:6px}
+.sheet .brFields div{border-top:1px solid #dfe7ed;padding-top:5px}
+@page{size:A4;margin:0}
+@media print{
+ body.brPrinting>*:not(#briefLayer),#briefTools{display:none!important}
+ body.brPrinting{margin:0!important;padding:0!important;display:block!important;background:white!important;overflow:visible!important}
+ #briefLayer{position:static;display:block;background:white;overflow:visible}
+ .sheet{box-shadow:none;margin:0;break-after:page;break-inside:avoid}
+ .sheet:last-child{break-after:auto}
+}

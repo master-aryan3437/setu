@@ -1,0 +1,98 @@
+{
+  "person": {
+    "fit_rows": 1335,
+    "fit_pairs": 834991,
+    "fit_candidates": 52251,
+    "positives": 704,
+    "calibration_rows": 340,
+    "thresholds": {
+      "standard": 0.6225954294204712,
+      "sensitive": 0.36305245757102966,
+      "intermediate": 0.5139421224594116
+    },
+    "validation": {
+      "standard": {
+        "pairs": 108847,
+        "tp": 208,
+        "fp": 9,
+        "fn": 52,
+        "precision": 0.9585253456221198,
+        "recall": 0.8,
+        "f1": 0.8721174004192872
+      },
+      "sensitive": {
+        "pairs": 108847,
+        "tp": 227,
+        "fp": 33,
+        "fn": 33,
+        "precision": 0.8730769230769231,
+        "recall": 0.8730769230769231,
+        "f1": 0.8730769230769231
+      },
+      "intermediate": {
+        "pairs": 108847,
+        "tp": 214,
+        "fp": 13,
+        "fn": 46,
+        "precision": 0.9427312775330396,
+        "recall": 0.823076923076923,
+        "f1": 0.8788501026694046
+      }
+    },
+    "average_precision": 0.9340102764104135,
+    "brier": 0.0004456700698938221
+  },
+  "incident": {
+    "fit_rows": 1335,
+    "fit_pairs": 834991,
+    "fit_candidates": 20571,
+    "positives": 968,
+    "calibration_rows": 340,
+    "thresholds": {
+      "standard": 0.44249099493026733,
+      "sensitive": 0.19493013620376587,
+      "intermediate": 0.3511485755443573,
+      "priority": 0.52679044008255
+    },
+    "validation": {
+      "standard": {
+        "pairs": 108847,
+        "tp": 273,
+        "fp": 68,
+        "fn": 74,
+        "precision": 0.8005865102639296,
+        "recall": 0.7867435158501441,
+        "f1": 0.7936046511627907
+      },
+      "sensitive": {
+        "pairs": 108847,
+        "tp": 302,
+        "fp": 144,
+        "fn": 45,
+        "precision": 0.6771300448430493,
+        "recall": 0.8703170028818443,
+        "f1": 0.7616645649432535
+      },
+      "intermediate": {
+        "pairs": 108847,
+        "tp": 285,
+        "fp": 90,
+        "fn": 62,
+        "precision": 0.76,
+        "recall": 0.8213256484149856,
+        "f1": 0.7894736842105263
+      },
+      "priority": {
+        "pairs": 108847,
+        "tp": 264,
+        "fp": 58,
+        "fn": 83,
+        "precision": 0.8198757763975155,
+        "recall": 0.760806916426513,
+        "f1": 0.7892376681614349
+      }
+    },
+    "average_precision": 0.8730714244377115,
+    "brier": 0.0009556433069519699
+  }
+}

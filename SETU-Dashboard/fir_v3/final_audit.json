@@ -1,0 +1,1720 @@
+[
+ {
+  "text": "The missing person is Rita Rao, aged 28. Her cousin spoke to us. Amar Shah arranged the job at the warehouse.",
+  "lang": "en",
+  "group": "positive",
+  "gold": [
+   [
+    "Rita Rao",
+    "age",
+    "28"
+   ],
+   [
+    "Rita Rao",
+    "recruiter",
+    "Amar Shah"
+   ]
+  ],
+  "v2": {
+   "subject": "Rita Rao",
+   "age": "28"
+  },
+  "v3": {
+   "subject": "Rita Rao",
+   "recruiter": "Amar Shah",
+   "age": "28"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 22,
+    "end": 30,
+    "value": "Rita Rao",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9998
+   },
+   {
+    "start": 37,
+    "end": 39,
+    "role": "age",
+    "kind": "age",
+    "value": "28",
+    "score": 0.9905,
+    "line": 1
+   },
+   {
+    "start": 65,
+    "end": 74,
+    "value": "Amar Shah",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9789
+   }
+  ]
+ },
+ {
+  "text": "Family members are searching for Samir Pal, age 36. The recruitment was handled by Venu Kumar.",
+  "lang": "en",
+  "group": "positive",
+  "gold": [
+   [
+    "Samir Pal",
+    "age",
+    "36"
+   ],
+   [
+    "Samir Pal",
+    "recruiter",
+    "Venu Kumar"
+   ]
+  ],
+  "v2": {
+   "subject": "Samir Pal",
+   "age": "36",
+   "recruiter": "Venu Kumar"
+  },
+  "v3": {
+   "subject": "Samir Pal",
+   "recruiter": "Venu Kumar",
+   "age": "36"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 33,
+    "end": 42,
+    "value": "Samir Pal",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9997
+   },
+   {
+    "start": 48,
+    "end": 50,
+    "role": "age",
+    "kind": "age",
+    "value": "36",
+    "score": 0.9984,
+    "line": 1
+   },
+   {
+    "start": 83,
+    "end": 93,
+    "value": "Venu Kumar",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.5302
+   }
+  ]
+ },
+ {
+  "text": "Rohan Jagtap is missing, aged 40. He was put on the factory payroll by Tanvi Rane.",
+  "lang": "en",
+  "group": "positive",
+  "gold": [
+   [
+    "Rohan Jagtap",
+    "age",
+    "40"
+   ],
+   [
+    "Rohan Jagtap",
+    "recruiter",
+    "Tanvi Rane"
+   ]
+  ],
+  "v2": {
+   "subject": "Rohan Jagtap",
+   "age": "40"
+  },
+  "v3": {
+   "subject": "Rohan Jagtap",
+   "age": "40"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 0,
+    "end": 12,
+    "value": "Rohan Jagtap",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.85
+   },
+   {
+    "start": 30,
+    "end": 32,
+    "role": "age",
+    "kind": "age",
+    "value": "40",
+    "score": 0.9981,
+    "line": 1
+   }
+  ]
+ },
+ {
+  "text": "Worker Asha Malik, aged 29, is missing. Ramesh Das did not recruit her despite an earlier claim.",
+  "lang": "en",
+  "group": "negative",
+  "gold": [
+   [
+    "Asha Malik",
+    "age",
+    "29"
+   ]
+  ],
+  "v2": {
+   "subject": "Asha Malik",
+   "age": "29"
+  },
+  "v3": {
+   "subject": "Asha Malik",
+   "age": "29"
+  },
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld."
+  ],
+  "entities": [
+   {
+    "start": 7,
+    "end": 17,
+    "value": "Asha Malik",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 1.0
+   },
+   {
+    "start": 24,
+    "end": 26,
+    "role": "age",
+    "kind": "age",
+    "value": "29",
+    "score": 0.9941,
+    "line": 1
+   },
+   {
+    "start": 40,
+    "end": 50,
+    "value": "Ramesh Das",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9997
+   }
+  ]
+ },
+ {
+  "text": "Missing worker Kabir Seth is 24 years old. It remains unclear whether agent Vivek Soni offered the job.",
+  "lang": "en",
+  "group": "negative",
+  "gold": [
+   [
+    "Kabir Seth",
+    "age",
+    "24"
+   ]
+  ],
+  "v2": {
+   "subject": "Kabir Seth",
+   "age": "24",
+   "recruiter": "Vivek Soni"
+  },
+  "v3": {
+   "subject": "Kabir Seth",
+   "age": "24"
+  },
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld."
+  ],
+  "entities": [
+   {
+    "start": 15,
+    "end": 25,
+    "value": "Kabir Seth",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9189
+   },
+   {
+    "start": 29,
+    "end": 31,
+    "role": "age",
+    "kind": "age",
+    "value": "24",
+    "score": 0.9994,
+    "line": 1
+   },
+   {
+    "start": 76,
+    "end": 86,
+    "value": "Vivek Soni",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9133
+   }
+  ]
+ },
+ {
+  "text": "The victim Jay Shah was aged 26. Contractor Raj Mane was a witness to the journey.",
+  "lang": "en",
+  "group": "negative",
+  "gold": [
+   [
+    "Jay Shah",
+    "age",
+    "26"
+   ]
+  ],
+  "v2": {
+   "subject": "Jay Shah",
+   "age": "26"
+  },
+  "v3": {
+   "subject": "Jay Shah",
+   "age": "26"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 11,
+    "end": 19,
+    "value": "Jay Shah",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9982
+   },
+   {
+    "start": 29,
+    "end": 31,
+    "role": "age",
+    "kind": "age",
+    "value": "26",
+    "score": 0.8952,
+    "line": 1
+   },
+   {
+    "start": 44,
+    "end": 52,
+    "value": "Raj Mane",
+    "role": "witness",
+    "kind": "person",
+    "line": 1,
+    "score": 0.7649
+   }
+  ]
+ },
+ {
+  "text": "Shivani Rao lodged a complaint. Contractor Anand Pal hired workers. Their names were absent from the record.",
+  "lang": "en",
+  "group": "negative",
+  "gold": [],
+  "v2": {},
+  "v3": {},
+  "notes": [
+   "One unambiguous subject is required. Review separate excerpts before linking."
+  ],
+  "entities": [
+   {
+    "start": 0,
+    "end": 11,
+    "value": "Shivani Rao",
+    "role": "informant",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9889
+   },
+   {
+    "start": 43,
+    "end": 52,
+    "value": "Anand Pal",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9999
+   }
+  ]
+ },
+ {
+  "text": "The missing person Jaya Roy is 33 years old. Deepa Seth recruited her, according to a rumour.",
+  "lang": "en",
+  "group": "negative",
+  "gold": [
+   [
+    "Jaya Roy",
+    "age",
+    "33"
+   ]
+  ],
+  "v2": {
+   "subject": "Jaya Roy",
+   "age": "33"
+  },
+  "v3": {
+   "subject": "Jaya Roy",
+   "age": "33"
+  },
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld."
+  ],
+  "entities": [
+   {
+    "start": 19,
+    "end": 27,
+    "value": "Jaya Roy",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 1.0
+   },
+   {
+    "start": 31,
+    "end": 33,
+    "role": "age",
+    "kind": "age",
+    "value": "33",
+    "score": 1.0,
+    "line": 1
+   },
+   {
+    "start": 45,
+    "end": 55,
+    "value": "Deepa Seth",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.7449
+   }
+  ]
+ },
+ {
+  "text": "Missing worker Meena Shah, age 27. Ram Ghosh gave her a job. Missing worker Anita Pal, age 31. Manu Shah recruited her.",
+  "lang": "en",
+  "group": "multiple",
+  "gold": [
+   [
+    "Meena Shah",
+    "age",
+    "27"
+   ],
+   [
+    "Meena Shah",
+    "recruiter",
+    "Ram Ghosh"
+   ],
+   [
+    "Anita Pal",
+    "age",
+    "31"
+   ],
+   [
+    "Anita Pal",
+    "recruiter",
+    "Manu Shah"
+   ]
+  ],
+  "v2": {},
+  "v3": {},
+  "notes": [
+   "One unambiguous subject is required. Review separate excerpts before linking."
+  ],
+  "entities": [
+   {
+    "start": 15,
+    "end": 25,
+    "value": "Meena Shah",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9999
+   },
+   {
+    "start": 31,
+    "end": 33,
+    "role": "age",
+    "kind": "age",
+    "value": "27",
+    "score": 0.8928,
+    "line": 1
+   },
+   {
+    "start": 35,
+    "end": 44,
+    "value": "Ram Ghosh",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9862
+   },
+   {
+    "start": 76,
+    "end": 85,
+    "value": "Anita Pal",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9955
+   },
+   {
+    "start": 91,
+    "end": 93,
+    "role": "age",
+    "kind": "age",
+    "value": "31",
+    "score": 0.7132,
+    "line": 1
+   },
+   {
+    "start": 95,
+    "end": 104,
+    "value": "Manu Shah",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9824
+   }
+  ]
+ },
+ {
+  "text": "The missing person Rajani Sane is aged 34. The contractor was Jayesh Pa1.",
+  "lang": "en",
+  "group": "ocr",
+  "gold": [
+   [
+    "Rajani Sane",
+    "age",
+    "34"
+   ],
+   [
+    "Rajani Sane",
+    "recruiter",
+    "Jayesh Pal"
+   ]
+  ],
+  "v2": {
+   "subject": "Rajani Sane",
+   "age": "34",
+   "recruiter": "Jayesh Pa1"
+  },
+  "v3": {
+   "subject": "Rajani Sane",
+   "age": "34"
+  },
+  "notes": [
+   "Could not verify a complete name in a relevant sentence."
+  ],
+  "entities": [
+   {
+    "start": 19,
+    "end": 30,
+    "value": "Rajani Sane",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9999
+   },
+   {
+    "start": 39,
+    "end": 41,
+    "role": "age",
+    "kind": "age",
+    "value": "34",
+    "score": 0.9977,
+    "line": 1
+   }
+  ]
+ },
+ {
+  "text": "हरवलेल्या रचना गायकवाड यांचे वय ३१ आहे. शरद जोशी यांनी त्यांना दुकानात काम दिले.",
+  "lang": "mr",
+  "group": "positive",
+  "gold": [
+   [
+    "रचना गायकवाड",
+    "age",
+    "31"
+   ],
+   [
+    "रचना गायकवाड",
+    "recruiter",
+    "शरद जोशी"
+   ]
+  ],
+  "v2": {
+   "subject": "रचना गायकवाड"
+  },
+  "v3": {
+   "subject": "रचना गायकवाड",
+   "recruiter": "शरद जोशी"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 10,
+    "end": 22,
+    "value": "रचना गायकवाड",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9994
+   },
+   {
+    "start": 32,
+    "end": 34,
+    "role": "age",
+    "kind": "age",
+    "value": "३१",
+    "score": 0.9944,
+    "line": 1
+   },
+   {
+    "start": 40,
+    "end": 48,
+    "value": "शरद जोशी",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9995
+   }
+  ]
+ },
+ {
+  "text": "दत्तात्रय काळे वय ४० बेपत्ता आहेत. नंदा पाटील यांनी कामासाठी भरती केली. चालक मनोज कदम होता.",
+  "lang": "mr",
+  "group": "positive",
+  "gold": [
+   [
+    "दत्तात्रय काळे",
+    "age",
+    "40"
+   ],
+   [
+    "दत्तात्रय काळे",
+    "recruiter",
+    "नंदा पाटील"
+   ]
+  ],
+  "v2": {
+   "subject": "दत्तात्रय काळे",
+   "age": "40",
+   "recruiter": "मनोज कदम"
+  },
+  "v3": {
+   "subject": "दत्तात्रय काळे",
+   "recruiter": "नंदा पाटील",
+   "age": "40"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 0,
+    "end": 14,
+    "value": "दत्तात्रय काळे",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.6676
+   },
+   {
+    "start": 18,
+    "end": 20,
+    "role": "age",
+    "kind": "age",
+    "value": "४०",
+    "score": 1.0,
+    "line": 1
+   },
+   {
+    "start": 35,
+    "end": 45,
+    "value": "नंदा पाटील",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.8356
+   },
+   {
+    "start": 77,
+    "end": 85,
+    "value": "मनोज कदम",
+    "role": "witness",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9999
+   }
+  ]
+ },
+ {
+  "text": "राणी भोसले या २८ वर्षांच्या कामगाराचा शोध चालू आहे. सचिन शिंदे यांनी त्यांना कारखान्यात रुजू केले.",
+  "lang": "mr",
+  "group": "positive",
+  "gold": [
+   [
+    "राणी भोसले",
+    "age",
+    "28"
+   ],
+   [
+    "राणी भोसले",
+    "recruiter",
+    "सचिन शिंदे"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "राणी भोसले"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 0,
+    "end": 10,
+    "value": "राणी भोसले",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.8362
+   },
+   {
+    "start": 14,
+    "end": 16,
+    "role": "age",
+    "kind": "age",
+    "value": "२८",
+    "score": 0.9992,
+    "line": 1
+   }
+  ]
+ },
+ {
+  "text": "बेपत्ता व्यक्ती शैला जाधव वय ३७. मुकादम योगेश शाह यांनी त्यांना कामावर घेतले नव्हते.",
+  "lang": "mr",
+  "group": "negative",
+  "gold": [
+   [
+    "शैला जाधव",
+    "age",
+    "37"
+   ]
+  ],
+  "v2": {
+   "subject": "शैला जाधव",
+   "age": "37",
+   "recruiter": "योगेश शाह"
+  },
+  "v3": {
+   "subject": "शैला जाधव",
+   "age": "37"
+  },
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld."
+  ],
+  "entities": [
+   {
+    "start": 16,
+    "end": 25,
+    "value": "शैला जाधव",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9724
+   },
+   {
+    "start": 29,
+    "end": 31,
+    "role": "age",
+    "kind": "age",
+    "value": "३७",
+    "score": 0.9846,
+    "line": 1
+   },
+   {
+    "start": 40,
+    "end": 49,
+    "value": "योगेश शाह",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9213
+   }
+  ]
+ },
+ {
+  "text": "कैलास माने वय २९ सापडले. सुरेश शहा यांनी भरती केली असावी असे वाटते.",
+  "lang": "mr",
+  "group": "negative",
+  "gold": [
+   [
+    "कैलास माने",
+    "age",
+    "29"
+   ]
+  ],
+  "v2": {
+   "subject": "कैलास माने"
+  },
+  "v3": {
+   "subject": "कैलास माने",
+   "recruiter": "सुरेश शहा"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 0,
+    "end": 10,
+    "value": "कैलास माने",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.25
+   },
+   {
+    "start": 14,
+    "end": 16,
+    "role": "age",
+    "kind": "age",
+    "value": "२९",
+    "score": 0.9888,
+    "line": 1
+   },
+   {
+    "start": 25,
+    "end": 34,
+    "value": "सुरेश शहा",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.7501
+   }
+  ]
+ },
+ {
+  "text": "लीला काळे वय ४२ हरवल्या आहेत. कंत्राटदार मयूर कदम हा साक्षीदार आहे.",
+  "lang": "mr",
+  "group": "negative",
+  "gold": [
+   [
+    "लीला काळे",
+    "age",
+    "42"
+   ]
+  ],
+  "v2": {
+   "subject": "लीला काळे",
+   "age": "42"
+  },
+  "v3": {
+   "subject": "लीला काळे",
+   "age": "42"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 0,
+    "end": 9,
+    "value": "लीला काळे",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.3065
+   },
+   {
+    "start": 13,
+    "end": 15,
+    "role": "age",
+    "kind": "age",
+    "value": "४२",
+    "score": 0.9982,
+    "line": 1
+   },
+   {
+    "start": 41,
+    "end": 49,
+    "value": "मयूर कदम",
+    "role": "witness",
+    "kind": "person",
+    "line": 1,
+    "score": 0.7481
+   }
+  ]
+ },
+ {
+  "text": "माधुरी जोशी यांनी तक्रार दिली. मुकादम विकास पवार यांनी मजूर घेतले पण त्यांची नावे उपलब्ध नाहीत.",
+  "lang": "mr",
+  "group": "negative",
+  "gold": [],
+  "v2": {},
+  "v3": {},
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld.",
+   "One unambiguous subject is required. Review separate excerpts before linking."
+  ],
+  "entities": [
+   {
+    "start": 0,
+    "end": 11,
+    "value": "माधुरी जोशी",
+    "role": "informant",
+    "kind": "person",
+    "line": 1,
+    "score": 0.4058
+   },
+   {
+    "start": 38,
+    "end": 48,
+    "value": "विकास पवार",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9675
+   }
+  ]
+ },
+ {
+  "text": "सचिन राणे वय ३४ हरवले. विनय शहा वय २७ बेपत्ता आहेत. दोघांचा शोध चालू आहे.",
+  "lang": "mr",
+  "group": "multiple",
+  "gold": [
+   [
+    "सचिन राणे",
+    "age",
+    "34"
+   ],
+   [
+    "विनय शहा",
+    "age",
+    "27"
+   ]
+  ],
+  "v2": {},
+  "v3": {},
+  "notes": [
+   "Could not verify a complete name in a relevant sentence.",
+   "One unambiguous subject is required. Review separate excerpts before linking."
+  ],
+  "entities": [
+   {
+    "start": 0,
+    "end": 9,
+    "value": "सचिन राणे",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.6904
+   },
+   {
+    "start": 13,
+    "end": 15,
+    "role": "age",
+    "kind": "age",
+    "value": "३४",
+    "score": 0.996,
+    "line": 1
+   },
+   {
+    "start": 23,
+    "end": 31,
+    "value": "विनय शहा",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9777
+   },
+   {
+    "start": 35,
+    "end": 37,
+    "role": "age",
+    "kind": "age",
+    "value": "२७",
+    "score": 0.9999,
+    "line": 1
+   }
+  ]
+ },
+ {
+  "text": "बेपत्ता व्यक्ती सागर कदम वय २९. मुकादम राजन पाटी७ यांनी भरती केली.",
+  "lang": "mr",
+  "group": "ocr",
+  "gold": [
+   [
+    "सागर कदम",
+    "age",
+    "29"
+   ],
+   [
+    "सागर कदम",
+    "recruiter",
+    "राजन पाटील"
+   ]
+  ],
+  "v2": {
+   "subject": "सागर कदम",
+   "age": "29",
+   "recruiter": "राजन पाटी7"
+  },
+  "v3": {
+   "subject": "सागर कदम",
+   "age": "29"
+  },
+  "notes": [
+   "Could not verify a complete name in a relevant sentence."
+  ],
+  "entities": [
+   {
+    "start": 16,
+    "end": 24,
+    "value": "सागर कदम",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9999
+   },
+   {
+    "start": 28,
+    "end": 30,
+    "role": "age",
+    "kind": "age",
+    "value": "२९",
+    "score": 0.9974,
+    "line": 1
+   }
+  ]
+ },
+ {
+  "text": "लापता पिंकी गुप्ता की आयु २३ वर्ष है। किरण चौधरी ने काम दिलाया। राकेश राव ने गवाही दी।",
+  "lang": "hi",
+  "group": "positive",
+  "gold": [
+   [
+    "पिंकी गुप्ता",
+    "age",
+    "23"
+   ],
+   [
+    "पिंकी गुप्ता",
+    "recruiter",
+    "किरण चौधरी"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "पिंकी गुप्ता",
+   "recruiter": "किरण चौधरी"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 6,
+    "end": 18,
+    "value": "पिंकी गुप्ता",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9905
+   },
+   {
+    "start": 26,
+    "end": 28,
+    "role": "age",
+    "kind": "age",
+    "value": "२३",
+    "score": 0.9999,
+    "line": 1
+   },
+   {
+    "start": 38,
+    "end": 48,
+    "value": "किरण चौधरी",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9474
+   },
+   {
+    "start": 64,
+    "end": 73,
+    "value": "राकेश राव",
+    "role": "witness",
+    "kind": "person",
+    "line": 1,
+    "score": 0.7912
+   }
+  ]
+ },
+ {
+  "text": "परिवार सुमित शाह की तलाश कर रहा है। उम्र ३५ वर्ष है। नवीन जैन ने उसे काम पर रखा था।",
+  "lang": "hi",
+  "group": "positive",
+  "gold": [
+   [
+    "सुमित शाह",
+    "age",
+    "35"
+   ],
+   [
+    "सुमित शाह",
+    "recruiter",
+    "नवीन जैन"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "सुमित शाह",
+   "recruiter": "नवीन जैन"
+  },
+  "notes": [
+   "Could not verify a complete name in a relevant sentence."
+  ],
+  "entities": [
+   {
+    "start": 7,
+    "end": 16,
+    "value": "सुमित शाह",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9983
+   },
+   {
+    "start": 41,
+    "end": 43,
+    "role": "age",
+    "kind": "age",
+    "value": "३५",
+    "score": 0.9999,
+    "line": 1
+   },
+   {
+    "start": 53,
+    "end": 61,
+    "value": "नवीन जैन",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9539
+   }
+  ]
+ },
+ {
+  "text": "रेखा पटेल उम्र २९ लापता है। उसे फैक्ट्री में लगाने वाली अनीता वर्मा थी।",
+  "lang": "hi",
+  "group": "positive",
+  "gold": [
+   [
+    "रेखा पटेल",
+    "age",
+    "29"
+   ],
+   [
+    "रेखा पटेल",
+    "recruiter",
+    "अनीता वर्मा"
+   ]
+  ],
+  "v2": {
+   "subject": "रेखा पटेल",
+   "age": "29",
+   "recruiter": "अनीता वर्मा"
+  },
+  "v3": {
+   "subject": "रेखा पटेल",
+   "age": "29"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 0,
+    "end": 9,
+    "value": "रेखा पटेल",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9638
+   },
+   {
+    "start": 15,
+    "end": 17,
+    "role": "age",
+    "kind": "age",
+    "value": "२९",
+    "score": 0.9998,
+    "line": 1
+   }
+  ]
+ },
+ {
+  "text": "लापता व्यक्ति मोहन पाल उम्र ४१ साल। नौकरी देने वाले रतन सिंह नहीं थे।",
+  "lang": "hi",
+  "group": "negative",
+  "gold": [
+   [
+    "मोहन पाल",
+    "age",
+    "41"
+   ]
+  ],
+  "v2": {
+   "subject": "मोहन पाल",
+   "age": "41"
+  },
+  "v3": {
+   "subject": "मोहन पाल",
+   "age": "41"
+  },
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld."
+  ],
+  "entities": [
+   {
+    "start": 14,
+    "end": 22,
+    "value": "मोहन पाल",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9996
+   },
+   {
+    "start": 28,
+    "end": 30,
+    "role": "age",
+    "kind": "age",
+    "value": "४१",
+    "score": 0.9983,
+    "line": 1
+   },
+   {
+    "start": 52,
+    "end": 60,
+    "value": "रतन सिंह",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9999
+   }
+  ]
+ },
+ {
+  "text": "गुमशुदा दीपक दास की उम्र २६ साल है। हो सकता है कि राजीव शाह ने भर्ती की हो।",
+  "lang": "hi",
+  "group": "negative",
+  "gold": [
+   [
+    "दीपक दास",
+    "age",
+    "26"
+   ]
+  ],
+  "v2": {
+   "subject": "दीपक दास"
+  },
+  "v3": {
+   "subject": "दीपक दास"
+  },
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld."
+  ],
+  "entities": [
+   {
+    "start": 8,
+    "end": 16,
+    "value": "दीपक दास",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 1.0
+   },
+   {
+    "start": 25,
+    "end": 27,
+    "role": "age",
+    "kind": "age",
+    "value": "२६",
+    "score": 1.0,
+    "line": 1
+   },
+   {
+    "start": 50,
+    "end": 59,
+    "value": "राजीव शाह",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9998
+   }
+  ]
+ },
+ {
+  "text": "मजदूर रीना चौहान उम्र ३६ है। ठेकेदार जयेश जोशी का नाम गवाह के रूप में आया।",
+  "lang": "hi",
+  "group": "negative",
+  "gold": [
+   [
+    "रीना चौहान",
+    "age",
+    "36"
+   ]
+  ],
+  "v2": {
+   "subject": "रीना चौहान",
+   "age": "36"
+  },
+  "v3": {
+   "subject": "रीना चौहान",
+   "age": "36"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 6,
+    "end": 16,
+    "value": "रीना चौहान",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9999
+   },
+   {
+    "start": 22,
+    "end": 24,
+    "role": "age",
+    "kind": "age",
+    "value": "३६",
+    "score": 0.9998,
+    "line": 1
+   },
+   {
+    "start": 37,
+    "end": 46,
+    "value": "जयेश जोशी",
+    "role": "witness",
+    "kind": "person",
+    "line": 1,
+    "score": 0.7501
+   }
+  ]
+ },
+ {
+  "text": "संदेश देने वाले का नाम आशीष पाल था। महेश शर्मा ने मजदूरों को नौकरी दी। मजदूरों का नाम मालूम नहीं है।",
+  "lang": "hi",
+  "group": "negative",
+  "gold": [],
+  "v2": {},
+  "v3": {},
+  "notes": [
+   "One unambiguous subject is required. Review separate excerpts before linking."
+  ],
+  "entities": [
+   {
+    "start": 36,
+    "end": 46,
+    "value": "महेश शर्मा",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9999
+   }
+  ]
+ },
+ {
+  "text": "लापता व्यक्ति दिव्या सिंह उम्र २१। ठेकेदार राम शर्१मा ने नौकरी दिलाई।",
+  "lang": "hi",
+  "group": "ocr",
+  "gold": [
+   [
+    "दिव्या सिंह",
+    "age",
+    "21"
+   ],
+   [
+    "दिव्या सिंह",
+    "recruiter",
+    "राम शर्मा"
+   ]
+  ],
+  "v2": {
+   "subject": "दिव्या सिंह"
+  },
+  "v3": {
+   "subject": "दिव्या सिंह"
+  },
+  "notes": [
+   "Could not verify a complete name in a relevant sentence."
+  ],
+  "entities": [
+   {
+    "start": 14,
+    "end": 25,
+    "value": "दिव्या सिंह",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9983
+   },
+   {
+    "start": 31,
+    "end": 33,
+    "role": "age",
+    "kind": "age",
+    "value": "२१",
+    "score": 0.8315,
+    "line": 1
+   }
+  ]
+ },
+ {
+  "text": "Rashmi Sane vay 32 haravli aahe. Kunal Jadhav yanni kaam dile hote.",
+  "lang": "mr-Latn",
+  "group": "positive",
+  "gold": [
+   [
+    "Rashmi Sane",
+    "age",
+    "32"
+   ],
+   [
+    "Rashmi Sane",
+    "recruiter",
+    "Kunal Jadhav"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "Rashmi Sane",
+   "recruiter": "Kunal Jadhav"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 0,
+    "end": 11,
+    "value": "Rashmi Sane",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   },
+   {
+    "start": 33,
+    "end": 45,
+    "value": "Kunal Jadhav",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   }
+  ]
+ },
+ {
+  "text": "Bepatta manus Dinesh Raut vay 27. Mukadam Sumit Bhat yanni tyala kaamavar ghetle.",
+  "lang": "mr-Latn",
+  "group": "positive",
+  "gold": [
+   [
+    "Dinesh Raut",
+    "age",
+    "27"
+   ],
+   [
+    "Dinesh Raut",
+    "recruiter",
+    "Sumit Bhat"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "Dinesh Raut",
+   "recruiter": "Sumit Bhat"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 14,
+    "end": 25,
+    "value": "Dinesh Raut",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   },
+   {
+    "start": 42,
+    "end": 52,
+    "value": "Sumit Bhat",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   }
+  ]
+ },
+ {
+  "text": "Devika Soni vay 38 bepatta aahe. Arun Naik ne bharti keli navhti.",
+  "lang": "mr-Latn",
+  "group": "negative",
+  "gold": [
+   [
+    "Devika Soni",
+    "age",
+    "38"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "Devika Soni"
+  },
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld."
+  ],
+  "entities": [
+   {
+    "start": 0,
+    "end": 11,
+    "value": "Devika Soni",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   },
+   {
+    "start": 33,
+    "end": 42,
+    "value": "Arun Naik",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.7977
+   }
+  ]
+ },
+ {
+  "text": "Bepatta mahila Uma Mane vay 29. Mukadam Lalit Shah yanni nokri dili ka he mahit nahi.",
+  "lang": "mr-Latn",
+  "group": "negative",
+  "gold": [
+   [
+    "Uma Mane",
+    "age",
+    "29"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "Uma Mane"
+  },
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld."
+  ],
+  "entities": [
+   {
+    "start": 15,
+    "end": 23,
+    "value": "Uma Mane",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   },
+   {
+    "start": 40,
+    "end": 50,
+    "value": "Lalit Shah",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.9352
+   }
+  ]
+ },
+ {
+  "text": "Nitin Ghosh ki umar 30 saal hai. Pravin Rai ne naukri di thi.",
+  "lang": "hi-Latn",
+  "group": "positive",
+  "gold": [
+   [
+    "Nitin Ghosh",
+    "age",
+    "30"
+   ],
+   [
+    "Nitin Ghosh",
+    "recruiter",
+    "Pravin Rai"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "Nitin Ghosh",
+   "recruiter": "Pravin Rai"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 0,
+    "end": 11,
+    "value": "Nitin Ghosh",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   },
+   {
+    "start": 20,
+    "end": 22,
+    "role": "age",
+    "kind": "age",
+    "value": "30",
+    "score": 0.8892,
+    "line": 1
+   },
+   {
+    "start": 33,
+    "end": 43,
+    "value": "Pravin Rai",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   }
+  ]
+ },
+ {
+  "text": "Lapata ladki Sejal Roy umar 28. Thekedar Kamal Dube ne usko kaam diya tha.",
+  "lang": "hi-Latn",
+  "group": "positive",
+  "gold": [
+   [
+    "Sejal Roy",
+    "age",
+    "28"
+   ],
+   [
+    "Sejal Roy",
+    "recruiter",
+    "Kamal Dube"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "Sejal Roy",
+   "recruiter": "Kamal Dube"
+  },
+  "notes": [],
+  "entities": [
+   {
+    "start": 13,
+    "end": 22,
+    "value": "Sejal Roy",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   },
+   {
+    "start": 41,
+    "end": 51,
+    "value": "Kamal Dube",
+    "role": "recruiter",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   }
+  ]
+ },
+ {
+  "text": "Bina Sharma ki umar 42 saal hai. Rajesh Joshi ne bharti nahi ki.",
+  "lang": "hi-Latn",
+  "group": "negative",
+  "gold": [
+   [
+    "Bina Sharma",
+    "age",
+    "42"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "Bina Sharma"
+  },
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld."
+  ],
+  "entities": [
+   {
+    "start": 0,
+    "end": 11,
+    "value": "Bina Sharma",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   },
+   {
+    "start": 20,
+    "end": 22,
+    "role": "age",
+    "kind": "age",
+    "value": "42",
+    "score": 0.9939,
+    "line": 1
+   },
+   {
+    "start": 33,
+    "end": 45,
+    "value": "Rajesh Joshi",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.7935
+   }
+  ]
+ },
+ {
+  "text": "Lapata aadmi Arpit Jain umar 25. Sunil Das ne shayad job dilayi thi.",
+  "lang": "hi-Latn",
+  "group": "negative",
+  "gold": [
+   [
+    "Arpit Jain",
+    "age",
+    "25"
+   ]
+  ],
+  "v2": {},
+  "v3": {
+   "subject": "Arpit Jain"
+  },
+  "notes": [
+   "A negated or uncertain recruitment mention was withheld."
+  ],
+  "entities": [
+   {
+    "start": 13,
+    "end": 23,
+    "value": "Arpit Jain",
+    "role": "subject",
+    "kind": "person",
+    "line": 1,
+    "score": 0.65
+   },
+   {
+    "start": 33,
+    "end": 42,
+    "value": "Sunil Das",
+    "role": "excluded",
+    "kind": "person",
+    "line": 1,
+    "score": 0.7099
+   }
+  ]
+ }
+]

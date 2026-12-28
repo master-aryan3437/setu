@@ -1,0 +1,137 @@
+# Meaning-preserving orthographic and lexical alternatives in the evidence clause only.
+# Longer expressions go first. One randomly selected occurrence per matching pair.
+en|They would not let me|They refused to let me
+en|did not|didn't
+en|could not|couldn't
+en|I was not|I wasn't
+en|I have not|I haven't
+en|they would not|they wouldn't
+en|I was told|They told me
+en|on my first day|when I started
+en|was different from|didn't match
+en|the room|the lodging
+en|twelve|12 hours
+en|eight-hour|8-hour
+en|workplace|place of work
+en|to leave the site|to get out of the compound
+en|inside the room|in the room
+en|my shift|my working hours
+en|my salary|my pay
+en|Nobody|No one
+en|the premises|the grounds
+en|my village|my home village
+en|my family|my relatives
+en|other workers|other members of the crew
+en|the nearby village|the village nearby
+en|a concern|a complaint
+en|hurt me|harm me
+en|a dispute|an argument
+en|on purpose|deliberately
+en|the ground|the floor
+en|identity card|ID card
+en|my ID|my identity document
+en|my papers|my documents
+en|my original documents|my original papers
+en|my wages|my earnings
+en|part of|a portion of
+en|the pay|the wages
+en|overdue wages|outstanding pay
+en|a debt|money I owed
+en|a relative's loan|a family member's loan
+en|the advance|the advance payment
+en|quit|leave the job
+en|compelled|forced
+en|against my will|against my wishes
+en|on wet flooring|on the damp floor
+en|the rain|rain
+en|the day|the whole day
+en|drinking water|water to drink
+en|an argument|a disagreement
+en|calls from home|calls from my family
+en|my phone|my mobile
+en|my own mobile|my own phone
+en|contacting|getting in touch with
+en|the police|the local police
+en|a passerby|someone passing by
+en|worksite|job site
+en|medical care|medical attention
+mr|मला कोणीही|मला कुणीच
+mr|कोणी|कुणी
+mr|कोणालाही|कुणालाही
+mr|माझ्या इच्छेविरुद्ध|माझ्या मनाविरुद्ध
+mr|माझ्या घरच्यांना|माझ्या कुटुंबीयांना
+mr|घरच्यांना|कुटुंबीयांना
+mr|मला घरी|मला माझ्या घरी
+mr|जाऊ दिलं नाही|जाऊ दिलं नव्हतं
+mr|माझा फोन|माझा मोबाईल
+mr|अजूनही|अद्याप
+mr|अजून|अद्याप
+mr|परवानगी|अनुमती
+mr|जबरदस्तीने|बळजबरीने
+mr|ठरल्या दिवशी|ठरलेल्या दिवशी
+mr|दोन महिन्यांची|२ महिन्यांची
+mr|कागदपत्रं|कागदपत्रे
+mr|पडताळणी|तपासणी
+mr|माझा आक्षेप|माझा विरोध
+mr|कृपया|कृपा करून
+mr|कामावर|कामाच्या जागी
+mr|फाटकात|गेटवर
+mr|आवारातच|परिसरातच
+mr|संध्याकाळी|सायंकाळी
+mr|मित्राची|सोबत्याची
+mr|सगळ्या|सर्व
+mr|खोलीत|खोलीमध्ये
+mr|गावी|माझ्या गावी
+mr|तेव्हा|त्या वेळी
+mr|मारहाण झाली|मारहाण करण्यात आली
+mr|धमकी दिली|धमकी देण्यात आली
+mr|फक्त|केवळ
+mr|प्रवासाचा|येण्या-जाण्याचा
+mr|ऐन वेळी|शेवटच्या क्षणी
+mr|राहण्याच्या ठिकाणी|मुक्कामाच्या ठिकाणी
+mr|वाद झाला|भांडण झालं
+hi|मुझे घर|मुझे अपने घर
+hi|किसी ने नहीं|किसी ने भी नहीं
+hi|मेरे घरवालों|मेरे परिवार वालों
+hi|घरवालों|परिवार वालों
+hi|मजदूरी|मज़दूरी
+hi|कागज|कागज़
+hi|जानबूझकर|जान बूझकर
+hi|जबरन|जबरदस्ती
+hi|कर्ज|कर्ज़
+hi|मर्जी|मर्ज़ी
+hi|पेशगी|अग्रिम रकम
+hi|फोन|फ़ोन
+hi|संदेश|मैसेज
+hi|तनख्वाह|तनख़्वाह
+hi|एक और मौसम|एक और सीजन
+hi|काम पर|काम की जगह पर
+hi|दो महीने|२ महीने
+hi|इजाजत|इजाज़त
+hi|सफर|सफ़र
+hi|आवाज|आवाज़
+hi|अकेले में|एकांत में
+hi|बीमार होने पर|तबीयत खराब होने पर
+hi|पूरी मजदूरी|सारी मजदूरी
+hi|कृपया|मेहरबानी करके
+hi|विरोध|एतराज
+mr-Latn|Maza|Majha
+mr-Latn|Mazya|Majhya
+mr-Latn|nahi|nai
+mr-Latn|kuni|koni
+mr-Latn|mala|mla
+mr-Latn|ghari|ghri
+mr-Latn|kaam|kam
+mr-Latn|phone|fone
+mr-Latn|dila|dil
+mr-Latn|navhta|navhata
+hi-Latn|Mujhe|Muje
+hi-Latn|nahi|nhi
+hi-Latn|mein|me
+hi-Latn|kisi|kisee
+hi-Latn|kaam|kam
+hi-Latn|phone|fone
+hi-Latn|karne|krne
+hi-Latn|baad|bad
+hi-Latn|liye|lie
+hi-Latn|mujhe|muje

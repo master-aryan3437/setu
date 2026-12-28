@@ -1,0 +1,189 @@
+{
+ "checks": {
+  "no consent": true,
+  "invalid district": true,
+  "blank text": true,
+  "bad age": true,
+  "invalid date": true,
+  "missing note": true,
+  "unpaired note": true,
+  "long text": true,
+  "bad PDF": true,
+  "empty file": true,
+  "wrong format": true,
+  "ambiguous subjects": true,
+  "underage": true,
+  "invalid UTF-8": true,
+  "no write on rejection": true,
+  "stale import blocked": true,
+  "demo-en state": true,
+  "Pune expected pairs": true,
+  "demo-mr state": true,
+  "Nanded secondary proposal": true,
+  "en extraction": true,
+  "new-en state": true,
+  "en screen": true,
+  "recruitment source": true,
+  "mr extraction": true,
+  "new-mr state": true,
+  "mr screen": true,
+  "cross-script worker and journey": true,
+  "JSON saved review": true,
+  "private note default": true,
+  "PDF ids and privacy": true,
+  "hi extraction": true,
+  "new-hi state": true,
+  "hi screen": true,
+  "shared recruiter without false link": true,
+  "mixed state": true,
+  "guarded mixed assertion": true,
+  "en V3 review": true,
+  "verified draft en state": true,
+  "en uncertain withheld": true,
+  "mr V3 review": true,
+  "verified draft mr state": true,
+  "mr uncertain withheld": true,
+  "hi V3 review": true,
+  "verified draft hi state": true,
+  "hi uncertain withheld": true,
+  "notes persist on refresh": true,
+  "map count": true,
+  "persisted register": true,
+  "no browser errors": true
+ },
+ "submissions": [
+  {
+   "name": "demo-en",
+   "id": "DEMO-83366CB33C",
+   "seconds": 1.18,
+   "screen": "strong",
+   "matches": {
+    "person": [
+     [
+      "SIM-FA32E972424",
+      "DEMO-83366CB33C",
+      0.99793,
+      "review"
+     ]
+    ],
+    "incident": [
+     [
+      "SIM-654220FB66C",
+      "DEMO-83366CB33C",
+      0.94856,
+      "review"
+     ],
+     [
+      "SIM-FA32E972424",
+      "DEMO-83366CB33C",
+      0.88721,
+      "review"
+     ]
+    ]
+   },
+   "proposals": 21
+  },
+  {
+   "name": "demo-mr",
+   "id": "DEMO-8C36010C3F",
+   "seconds": 1.15,
+   "screen": "strong",
+   "matches": {
+    "person": [],
+    "incident": []
+   },
+   "proposals": 22
+  },
+  {
+   "name": "new-en",
+   "id": "DEMO-873AFE25A1",
+   "seconds": 0.95,
+   "screen": "strong",
+   "matches": {
+    "person": [],
+    "incident": []
+   },
+   "proposals": 22
+  },
+  {
+   "name": "new-mr",
+   "id": "DEMO-D6363C024E",
+   "seconds": 0.93,
+   "screen": "strong",
+   "matches": {
+    "person": [
+     [
+      "DEMO-873AFE25A1",
+      "DEMO-D6363C024E",
+      0.99703,
+      "review"
+     ]
+    ],
+    "incident": [
+     [
+      "DEMO-873AFE25A1",
+      "DEMO-D6363C024E",
+      0.97276,
+      "review"
+     ]
+    ]
+   },
+   "proposals": 22
+  },
+  {
+   "name": "new-hi",
+   "id": "DEMO-77EF56B92D",
+   "seconds": 0.98,
+   "screen": "check wording",
+   "matches": {
+    "person": [],
+    "incident": []
+   },
+   "proposals": 22
+  },
+  {
+   "name": "mixed",
+   "id": "DEMO-44F38A771C",
+   "seconds": 1.05,
+   "screen": "check wording",
+   "matches": {
+    "person": [],
+    "incident": []
+   },
+   "proposals": 22
+  },
+  {
+   "name": "verified draft en",
+   "id": "DEMO-E358C93FA3",
+   "seconds": 1.1,
+   "screen": "check wording",
+   "matches": {
+    "person": [],
+    "incident": []
+   },
+   "proposals": 22
+  },
+  {
+   "name": "verified draft mr",
+   "id": "DEMO-0140843F7A",
+   "seconds": 1.19,
+   "screen": "check wording",
+   "matches": {
+    "person": [],
+    "incident": []
+   },
+   "proposals": 22
+  },
+  {
+   "name": "verified draft hi",
+   "id": "DEMO-7C3276C877",
+   "seconds": 1.13,
+   "screen": "check wording",
+   "matches": {
+    "person": [],
+    "incident": []
+   },
+   "proposals": 22
+  }
+ ]
+}

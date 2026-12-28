@@ -1,0 +1,19 @@
+@coercion
+They made us stay on the job because we still owed them money.|देणं बाकी असल्यामुळे आम्हाला सक्तीने कामावर ठेवलं.|उधार बाकी होने से उन्होंने हमें काम छोड़ने नहीं दिया।
+I was made to work extra shifts against my wishes.|माझ्या इच्छेविरुद्ध मला जादा पाळ्या करायला लावल्या.|मेरी मर्जी के खिलाफ मुझसे और पालियाँ करवाई गईं।
+They said they would hurt me if I told anyone about the work.|कामाबद्दल बोललो तर मारतील अशी धमकी दिली.|काम की बात बताने पर चोट पहुँचाने की धमकी दी।
+I wanted to leave but the manager blocked the doorway.|मी बाहेर निघताना व्यवस्थापकाने दारात अडवलं.|मैं निकलने लगा तो मैनेजर ने दरवाजे पर रोक दिया।
+@concern
+I still have no pay for the last three weeks of work.|गेल्या तीन आठवड्यांची मजुरी अजून दिली नाही.|पिछले तीन हफ्ते का मेहनताना अभी तक नहीं दिया।
+They refused to return my passport after checking it.|तपासणीनंतर माझा पासपोर्ट परत करायला नकार दिला.|जाँच के बाद मेरा पासपोर्ट लौटाने से मना किया।
+My attempts to speak to my sister on the phone were stopped.|मला बहिणीशी फोनवर बोलू दिलं नाही.|मुझे बहन से फोन पर बात नहीं करने दी।
+@routine
+I agreed to share a ride with the next shift.|पुढच्या पाळीच्या लोकांसोबत जायचं मी मान्य केलं.|मैं अगली पाली के लोगों के साथ जाने को राजी था।
+We got the full amount and went back to our village.|आम्हाला पूर्ण पैसे मिळाले आणि आम्ही गावाला गेलो.|हम पूरी रकम लेकर गाँव लौटे।
+I left the job after giving notice.|मी आधी सांगून नोकरी सोडली.|मैंने सूचना देकर नौकरी छोड़ दी।
+I lost the bus ticket so I bought another.|तिकीट हरवलं म्हणून दुसरं घेतलं.|टिकट खो गया इसलिए दूसरा ले लिया।
+@ambiguous
+Nobody stopped us from walking out at closing time.|काम संपल्यावर बाहेर पडताना कोणीही अडवलं नाही.|काम खत्म होने पर हमें बाहर जाने से किसी ने नहीं रोका।
+Did the manager make them do overtime?|व्यवस्थापकाने त्यांना जादा काम करायला लावलं का?|क्या मैनेजर ने उनसे अतिरिक्त काम करवाया?
+There is no confirmation that wages were withheld.|मजुरी अडवल्याची पुष्टी झालेली नाही.|मजदूरी रोकने की पुष्टि नहीं हुई है।
+At no point did anyone threaten me.|कोणत्याही वेळी मला कोणी धमकी दिली नाही.|किसी ने मुझे कभी धमकी नहीं दी।

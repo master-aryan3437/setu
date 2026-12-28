@@ -1,0 +1,338 @@
+{
+  "all/v2/NER": {
+    "tp": 960,
+    "fp": 6,
+    "fn": 12,
+    "precision": 0.9938,
+    "recall": 0.9877,
+    "f1": 0.9907
+  },
+  "all/v2/roles": {
+    "tp": 821,
+    "fp": 145,
+    "fn": 151,
+    "precision": 0.8499,
+    "recall": 0.8447,
+    "f1": 0.8473
+  },
+  "en/v2/NER": {
+    "tp": 315,
+    "fp": 4,
+    "fn": 9,
+    "precision": 0.9875,
+    "recall": 0.9722,
+    "f1": 0.9798
+  },
+  "en/v2/roles": {
+    "tp": 300,
+    "fp": 19,
+    "fn": 24,
+    "precision": 0.9404,
+    "recall": 0.9259,
+    "f1": 0.9331
+  },
+  "all/v1/fields": {
+    "tp": 249,
+    "fp": 0,
+    "fn": 471,
+    "precision": 1.0,
+    "recall": 0.3458,
+    "f1": 0.5139
+  },
+  "all/v1/triples": {
+    "tp": 189,
+    "fp": 0,
+    "fn": 351,
+    "precision": 1.0,
+    "recall": 0.35,
+    "f1": 0.5185
+  },
+  "en/v1/fields": {
+    "tp": 93,
+    "fp": 0,
+    "fn": 147,
+    "precision": 1.0,
+    "recall": 0.3875,
+    "f1": 0.5586
+  },
+  "en/v1/triples": {
+    "tp": 63,
+    "fp": 0,
+    "fn": 117,
+    "precision": 1.0,
+    "recall": 0.35,
+    "f1": 0.5185
+  },
+  "field/v1/recruiter": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 72,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "field/v1/home": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 90,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "field/v1/origin": {
+    "tp": 36,
+    "fp": 0,
+    "fn": 36,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667
+  },
+  "field/v1/destination": {
+    "tp": 36,
+    "fp": 0,
+    "fn": 36,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667
+  },
+  "field/v1/date": {
+    "tp": 36,
+    "fp": 0,
+    "fn": 36,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667
+  },
+  "field/v1/age": {
+    "tp": 45,
+    "fp": 0,
+    "fn": 45,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667
+  },
+  "field/v1/vehicle": {
+    "tp": 36,
+    "fp": 0,
+    "fn": 36,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667
+  },
+  "field/v1/subject": {
+    "tp": 45,
+    "fp": 0,
+    "fn": 45,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667
+  },
+  "field/v1/district": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 75,
+    "precision": 1.0,
+    "recall": 0.1667,
+    "f1": 0.2857
+  },
+  "all/v2/fields": {
+    "tp": 478,
+    "fp": 3,
+    "fn": 242,
+    "precision": 0.9938,
+    "recall": 0.6639,
+    "f1": 0.796
+  },
+  "all/v2/triples": {
+    "tp": 343,
+    "fp": 4,
+    "fn": 197,
+    "precision": 0.9885,
+    "recall": 0.6352,
+    "f1": 0.7734
+  },
+  "en/v2/fields": {
+    "tp": 190,
+    "fp": 1,
+    "fn": 50,
+    "precision": 0.9948,
+    "recall": 0.7917,
+    "f1": 0.8817
+  },
+  "en/v2/triples": {
+    "tp": 131,
+    "fp": 1,
+    "fn": 49,
+    "precision": 0.9924,
+    "recall": 0.7278,
+    "f1": 0.8397
+  },
+  "field/v2/recruiter": {
+    "tp": 28,
+    "fp": 2,
+    "fn": 44,
+    "precision": 0.9333,
+    "recall": 0.3889,
+    "f1": 0.549
+  },
+  "field/v2/home": {
+    "tp": 53,
+    "fp": 0,
+    "fn": 37,
+    "precision": 1.0,
+    "recall": 0.5889,
+    "f1": 0.7413
+  },
+  "field/v2/origin": {
+    "tp": 40,
+    "fp": 0,
+    "fn": 32,
+    "precision": 1.0,
+    "recall": 0.5556,
+    "f1": 0.7143
+  },
+  "field/v2/destination": {
+    "tp": 47,
+    "fp": 0,
+    "fn": 25,
+    "precision": 1.0,
+    "recall": 0.6528,
+    "f1": 0.7899
+  },
+  "field/v2/date": {
+    "tp": 49,
+    "fp": 0,
+    "fn": 23,
+    "precision": 1.0,
+    "recall": 0.6806,
+    "f1": 0.8099
+  },
+  "field/v2/age": {
+    "tp": 71,
+    "fp": 0,
+    "fn": 19,
+    "precision": 1.0,
+    "recall": 0.7889,
+    "f1": 0.882
+  },
+  "field/v2/vehicle": {
+    "tp": 57,
+    "fp": 0,
+    "fn": 15,
+    "precision": 1.0,
+    "recall": 0.7917,
+    "f1": 0.8837
+  },
+  "field/v2/subject": {
+    "tp": 70,
+    "fp": 1,
+    "fn": 20,
+    "precision": 0.9859,
+    "recall": 0.7778,
+    "f1": 0.8696
+  },
+  "field/v2/district": {
+    "tp": 63,
+    "fp": 0,
+    "fn": 27,
+    "precision": 1.0,
+    "recall": 0.7,
+    "f1": 0.8235
+  },
+  "mr/v2/NER": {
+    "tp": 324,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "mr/v2/roles": {
+    "tp": 260,
+    "fp": 64,
+    "fn": 64,
+    "precision": 0.8025,
+    "recall": 0.8025,
+    "f1": 0.8025
+  },
+  "mr/v1/fields": {
+    "tp": 78,
+    "fp": 0,
+    "fn": 162,
+    "precision": 1.0,
+    "recall": 0.325,
+    "f1": 0.4906
+  },
+  "mr/v1/triples": {
+    "tp": 63,
+    "fp": 0,
+    "fn": 117,
+    "precision": 1.0,
+    "recall": 0.35,
+    "f1": 0.5185
+  },
+  "mr/v2/fields": {
+    "tp": 145,
+    "fp": 2,
+    "fn": 95,
+    "precision": 0.9864,
+    "recall": 0.6042,
+    "f1": 0.7494
+  },
+  "mr/v2/triples": {
+    "tp": 107,
+    "fp": 3,
+    "fn": 73,
+    "precision": 0.9727,
+    "recall": 0.5944,
+    "f1": 0.7379
+  },
+  "hi/v2/NER": {
+    "tp": 321,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.9938,
+    "recall": 0.9907,
+    "f1": 0.9923
+  },
+  "hi/v2/roles": {
+    "tp": 261,
+    "fp": 62,
+    "fn": 63,
+    "precision": 0.808,
+    "recall": 0.8056,
+    "f1": 0.8068
+  },
+  "hi/v1/fields": {
+    "tp": 78,
+    "fp": 0,
+    "fn": 162,
+    "precision": 1.0,
+    "recall": 0.325,
+    "f1": 0.4906
+  },
+  "hi/v1/triples": {
+    "tp": 63,
+    "fp": 0,
+    "fn": 117,
+    "precision": 1.0,
+    "recall": 0.35,
+    "f1": 0.5185
+  },
+  "hi/v2/fields": {
+    "tp": 143,
+    "fp": 0,
+    "fn": 97,
+    "precision": 1.0,
+    "recall": 0.5958,
+    "f1": 0.7467
+  },
+  "hi/v2/triples": {
+    "tp": 105,
+    "fp": 0,
+    "fn": 75,
+    "precision": 1.0,
+    "recall": 0.5833,
+    "f1": 0.7368
+  }
+}

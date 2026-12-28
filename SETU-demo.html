@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>SETU • Tabletop exercise</title><style>*{box-sizing:border-box}body{background:#f1f4f2;color:#162e40;font:17px/1.6 'Segoe UI',sans-serif;margin:0}main{max-width:1000px;margin:auto;padding:4vw;background:white}header{background:#10384a;color:white;padding:18px 5%;letter-spacing:2px;font:bold 13px/1.6 'Segoe UI'}h1,h2,h3{line-height:1.18;break-after:avoid}h1{font-size:clamp(32px,5vw,56px)}h2{margin-top:2em;border-top:3px solid #10857b;padding-top:16px}h3,a{color:#006e66}a{font-weight:600}aside{background:#e0f5ee;border-left:5px solid #128479;padding:18px;font-weight:600;break-inside:avoid}table{width:100%;border-collapse:collapse;font-size:.91em}td,th{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid #ccdadb}th{background:#143c50;color:white}td:first-child{font-weight:bold;width:23%}tr:nth-child(odd){background:#f3f7f7}tr{break-inside:avoid}li{margin-bottom:6px}button,select{cursor:pointer;border:1px solid #1b6d69;padding:12px;font:600 16px 'Segoe UI';background:#006d63;color:white;margin:5px 4px 5px 0;border-radius:7px;max-width:100%}select,button.alt{background:white;color:#155263}button:disabled{opacity:.5;cursor:default}@media(max-width:620px){td,th{display:block;width:100%!important}th{display:none}td:first-child{background:#daeae8}}@media print{body,table{font-size:10pt}main{padding:0}button{display:none}h2{margin-top:1em}th{color:black}a{text-decoration:none}td{padding:6px}}h1{font-size:36px}h2{margin-top:24px;font-size:23px}article{border:1px solid #c8d9da;border-radius:10px;padding:14px;margin:12px 0}p{margin:8px 0}.risk{border-color:#a0461e;background:#fff2dc;color:#823818}small{display:block;color:#46606d}main{padding:3vw;min-height:95vh}</style>
+<header>SETU &nbsp; / &nbsp; FICTIONAL EXERCISE ONLY • OFFLINE • NO REPORTS SENT</header>
+<main><a href="SETU-research.html">Research brief</a><h1>Who owns the next action?</h1>
+<label for="scenario">Choose a test</label> <select id="scenario" onchange="resetDemo()"><option>01 • Possible person link</option><option>02 • Different workers, shared site</option><option>03 • Urgent with no match</option><option>04 • Adult requests privacy</option></select>
+<button class="alt" onclick="resetDemo()">Reset</button>
+<div id="view" aria-live="polite"></div>
+<hr><small>Fictional records and simulated roles on one screen. No authentication, AI model, live data, emergency dispatch or persistent audit log. Changing the scenario clears the exercise. For real emergencies call 112. For child assistance call 1098.</small></main>
+<script>
+const by=id=>document.getElementById(id)
+const cases=[
+{mr:'करमाळ्यात एका प्रवाशाने मदत मागितली. वय अंदाजे २५. तो लोणावळ्याहून आला. हिरव्या पिशवीवर पांढरा त्रिकोण होता.',en:'In Karmala a traveller asked for help. About 25, from Lonavala, carrying a green bag with a white triangle.',age:25,origin:'Lonavala',bag:'green triangle'},
+{mr:'एका कामगाराने सांगितले की त्याला कामाच्या ठिकाणाहून बाहेर पडू देत नाहीत. ठिकाण एस-७. भरती संदर्भ आर-४.',en:'A worker says they cannot leave worksite S-7. Recruitment reference R-4. The partner confirms this is a different worker.',site:'S-7',ref:'R-4',danger:true},
+{mr:'काही लोकांना खोलीत बंद केल्याची माहिती मिळाली. ठिकाणाचा तपशील अपुरा आहे.',en:'A witness reports several people locked inside a room. Only a general area is known. No identifying details.',danger:true},
+{mr:'मी सुरक्षित आहे. माझा पत्ता कुटुंबाला देऊ नका.',en:'An adult says they are safe and asks that their address be withheld from family.',privacy:true}]
+const records=[{id:'P-17',age:24,origin:'Lonavala',bag:'green triangle'},{id:'P-28',age:25,origin:'Lonavala',bag:'blue stripes'},{id:'P-39',age:42,origin:'Daund',site:'S-7',ref:'R-4'}]
+function compare(o,r){
+let yes=[],no=[]
+if(o.age!=null)(Math.abs(o.age-r.age)<=2?yes:no).push('age within two years')
+if(o.origin)(o.origin===r.origin?yes:no).push('origin')
+if(o.bag&&r.bag)(o.bag===r.bag?yes:no).push('bag marking')
+return {id:r.id,yes,no,person:yes.length>=2&&!no.length,incident:!!o.site&&o.site===r.site&&!!o.ref&&o.ref===r.ref}
+}
+let o,stage,events,selected
+function resetDemo(){o=cases[by('scenario').selectedIndex];events=[];selected=false;stage=0;render()}
+function step(next,msg){events.push(new Date().toLocaleTimeString()+' · '+msg);stage=next;render()}
+function render(){
+let html='<h2>'+['Witness or partner','Pune Rural review','Solapur Rural inbox','Receiving officer','Originating supervisor','Review outcome'][stage]+'</h2>'
+if(o.danger)html+='<aside class="risk">Immediate danger • Call 112. Do not wait for matching. In this exercise emergency action is assumed to proceed separately.</aside>'
+html+='<article><small>Observation • fictional bilingual example</small><strong lang="mr">'+o.mr+'</strong><p>'+o.en+'</p></article>'
+if(stage===0)html+='<p>Do not follow or confront anyone. A receipt does not register an FIR. The contributor receives no search results.</p><button onclick="step(1,\'Observation received • origin owns review\')">Simulate receipt and switch to officer →</button>'
+if(stage===1){
+html+='<small>Contributor sees only receipt T-08. The following information is restricted to the simulated reviewer.</small>'
+let rows=records.map(r=>compare(o,r)),p=rows.find(r=>r.person),i=rows.find(r=>r.incident)
+if(o.privacy)html+='<aside>Restricted welfare review • Check safety and wishes privately. No address or location goes to the requester.</aside><button onclick="step(5,\'Restricted welfare check requested • no disclosure\')">Request private welfare check</button>'
+else{
+html+='<h3>Could this be the same person?</h3>'
+if(!p)html+='<b>Insufficient evidence. Keep identities separate.</b>'
+for(let r of rows.filter(r=>r.yes.length))html+='<article><b>'+r.id+' · '+(r.person?'Review candidate':'Withhold suggestion')+'</b><p>Agrees on '+r.yes.join(', ')+'.</p><p>Conflict or discrepancy • '+(r.no.join(', ')||'none recorded')+'</p><small>Unknown • exact time, name and independent confirmation</small></article>'
+html+='<h3>Could these be different people in one incident?</h3>'+(i?'<aside>Review with Anti-Human Trafficking Unit • '+i.id+' also references S-7 and R-4. Verify sources independently. A shared employer could explain both. No identities merged.</aside>':'No paired worksite and recruitment reference.')
+if(p||i)html+='<button onclick="selected=true;step(2,\'Pune retains responsibility • '+(i?'specialist incident review requested':'P-17 verification requested')+'\')">'+(i?'Request specialist review':'Request verification of P-17')+'</button>'
+html+='<button class="alt" onclick="step(2,\'No identity selected • request local safety check\')">Send safety request without identity</button>'
+}}
+if(stage===2)html+='<aside>Awaiting acknowledgement • Pune Rural remains responsible. '+(selected?(o.site?'Check possible shared incident with specialist.':'Check P-17. Identity unverified.'):'Safety check only. No person attached.')+'</aside><button onclick="step(3,\'Solapur accepted the task • Pune retains the case\')">Accept task</button><button class="alt" onclick="step(4,\'Destination disputed jurisdiction • supervisor notified\')">Return for jurisdiction review</button><button class="alt" onclick="step(4,\'No acknowledgement • supervisor notified\')">Simulate timeout</button>'
+if(stage===3)html+='<p>Solapur owns the requested action. Pune retains the source case.</p><button onclick="step(5,\'Field check initiated • update returned to Pune\')">Record field check started</button><button class="alt" onclick="step(4,\'More information needed • origin notified\')">Request clarification</button>'
+if(stage===4)html+='<aside class="risk">Still assigned to Pune. Supervisor must verify the receiving desk. Urgent action continues.</aside><button onclick="step(2,\'Supervisor confirmed receiving desk and reissued task\')">Simulate verified rerouting</button>'
+if(stage===5)html+='<aside>Next action recorded. No identity confirmed, no case closed and no public location shared.</aside><button onclick="resetDemo()">Replay</button>'
+if(events.length)html+='<h3>Exercise history</h3><ol>'+events.map(x=>'<li>'+x+'</li>').join('')+'</ol>'
+by('view').innerHTML=html+'<details><summary>Inspect the rules and fictional records</summary><p>Require two agreeing person fields and no known conflict. Age tolerance is two years. For an incident require both site and recruitment reference. These example rules use pre-coded fields, with no automatic translation or extraction. They are unvalidated.</p>'+records.map(r=>'<p>'+r.id+' • '+r.age+' • '+r.origin+' • '+(r.bag||r.site+' / '+r.ref)+'</p>').join('')+'</details>'
+}
+resetDemo()
+</script></html>

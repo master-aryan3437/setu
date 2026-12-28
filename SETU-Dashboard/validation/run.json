@@ -1,0 +1,18 @@
+{
+  "startup": 11.7,
+  "seed": {
+    "rows": 481,
+    "pairs": 688,
+    "links": 854,
+    "proposals": 21
+  },
+  "after": {
+    "rows": 490,
+    "pairs": 693,
+    "links": 855,
+    "proposals": 22
+  },
+  "restart": 14.69,
+  "restart_verified": true,
+  "dashboard_sha256": "0007e1d79abb176c12060522064a877d0526e1bb3a32d3bfe614832de4683fe8"
+}

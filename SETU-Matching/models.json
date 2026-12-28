@@ -1,0 +1,78 @@
+{
+  "person": {
+    "weights": [
+      1.5202958362541978,
+      -1.8160340246613262,
+      0.7890430073591606,
+      -3.5480426503412263,
+      0.9160449311504482,
+      -4.151735501395433,
+      2.272661006005688,
+      -1.84713749392366,
+      0.6396046293022286,
+      -0.8609907336629293,
+      1.9393744725883326,
+      -1.7890831465596333,
+      1.335366031978607,
+      -1.4551303167737704
+    ],
+    "intercept": -3.111894243373982,
+    "features": [
+      "given_support",
+      "given_conflict",
+      "surname_support",
+      "surname_conflict",
+      "age_support",
+      "age_conflict",
+      "relative_support",
+      "relative_conflict",
+      "home_support",
+      "home_conflict",
+      "mark_support",
+      "mark_conflict",
+      "contact_support",
+      "contact_conflict"
+    ],
+    "threshold": 0.4007438192170813
+  },
+  "incident": {
+    "weights": [
+      2.0785281323254714,
+      -4.813786021861331,
+      0.5479206140236348,
+      -0.6102713978141426,
+      0.45556496842492417,
+      -0.9297858603996719,
+      1.1423097892376006,
+      -1.630914361182717,
+      1.2046201538859387,
+      -1.5947956052867442,
+      1.2038651301222882,
+      -1.4286464555431568,
+      0.28298027144957094,
+      -0.7798454306860606,
+      0.798289574987478,
+      -1.3070565501636604
+    ],
+    "intercept": -2.2820045083509846,
+    "features": [
+      "date_support",
+      "date_conflict",
+      "origin_support",
+      "origin_conflict",
+      "destination_support",
+      "destination_conflict",
+      "pickup_support",
+      "pickup_conflict",
+      "worksite_support",
+      "worksite_conflict",
+      "vehicle_support",
+      "vehicle_conflict",
+      "agency_support",
+      "agency_conflict",
+      "sector_support",
+      "sector_conflict"
+    ],
+    "threshold": 0.47294539704735633
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "train": {
+    "person": {
+      "pairs": 37231,
+      "positives": 897
+    },
+    "incident": {
+      "pairs": 37231,
+      "positives": 1243
+    }
+  },
+  "validation": {
+    "person": {
+      "pairs": 108847,
+      "tp": 188,
+      "fp": 116,
+      "fn": 72,
+      "precision": 0.618421052631579,
+      "recall": 0.7230769230769231,
+      "f1": 0.6666666666666666,
+      "average_precision": 0.6935466057898291,
+      "simple_rule": {
+        "pairs": 108847,
+        "tp": 86,
+        "fp": 220,
+        "fn": 174,
+        "precision": 0.28104575163398693,
+        "recall": 0.33076923076923076,
+        "f1": 0.303886925795053
+      },
+      "same_group": {
+        "pairs": 1203,
+        "tp": 188,
+        "fp": 70,
+        "fn": 72,
+        "precision": 0.7286821705426356,
+        "recall": 0.7230769230769231,
+        "f1": 0.7258687258687259
+      },
+      "same_event_different_person": {
+        "pairs": 221,
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "same_person_different_event": {
+        "pairs": 134,
+        "tp": 95,
+        "fp": 0,
+        "fn": 39,
+        "precision": 1.0,
+        "recall": 0.7089552238805971,
+        "f1": 0.8296943231441049
+      },
+      "different_script": {
+        "pairs": 54528,
+        "tp": 105,
+        "fp": 62,
+        "fn": 41,
+        "precision": 0.6287425149700598,
+        "recall": 0.7191780821917808,
+        "f1": 0.670926517571885
+      },
+      "ordinary_shared_agency": {
+        "pairs": 458,
+        "tp": 34,
+        "fp": 12,
+        "fn": 11,
+        "precision": 0.7391304347826086,
+        "recall": 0.7555555555555555,
+        "f1": 0.7472527472527473
+      }
+    },
+    "incident": {
+      "pairs": 108847,
+      "tp": 273,
+      "fp": 73,
+      "fn": 74,
+      "precision": 0.7890173410404624,
+      "recall": 0.7867435158501441,
+      "f1": 0.7878787878787878,
+      "average_precision": 0.8197166286317827,
+      "simple_rule": {
+        "pairs": 108847,
+        "tp": 47,
+        "fp": 33,
+        "fn": 300,
+        "precision": 0.5875,
+        "recall": 0.13544668587896252,
+        "f1": 0.22014051522248243
+      },
+      "same_group": {
+        "pairs": 1203,
+        "tp": 273,
+        "fp": 69,
+        "fn": 74,
+        "precision": 0.7982456140350878,
+        "recall": 0.7867435158501441,
+        "f1": 0.7924528301886793
+      },
+      "same_event_different_person": {
+        "pairs": 221,
+        "tp": 178,
+        "fp": 0,
+        "fn": 43,
+        "precision": 1.0,
+        "recall": 0.8054298642533937,
+        "f1": 0.8922305764411027
+      },
+      "same_person_different_event": {
+        "pairs": 134,
+        "tp": 0,
+        "fp": 26,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "different_script": {
+        "pairs": 54528,
+        "tp": 153,
+        "fp": 28,
+        "fn": 37,
+        "precision": 0.8453038674033149,
+        "recall": 0.8052631578947368,
+        "f1": 0.8247978436657682
+      },
+      "ordinary_shared_agency": {
+        "pairs": 458,
+        "tp": 50,
+        "fp": 13,
+        "fn": 13,
+        "precision": 0.7936507936507936,
+        "recall": 0.7936507936507936,
+        "f1": 0.7936507936507936
+      }
+    }
+  },
+  "test": {
+    "person": {
+      "pairs": 172782,
+      "tp": 244,
+      "fp": 202,
+      "fn": 76,
+      "precision": 0.547085201793722,
+      "recall": 0.7625,
+      "f1": 0.6370757180156658,
+      "average_precision": 0.71745125083806,
+      "simple_rule": {
+        "pairs": 172782,
+        "tp": 116,
+        "fp": 375,
+        "fn": 204,
+        "precision": 0.23625254582484725,
+        "recall": 0.3625,
+        "f1": 0.28606658446362515
+      },
+      "same_group": {
+        "pairs": 1466,
+        "tp": 244,
+        "fp": 103,
+        "fn": 76,
+        "precision": 0.7031700288184438,
+        "recall": 0.7625,
+        "f1": 0.7316341829085458
+      },
+      "same_event_different_person": {
+        "pairs": 293,
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "same_person_different_event": {
+        "pairs": 166,
+        "tp": 123,
+        "fp": 0,
+        "fn": 43,
+        "precision": 1.0,
+        "recall": 0.7409638554216867,
+        "f1": 0.8512110726643599
+      },
+      "different_script": {
+        "pairs": 86495,
+        "tp": 122,
+        "fp": 97,
+        "fn": 40,
+        "precision": 0.5570776255707762,
+        "recall": 0.7530864197530864,
+        "f1": 0.6404199475065617
+      },
+      "ordinary_shared_agency": {
+        "pairs": 632,
+        "tp": 44,
+        "fp": 19,
+        "fn": 11,
+        "precision": 0.6984126984126984,
+        "recall": 0.8,
+        "f1": 0.7457627118644068
+      }
+    },
+    "incident": {
+      "pairs": 172782,
+      "tp": 313,
+      "fp": 113,
+      "fn": 134,
+      "precision": 0.7347417840375586,
+      "recall": 0.7002237136465325,
+      "f1": 0.7170675830469645,
+      "average_precision": 0.7605212906310704,
+      "simple_rule": {
+        "pairs": 172782,
+        "tp": 61,
+        "fp": 65,
+        "fn": 386,
+        "precision": 0.48412698412698413,
+        "recall": 0.13646532438478748,
+        "f1": 0.21291448516579406
+      },
+      "same_group": {
+        "pairs": 1466,
+        "tp": 313,
+        "fp": 104,
+        "fn": 134,
+        "precision": 0.750599520383693,
+        "recall": 0.7002237136465325,
+        "f1": 0.7245370370370371
+      },
+      "same_event_different_person": {
+        "pairs": 293,
+        "tp": 208,
+        "fp": 0,
+        "fn": 85,
+        "precision": 1.0,
+        "recall": 0.7098976109215017,
+        "f1": 0.8303393213572854
+      },
+      "same_person_different_event": {
+        "pairs": 166,
+        "tp": 0,
+        "fp": 32,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "different_script": {
+        "pairs": 86495,
+        "tp": 161,
+        "fp": 58,
+        "fn": 71,
+        "precision": 0.7351598173515982,
+        "recall": 0.6939655172413793,
+        "f1": 0.7139689578713969
+      },
+      "ordinary_shared_agency": {
+        "pairs": 632,
+        "tp": 49,
+        "fp": 12,
+        "fn": 26,
+        "precision": 0.8032786885245902,
+        "recall": 0.6533333333333333,
+        "f1": 0.7205882352941176
+      }
+    }
+  }
+}

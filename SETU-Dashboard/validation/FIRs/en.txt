@@ -1,0 +1,23 @@
+SETU / SIMULATED REPORT / MH-QA-101
+Reporting district: Pune
+FIR date: 08/08/2026
+Complainant: Sample Relative
+Missing person details
+First name: Asha
+Surname: Patil
+Age: 31
+Relative: Sagar
+Home district: Satara
+Household token: HOUSE-QA77445
+Journey date: 03/08/2026
+From: Satara
+To: Nagpur
+Agency: AG-QA77445
+Recruiter: recruiter-QA77445
+Vehicle: MH12DE3412
+Worksite: worksite-QA77445
+Pickup: pickup-QA77445
+Sector: warehousing
+Statement: The supervisor kept my identity card and locked the exit. I was forced to work until I repaid the advance.
+Signature of informant
+Sample Relative

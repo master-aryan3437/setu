@@ -1,0 +1,518 @@
+﻿dataset,world,a,b,kind_a,kind_b,expected,v1,v2,score,reason,reports
+original,1,AG-0E2476CB419,AG-4352ACDF40D,isolated,isolated,False,True,False,3.797,Insufficient independent reports or time separation,
+original,1,AG-1C2917E2ED5,AG-9B8501E8764,network,network,True,False,True,5.7364,Proposed for human review,SIM-914A1B14987 | SIM-10EE1535BD6 | SIM-924976B515F
+original,1,AG-1C2917E2ED5,AG-C51AFF2CF6E,network,network,True,True,True,6.9114,Proposed for human review,SIM-914A1B14987 | SIM-5A91581BD8D | SIM-924976B515F
+original,1,AG-29F6E95B9D3,AG-8F19237E6C2,network,network,True,True,True,6.9213,Proposed for human review,SIM-1E4A85B97DD | SIM-14E8642CB2B | SIM-3C0B5684D81
+original,1,AG-29F6E95B9D3,AG-F79A1FE761C,network,network,True,False,True,5.9213,Proposed for human review,SIM-1E4A85B97DD | SIM-2EDE332DB0F | SIM-3C0B5684D81
+original,1,AG-2E13694DE02,AG-940F2F6C167,network,network,True,True,False,2.8995,Insufficient independent reports or time separation,
+original,1,AG-2E13694DE02,AG-CAAE103AB36,network,network,True,True,True,6.2886,Proposed for human review,SIM-B2F18C64CE3 | SIM-C9CC833F4CE | SIM-FBA1A270A74
+original,1,AG-2F3E79A5CDE,AG-50EE7BD0C66,network,network,True,True,True,7.6311,Proposed for human review,SIM-13DF6F35DA1 | SIM-113DA9DB207 | SIM-3E6BD6A1E76
+original,1,AG-2F3E79A5CDE,AG-97D55874472,network,network,True,True,True,6.8561,Proposed for human review,SIM-13DF6F35DA1 | SIM-7656C9FEB81 | SIM-54BFBEBDFC4
+original,1,AG-356716E214F,AG-C6AE12C357C,network,network,True,True,True,6.5078,Proposed for human review,SIM-075E4CC4E3B | SIM-06994966A7D | SIM-CC1E1AF46D3
+original,1,AG-3E03C7E934A,AG-539061C75A6,network,network,True,False,True,6.3238,Proposed for human review,SIM-31D51DB2F51 | SIM-28B3ADAACC8 | SIM-ED8193CE924
+original,1,AG-3E03C7E934A,AG-7B5A66DE993,network,busy,False,True,False,1.3025,No usable evidence on one or both sides,
+original,1,AG-3E03C7E934A,AG-80685534670,network,network,True,True,True,7.0238,Proposed for human review,SIM-31D51DB2F51 | SIM-46F47CFFA06 | SIM-ED8193CE924
+original,1,AG-3F690D848AD,AG-9D987C3D5D5,isolated,denial,False,True,False,1.7329,Insufficient independent reports or time separation,
+original,1,AG-4F4440C819F,AG-E84018C222A,network,network,True,True,True,7.7062,Proposed for human review,SIM-6BFEFE0A6A4 | SIM-5E43621AE46 | SIM-365F4DA5167
+original,1,AG-50EE7BD0C66,AG-97D55874472,network,network,True,True,True,6.9311,Proposed for human review,SIM-113DA9DB207 | SIM-54BFBEBDFC4 | SIM-3E6BD6A1E76
+original,1,AG-53813643BAD,AG-724244BE174,network,network,True,True,True,7.227,Proposed for human review,SIM-29F8985742E | SIM-D4B11117A2F | SIM-69AEBE6E31B
+original,1,AG-53813643BAD,AG-F467C5BD3CF,network,network,True,True,True,7.177,Proposed for human review,SIM-29F8985742E | SIM-673ACE6CDA5 | SIM-69AEBE6E31B
+original,1,AG-539061C75A6,AG-80685534670,network,network,True,True,True,6.5621,Proposed for human review,SIM-28B3ADAACC8 | SIM-7D4E9975F9F | SIM-C8ADD9F0594
+original,1,AG-55C0442FE9E,AG-8093FC02CF6,network,network,True,False,True,6.3694,Proposed for human review,SIM-5B6BD174AEA | SIM-36C4A58B8E4 | SIM-973CDEF8575
+original,1,AG-56B791F9986,AG-7A7A5EC5989,network,network,True,True,True,7.175,Proposed for human review,SIM-2AC01DA0D1A | SIM-18110614A70 | SIM-DEDD3FA56B2
+original,1,AG-6A8D432146E,AG-9BA90F75BDE,network,network,True,True,True,7.6243,Proposed for human review,SIM-0A623A84987 | SIM-13D43FF5AD1 | SIM-61428A28857
+original,1,AG-724244BE174,AG-F467C5BD3CF,network,network,True,True,True,7.177,Proposed for human review,SIM-B9F021E5839 | SIM-673ACE6CDA5 | SIM-D4B11117A2F
+original,1,AG-8F19237E6C2,AG-F79A1FE761C,network,network,True,False,True,6.1213,Proposed for human review,SIM-14E8642CB2B | SIM-2EDE332DB0F | SIM-77A5B9B29AE
+original,1,AG-940F2F6C167,AG-CAAE103AB36,network,network,True,False,True,5.4495,Proposed for human review,SIM-DD1E8F08E6C | SIM-C9CC833F4CE | SIM-FBA1A270A74
+original,1,AG-965AABBD9F4,AG-B69B416FF33,network,network,True,False,True,6.312,Proposed for human review,SIM-1CAEC284FBD | SIM-355AA7C64F9 | SIM-9174813C030
+original,1,AG-965AABBD9F4,AG-CAB9F25677C,network,network,True,True,True,7.412,Proposed for human review,SIM-1CAEC284FBD | SIM-6A72740EA83 | SIM-9174813C030
+original,1,AG-9B8501E8764,AG-C51AFF2CF6E,network,network,True,False,True,6.381,Proposed for human review,SIM-C33D26CDBD7 | SIM-5A91581BD8D | SIM-10EE1535BD6
+original,1,AG-A7EB935FA89,AG-B7AAB674C62,isolated,isolated,False,True,False,1.7515,Insufficient independent reports or time separation,
+original,1,AG-B69B416FF33,AG-CAB9F25677C,network,network,True,False,True,6.312,Proposed for human review,SIM-355AA7C64F9 | SIM-6A72740EA83 | SIM-934BDB41219
+original,2,AG-055D80FB5E9,AG-2189CC9183A,network,network,True,True,True,6.635,Proposed for human review,SIM-66A8F8B24EB | SIM-1249DE8635A | SIM-BA0EDB1F77D
+original,2,AG-055D80FB5E9,AG-8C8F5E6A306,network,network,True,True,True,6.81,Proposed for human review,SIM-66A8F8B24EB | SIM-37552F0F56E | SIM-BA0EDB1F77D
+original,2,AG-10BD1A8624D,AG-8B21C73C775,network,network,True,False,True,5.675,Proposed for human review,SIM-3B63C5DF1EC | SIM-982CEFC5C69 | SIM-A341363245A
+original,2,AG-12AE7F8448B,AG-6602361F1E7,network,network,True,False,True,6.7314,Proposed for human review,SIM-9015AAC19F7 | SIM-22922EE38F7 | SIM-ED2F41067DC
+original,2,AG-12AE7F8448B,AG-EA295D1FCBF,network,network,True,False,True,6.5564,Proposed for human review,SIM-9015AAC19F7 | SIM-26CE00519F5 | SIM-ED2F41067DC
+original,2,AG-2189CC9183A,AG-8C8F5E6A306,network,network,True,True,True,7.035,Proposed for human review,SIM-1249DE8635A | SIM-37552F0F56E | SIM-74F5523A579
+original,2,AG-24E172639B0,AG-F40B478F876,network,network,True,False,True,6.7865,Proposed for human review,SIM-294032E6D2D | SIM-8CA6662CC82 | SIM-F86F1E421AD
+original,2,AG-24F6ADE4427,AG-8A84EE0A240,network,network,True,True,True,7.336,Proposed for human review,SIM-51C89B15CB8 | SIM-917391F0AF9 | SIM-C7439184C73
+original,2,AG-24F6ADE4427,AG-DFF190F3D9E,network,network,True,True,True,7.336,Proposed for human review,SIM-51C89B15CB8 | SIM-096409666AA | SIM-6D8FE998182
+original,2,AG-346B05BC56A,AG-A63FE4BA412,network,network,True,True,True,6.5424,Proposed for human review,SIM-2E08FCA3D1A | SIM-5CA094131F2 | SIM-C3B5896917B
+original,2,AG-346B05BC56A,AG-E1DD84DA8EC,network,network,True,True,True,7.8174,Proposed for human review,SIM-2E08FCA3D1A | SIM-68631AB6B83 | SIM-C3B5896917B
+original,2,AG-4500E3CA8A4,AG-68D368F23FE,network,network,True,False,True,5.7332,Proposed for human review,SIM-34E5558B9E1 | SIM-CD4DF740408 | SIM-AFB6A7D6717
+original,2,AG-4500E3CA8A4,AG-9FABE297176,network,network,True,False,True,6.1332,Proposed for human review,SIM-34E5558B9E1 | SIM-D523973F6D1 | SIM-8891F085698
+original,2,AG-5B755C0D719,AG-E41206854E4,network,network,True,True,True,7.6925,Proposed for human review,SIM-89AC696EADE | SIM-8554019CCBA | SIM-9154DBD941F
+original,2,AG-6602361F1E7,AG-EA295D1FCBF,network,network,True,False,False,3.0564,Insufficient independent reports or time separation,
+original,2,AG-68D368F23FE,AG-9FABE297176,network,network,True,True,True,7.1082,Proposed for human review,SIM-CD4DF740408 | SIM-8891F085698 | SIM-D523973F6D1
+original,2,AG-74A61891772,AG-D649E080E6F,network,network,True,True,True,7.5754,Proposed for human review,SIM-3C3B4C4E388 | SIM-48A2EB9DAB1 | SIM-FF75D09DF7F
+original,2,AG-87F8089E318,AG-A6149900F0E,network,network,True,False,False,6.0266,Insufficient source or route breadth for low-weight resources,SIM-BE4FBCBC4FA | SIM-05790CBACE8 | SIM-1D962467ABF
+original,2,AG-8A84EE0A240,AG-DFF190F3D9E,network,network,True,True,True,7.636,Proposed for human review,SIM-917391F0AF9 | SIM-6D8FE998182 | SIM-E67168C5D44
+original,2,AG-A63FE4BA412,AG-E1DD84DA8EC,network,network,True,True,True,6.5424,Proposed for human review,SIM-237B58E6DFA | SIM-68631AB6B83 | SIM-5CA094131F2
+original,2,AG-B9DC91C7259,AG-F10FD01E545,network,network,True,False,True,5.7444,Proposed for human review,SIM-00A571A19E5 | SIM-02E4CC70EA8 | SIM-0C06CB9915F
+original,2,AG-C5898F1BB99,AG-F666D667B54,network,network,True,True,True,8.325,Proposed for human review,SIM-81538DCEEFC | SIM-0D19B23993A | SIM-01F6CE7D938
+original,3,AG-043AB03E023,AG-092066F91DB,network,network,True,False,True,6.2611,Proposed for human review,SIM-55245B3CD73 | SIM-3D7E1091906 | SIM-4358040222F
+original,3,AG-0AC79E17C55,AG-7245D286DF1,isolated,network,False,True,False,1.8313,Insufficient independent reports or time separation,
+original,3,AG-266D99DBB54,AG-97F6D4CB691,isolated,isolated,False,True,False,4.0273,Insufficient independent reports or time separation,
+original,3,AG-2C5AA788593,AG-E8EBC4F695E,network,network,True,True,True,6.25,Proposed for human review,SIM-6779E11C396 | SIM-F3E395335DA | SIM-EAF1E9B1F17
+original,3,AG-32335406678,AG-454803BB72D,network,network,True,False,True,5.8525,Proposed for human review,SIM-2D26CCBB4FC | SIM-2F9E9F824EB | SIM-E95338F4215
+original,3,AG-35B3A7E42DB,AG-9950AFE6868,network,network,True,True,True,6.9031,Proposed for human review,SIM-EF9EEBC6E24 | SIM-36AD0DA47E2 | SIM-319CF6BF9B8
+original,3,AG-35B3A7E42DB,AG-BA24386B18D,network,network,True,True,True,5.8781,Proposed for human review,SIM-EF9EEBC6E24 | SIM-D05E6ED82F0 | SIM-99BEE304D92
+original,3,AG-3675E4B767B,AG-919ADB75857,network,network,True,True,True,6.4685,Proposed for human review,SIM-1B31C1AD252 | SIM-072ED60D34F | SIM-2875C220A28
+original,3,AG-3675E4B767B,AG-E01E5CA158C,network,network,True,True,True,6.4685,Proposed for human review,SIM-1B31C1AD252 | SIM-1051EB28EE1 | SIM-2875C220A28
+original,3,AG-381F7D60318,AG-76D7E474E0C,network,network,True,False,False,4.413,Insufficient independent reports or time separation,
+original,3,AG-381F7D60318,AG-9757CBD6D2E,network,network,True,False,False,2.088,Insufficient independent reports or time separation,
+original,3,AG-481D7E41FA7,AG-C538C77F209,network,network,True,False,True,6.0196,Proposed for human review,SIM-1262E81B0F1 | SIM-44B360E3694 | SIM-2EE9C919B6E
+original,3,AG-4AA58129567,AG-71E21E55A00,network,network,True,False,False,3.0978,Insufficient independent reports or time separation,
+original,3,AG-4AA58129567,AG-CA0C5AE3C6A,network,network,True,False,True,6.0228,Proposed for human review,SIM-2CD21CBAA62 | SIM-1ABC08B09CD | SIM-2826F5C922D
+original,3,AG-71E21E55A00,AG-CA0C5AE3C6A,network,network,True,False,True,6.8118,Proposed for human review,SIM-3BB365124FA | SIM-1ABC08B09CD | SIM-2826F5C922D
+original,3,AG-7245D286DF1,AG-CC4C362B8A5,network,network,True,True,True,5.8925,Proposed for human review,SIM-7DFA2A19FFE | SIM-57EA143D16D | SIM-5361A1C72EE
+original,3,AG-76D7E474E0C,AG-9757CBD6D2E,network,network,True,False,False,1.988,Insufficient independent reports or time separation,
+original,3,AG-8FBBBD5049B,AG-E9030E9C089,network,network,True,False,True,7.2273,Proposed for human review,SIM-17E8D9DB943 | SIM-BCD5388F78E | SIM-09A55D420CB
+original,3,AG-919ADB75857,AG-E01E5CA158C,network,network,True,True,True,6.4685,Proposed for human review,SIM-072ED60D34F | SIM-1051EB28EE1 | SIM-A457F9CC67F
+original,3,AG-9950AFE6868,AG-BA24386B18D,network,network,True,True,True,6.1031,Proposed for human review,SIM-319CF6BF9B8 | SIM-D05E6ED82F0 | SIM-36AD0DA47E2
+original,3,AG-A6997F68062,AG-E5F79E33805,network,network,True,True,True,6.7,Proposed for human review,SIM-285578B50BE | SIM-020848B6528 | SIM-262CBE20931
+original,3,AG-B172DA93563,AG-CC4C362B8A5,denial,network,False,True,False,4.9557,Weak temporal or geographic overlap,SIM-5F39EC80462 | SIM-5361A1C72EE | SIM-57EA143D16D
+original,3,AG-EE50014BC8F,AG-EF63B61A971,network,network,True,True,True,7.6062,Proposed for human review,SIM-27BD9245DD1 | SIM-1F7BCF97BC8 | SIM-61969CEDC08
+original,4,AG-0097F4833EB,AG-19A12A7397F,network,network,True,True,True,7.1846,Proposed for human review,SIM-5842EFFAA28 | SIM-255233E3286 | SIM-A13271E050A
+original,4,AG-04ED35A0857,AG-4776FE19E41,network,network,True,False,False,2.5101,No usable evidence on one or both sides,
+original,4,AG-04ED35A0857,AG-B89021125B0,network,network,True,False,False,1.9988,No usable evidence on one or both sides,
+original,4,AG-09637474235,AG-C801A6426DF,network,network,True,True,True,6.8053,Proposed for human review,SIM-9F23F94BEA0 | SIM-0EB43732CA7 | SIM-03FEBF4661C
+original,4,AG-09637474235,AG-D869E06A19F,network,network,True,True,True,6.798,Proposed for human review,SIM-9F23F94BEA0 | SIM-CCC54FB868B | SIM-19FB380B43B
+original,4,AG-1F64776C4DB,AG-DBBDE1FF819,network,network,True,True,True,6.5838,Proposed for human review,SIM-7A0B73FE332 | SIM-BA5F929243F | SIM-8CF177FC4DF
+original,4,AG-21693FB248E,AG-E8A657B5FF8,network,network,True,True,True,7.7119,Proposed for human review,SIM-26A63C4C559 | SIM-93E688A1216 | SIM-CF8D8183983
+original,4,AG-29396FD5E3F,AG-35BEE237A9B,network,network,True,True,True,6.8639,Proposed for human review,SIM-4D7CA7FD632 | SIM-F7EC37CA874 | SIM-E8A3AA53ECF
+original,4,AG-29396FD5E3F,AG-54244322706,network,network,True,False,True,6.2639,Proposed for human review,SIM-4D7CA7FD632 | SIM-628A39CD0CB | SIM-E8A3AA53ECF
+original,4,AG-29E05166674,AG-7E1AF56921D,network,network,True,True,True,6.8311,Proposed for human review,SIM-45164752FD1 | SIM-47575AB1D97 | SIM-78AEB1F59B7
+original,4,AG-29E05166674,AG-CFC482FDD93,network,network,True,True,True,7.4125,Proposed for human review,SIM-45164752FD1 | SIM-01435BF864E | SIM-83DC890F05C
+original,4,AG-35BEE237A9B,AG-54244322706,network,network,True,False,True,6.6639,Proposed for human review,SIM-C51A716262F | SIM-628A39CD0CB | SIM-F7EC37CA874
+original,4,AG-38CA7BA6216,AG-ADAFD9EB7CF,network,network,True,True,True,6.4328,Proposed for human review,SIM-362582635D9 | SIM-4080A154502 | SIM-EB97CF39673
+original,4,AG-3A390B21205,AG-842CC2CEBD2,network,network,True,True,True,6.1608,Proposed for human review,SIM-BD781E53C4B | SIM-14C6CB5EED7 | SIM-20F77204BC8
+original,4,AG-43D3BC959A1,AG-C9203860C79,isolated,isolated,False,True,False,4.2921,Insufficient independent reports or time separation,
+original,4,AG-4776FE19E41,AG-B89021125B0,network,network,True,True,True,6.0738,Proposed for human review,SIM-83CF716C74B | SIM-213843292B7 | SIM-E6B1F314CD9
+original,4,AG-702091C7188,AG-87A62D25044,network,network,True,False,True,7.175,Proposed for human review,SIM-171F5107E70 | SIM-0DA74298550 | SIM-6DBB2596D59
+original,4,AG-7E1AF56921D,AG-CFC482FDD93,network,network,True,True,True,6.9311,Proposed for human review,SIM-47575AB1D97 | SIM-01435BF864E | SIM-78AEB1F59B7
+original,4,AG-80C726DAE90,AG-9663BA389C1,network,network,True,False,True,7.2718,Proposed for human review,SIM-06FCFC7A044 | SIM-4BA0EF22FC9 | SIM-8A8580F1CB9
+original,4,AG-80C726DAE90,AG-CFD6B471039,network,network,True,False,True,6.9718,Proposed for human review,SIM-06FCFC7A044 | SIM-034590EC5C7 | SIM-D32838ADE24
+original,4,AG-9663BA389C1,AG-CFD6B471039,network,network,True,True,True,7.2218,Proposed for human review,SIM-4BA0EF22FC9 | SIM-034590EC5C7 | SIM-8A8580F1CB9
+original,4,AG-C73BA3929ED,AG-EE08ADFF963,network,network,True,False,True,4.9271,Proposed for human review,SIM-3F17A72DE9B | SIM-107772B7F45 | SIM-4EC536BAF94
+original,4,AG-C801A6426DF,AG-D869E06A19F,network,network,True,True,True,6.9867,Proposed for human review,SIM-03FEBF4661C | SIM-CCC54FB868B | SIM-FAAA954F011
+fresh,5,AG-01C08E9C185,AG-7B6D7B72583,network,network,True,False,True,5.8412,Proposed for human review,SIM-1C036738F99 | SIM-2E114369520 | SIM-3026B3815C4
+fresh,5,AG-01C08E9C185,AG-A9CC2BA4927,network,network,True,False,False,5.9162,Insufficient source or route breadth for low-weight resources,SIM-1C036738F99 | SIM-D11B5B1E80F | SIM-EA0D3259350
+fresh,5,AG-02DD9AC5FD3,AG-051CF3703EC,network,network,True,True,True,6.5808,Proposed for human review,SIM-AB189D010AC | SIM-04C0BD1B488 | SIM-EC1165E228F
+fresh,5,AG-02DD9AC5FD3,AG-5F73E773B1D,network,network,True,True,True,6.7058,Proposed for human review,SIM-AB189D010AC | SIM-596EDAF584B | SIM-3F7F62078F3
+fresh,5,AG-051CF3703EC,AG-5F73E773B1D,network,network,True,True,True,6.6058,Proposed for human review,SIM-04C0BD1B488 | SIM-3F7F62078F3 | SIM-596EDAF584B
+fresh,5,AG-0C40085C57B,AG-5F12FC95A1B,network,network,True,True,True,8.15,Proposed for human review,SIM-2A21B5407B5 | SIM-45D8E89EADE | SIM-AE9BF921664
+fresh,5,AG-0D086E4F798,AG-89CB4A09DC6,network,network,True,True,True,6.9238,Proposed for human review,SIM-1BBD7DE9F12 | SIM-CE8E274B62E | SIM-9F904C31942
+fresh,5,AG-1C504A7BACB,AG-9039BC78FB8,network,network,True,False,True,5.4003,Proposed for human review,SIM-A87832DADD8 | SIM-18EB075DEC5 | SIM-4B19C008BEC
+fresh,5,AG-2A25EFCFBA5,AG-82050C0FF07,network,network,True,False,False,4.0297,Insufficient independent reports or time separation,
+fresh,5,AG-31967FCC657,AG-4E000E64C1D,network,network,True,True,True,6.989,Proposed for human review,SIM-2E12265EC62 | SIM-A8D99E6A6A6 | SIM-CA5328859BB
+fresh,5,AG-31967FCC657,AG-8B4386569AF,network,network,True,False,False,2.9647,Insufficient independent reports or time separation,
+fresh,5,AG-4E000E64C1D,AG-8B4386569AF,network,network,True,False,True,5.8647,Proposed for human review,SIM-A8D99E6A6A6 | SIM-AD4A364165C | SIM-CA5328859BB
+fresh,5,AG-4FA7113AA36,AG-5422B81AA61,network,network,True,False,True,6.4753,Proposed for human review,SIM-5A56030A22A | SIM-55A8A1D9AFB | SIM-F14A2792FDF
+fresh,5,AG-52E1E3E654A,AG-650F71132B0,network,network,True,False,True,6.1758,Proposed for human review,SIM-07969343F48 | SIM-59703338F4C | SIM-FFDCCA84C71
+fresh,5,AG-5DA0FAF54F0,AG-8EBB7FFBD62,network,network,True,True,True,8.325,Proposed for human review,SIM-134AF21858F | SIM-3F501A3A474 | SIM-836236088A8
+fresh,5,AG-7B6D7B72583,AG-A9CC2BA4927,network,network,True,False,True,6.6302,Proposed for human review,SIM-2E114369520 | SIM-D11B5B1E80F | SIM-3026B3815C4
+fresh,5,AG-834B28FD53D,AG-D4C3B874B6B,network,network,True,True,True,6.0,Proposed for human review,SIM-690FE0A9B46 | SIM-011FF354770 | SIM-AACCF852389
+fresh,5,AG-F5772127F8F,AG-F975C954D90,network,network,True,True,True,6.55,Proposed for human review,SIM-2D028CF0A7E | SIM-41F7927D730 | SIM-B77EF0C7DC0
+fresh,6,AG-0A764D4B182,AG-2AFF61A65D9,network,network,True,True,True,6.3894,Proposed for human review,SIM-4661FA25C41 | SIM-7CD596CB7EF | SIM-EB1451E6B0D
+fresh,6,AG-0A764D4B182,AG-2EB0FB5CC6F,network,network,True,True,True,7.1644,Proposed for human review,SIM-16E400878AB | SIM-612A406E2F1 | SIM-9EE173B54DB
+fresh,6,AG-16523424F50,AG-8F905DCE857,network,network,True,False,True,5.6,Proposed for human review,SIM-C144999454C | SIM-12B60F3D4CF | SIM-1C929C032F9
+fresh,6,AG-16523424F50,AG-905698528B4,network,network,True,False,True,5.4348,Proposed for human review,SIM-C144999454C | SIM-0177D77FEB0 | SIM-1C929C032F9
+fresh,6,AG-191A9F6596C,AG-8B709309C0E,network,network,True,True,True,6.9,Proposed for human review,SIM-2D1D99E6B36 | SIM-80C09FF6A67 | SIM-7DF5BB76A9F
+fresh,6,AG-1D6D7F14BBB,AG-8E5F2505609,network,network,True,False,True,5.8393,Proposed for human review,SIM-405629E3ED5 | SIM-9D317FF8389 | SIM-C2D5EF1E30A
+fresh,6,AG-1D6D7F14BBB,AG-F317FFC9A73,network,network,True,True,True,6.4393,Proposed for human review,SIM-405629E3ED5 | SIM-145A12E8706 | SIM-C2D5EF1E30A
+fresh,6,AG-24CBD3803CB,AG-4874A32B352,network,network,True,True,True,7.3465,Proposed for human review,SIM-65EAE9C9E29 | SIM-1A67B2EEA47 | SIM-8694AD70768
+fresh,6,AG-28E41193785,AG-6A3C752C5CE,network,network,True,False,True,6.8311,Proposed for human review,SIM-B4D18FF7977 | SIM-2C1CB9FFE62 | SIM-19109A90412
+fresh,6,AG-2AFF61A65D9,AG-2EB0FB5CC6F,network,network,True,True,True,6.6144,Proposed for human review,SIM-7CD596CB7EF | SIM-612A406E2F1 | SIM-9EE173B54DB
+fresh,6,AG-2B6609BD7F8,AG-698F7B8F57F,network,network,True,True,True,7.1243,Proposed for human review,SIM-0DA8B4F5174 | SIM-6D7CC549150 | SIM-20236AC9DF6
+fresh,6,AG-3041B0821E8,AG-817E8744CF5,network,network,True,True,True,6.0738,Proposed for human review,SIM-5B5A73EC664 | SIM-206D25D2498 | SIM-5C5444B7351
+fresh,6,AG-3041B0821E8,AG-D8FD8979979,network,network,True,True,True,6.9088,Proposed for human review,SIM-5B5A73EC664 | SIM-009001C425D | SIM-5C5444B7351
+fresh,6,AG-47D95340E21,AG-CD6C714AA16,network,network,True,True,True,6.5562,Proposed for human review,SIM-5616AD1DB83 | SIM-00A30945B0F | SIM-4D0A2A49933
+fresh,6,AG-4C6E298156B,AG-5E74FFE33A0,network,network,True,True,True,6.8162,Proposed for human review,SIM-A790BDB71BA | SIM-16236FA765C | SIM-C1251CAB812
+fresh,6,AG-4C6E298156B,AG-9860F4CBF2B,network,network,True,True,True,6.9162,Proposed for human review,SIM-A790BDB71BA | SIM-695CBD7197B | SIM-C00C6449702
+fresh,6,AG-5E74FFE33A0,AG-9860F4CBF2B,network,network,True,True,True,7.0162,Proposed for human review,SIM-16236FA765C | SIM-695CBD7197B | SIM-C00C6449702
+fresh,6,AG-66DC3637D2A,AG-F43F56BCED6,denial,denial,False,True,False,4.0838,No usable evidence on one or both sides,
+fresh,6,AG-764858C2F7B,AG-B079B9057AD,network,network,True,False,False,3.7091,Insufficient independent reports or time separation,
+fresh,6,AG-817E8744CF5,AG-D8FD8979979,network,network,True,True,True,6.2488,Proposed for human review,SIM-206D25D2498 | SIM-009001C425D | SIM-F49EBC90C1E
+fresh,6,AG-8E5F2505609,AG-F317FFC9A73,network,network,True,False,True,6.7393,Proposed for human review,SIM-9D317FF8389 | SIM-145A12E8706 | SIM-5B5A5A46824
+fresh,6,AG-8F905DCE857,AG-905698528B4,network,network,True,False,True,5.3334,Proposed for human review,SIM-12B60F3D4CF | SIM-A63ECFCFA54 | SIM-6563D98BD5D
+fresh,6,AG-AF79C7091C5,AG-CCE27773588,network,network,True,True,True,7.2007,Proposed for human review,SIM-076F42C93C1 | SIM-6BD9DE18413 | SIM-A1A35674284
+fresh,7,AG-07BD2A0628B,AG-7BB341C8899,denial,network,False,True,False,1.347,No usable evidence on one or both sides,
+fresh,7,AG-0B18464213C,AG-1FB0E5CCE6B,network,network,True,False,True,6.2414,Proposed for human review,SIM-1FC1EC50E6C | SIM-358BC1B3870 | SIM-569789B5C8B
+fresh,7,AG-1858BACA19D,AG-901E164D887,network,network,True,True,True,6.6692,Proposed for human review,SIM-18D37A38204 | SIM-52A928ADA56 | SIM-764072613F1
+fresh,7,AG-1858BACA19D,AG-94D15A90136,network,denial,False,True,False,5.4333,Sector disagreement without strong corroboration,SIM-18D37A38204 | SIM-27618B61D50 | SIM-764072613F1
+fresh,7,AG-1B6C4ACFEE0,AG-787D785515E,network,network,True,True,True,7.3126,Proposed for human review,SIM-26F20FC1B88 | SIM-084C3DB8888 | SIM-F86CF4E6068
+fresh,7,AG-1B6C4ACFEE0,AG-7AA6DF4226E,network,network,True,True,True,6.4626,Proposed for human review,SIM-26F20FC1B88 | SIM-B2CB6A8B06C | SIM-3CA9D115CBA
+fresh,7,AG-1FB0E5CCE6B,AG-7AA6DF4226E,network,network,False,True,False,5.3846,Weak temporal or geographic overlap,SIM-358BC1B3870 | SIM-B2CB6A8B06C | SIM-EFF401B00CE
+fresh,7,AG-28B8DCC0E07,AG-DBD5D6A802D,network,network,True,True,True,6.9828,Proposed for human review,SIM-1B396BCD11B | SIM-2F88169FF03 | SIM-F8E8479094A
+fresh,7,AG-34228DDF26C,AG-37ECE3F0574,network,network,True,True,True,7.95,Proposed for human review,SIM-896A5DF53C9 | SIM-AE2639ECDCF | SIM-4CBB15FC028
+fresh,7,AG-678B4FE92F7,AG-73107B8EFC3,network,network,True,True,True,7.9474,Proposed for human review,SIM-02E9411630E | SIM-3F07F12D8BD | SIM-59C2C2F283E
+fresh,7,AG-6847165618F,AG-E466EACC4F3,network,network,True,True,True,7.1,Proposed for human review,SIM-D5172536C86 | SIM-166472C8410 | SIM-9E28090B277
+fresh,7,AG-6E367D8AFE0,AG-9161F643D37,network,network,True,True,True,7.1996,Proposed for human review,SIM-68059905896 | SIM-33571018481 | SIM-3107CF02A82
+fresh,7,AG-787D785515E,AG-7AA6DF4226E,network,network,True,True,True,6.6626,Proposed for human review,SIM-084C3DB8888 | SIM-B2CB6A8B06C | SIM-2070469E9DE
+fresh,7,AG-7BB341C8899,AG-9F468EACBBA,network,network,True,True,True,6.6641,Proposed for human review,SIM-086BE82704E | SIM-AB16F8F1239 | SIM-CF0B4902542
+fresh,7,AG-97D2D23FFF5,AG-D77E75A5BD7,network,network,True,True,True,6.9053,Proposed for human review,SIM-33FF8B3C070 | SIM-27CC4D3C4B4 | SIM-632EC3348F1
+fresh,7,AG-97D2D23FFF5,AG-F36D931474D,network,network,True,True,True,7.2303,Proposed for human review,SIM-33FF8B3C070 | SIM-7F6AB6735A5 | SIM-632EC3348F1
+fresh,7,AG-BCC93F28D23,AG-E3C3A11CEA1,network,network,True,True,True,6.4447,Proposed for human review,SIM-2F25B12E5B8 | SIM-1C04E539F9C | SIM-75C42A5CE3F
+fresh,7,AG-BCC93F28D23,AG-F0ACE8B699C,network,network,True,True,True,6.1447,Proposed for human review,SIM-2F25B12E5B8 | SIM-0540320DB6E | SIM-573E2022ACF
+fresh,7,AG-D77E75A5BD7,AG-F36D931474D,network,network,True,True,True,6.8553,Proposed for human review,SIM-27CC4D3C4B4 | SIM-7F6AB6735A5 | SIM-EF5B7AA28C9
+fresh,7,AG-DEBF8327DEF,AG-FB38BF02519,network,network,True,True,True,7.9753,Proposed for human review,SIM-6D2ABF48986 | SIM-DB9683ADD4F | SIM-73E4D8B1F8F
+fresh,7,AG-E3C3A11CEA1,AG-F0ACE8B699C,network,network,True,True,False,7.0947,Weak temporal or geographic overlap,SIM-1C04E539F9C | SIM-0540320DB6E | SIM-75C42A5CE3F
+fresh,8,AG-0B395203909,AG-73F71DC6B55,network,network,True,False,True,6.3422,Proposed for human review,SIM-023E17A60D8 | SIM-19BFA8AE025 | SIM-329C7E8662F
+fresh,8,AG-0B395203909,AG-8411EC8FD78,network,network,True,False,True,5.8672,Proposed for human review,SIM-023E17A60D8 | SIM-4547AAA549A | SIM-A273A30F710
+fresh,8,AG-20C9A1764EC,AG-445C6F37308,network,network,True,True,True,7.1749,Proposed for human review,SIM-0234839CC84 | SIM-94203F067CD | SIM-AE39D103AE2
+fresh,8,AG-228BEC12C0A,AG-98F08417CEE,network,network,True,True,True,7.7924,Proposed for human review,SIM-37C8D7C3F95 | SIM-1655EBC2108 | SIM-482FC796F80
+fresh,8,AG-2B08F1344BF,AG-5C80FA83A7B,network,network,True,True,True,6.3395,Proposed for human review,SIM-0181C188069 | SIM-2293341E5FF | SIM-660BCAFA2E9
+fresh,8,AG-2B08F1344BF,AG-6FF963DA5D4,network,network,True,True,True,7.3895,Proposed for human review,SIM-0181C188069 | SIM-3975DF5355C | SIM-660BCAFA2E9
+fresh,8,AG-2EA121FE095,AG-9FFD984D1E6,network,network,True,False,False,4.8111,Single resource without independent context,SIM-9927EEBE432 | SIM-591336796B2 | SIM-DED668E3A56
+fresh,8,AG-2EA121FE095,AG-BD65C192BFF,network,network,True,True,True,5.6225,Proposed for human review,SIM-9927EEBE432 | SIM-519A8205AE0 | SIM-DED668E3A56
+fresh,8,AG-308439E89C6,AG-A68E24E48E1,network,network,True,False,False,3.4391,Insufficient independent reports or time separation,
+fresh,8,AG-383C1099672,AG-B28E26DAAEC,denial,denial,False,True,False,3.9853,No usable evidence on one or both sides,
+fresh,8,AG-39E14C0DDDF,AG-F1E32693CB3,network,network,True,True,True,6.8632,Proposed for human review,SIM-C0BF8D6D669 | SIM-00DAAFD09A5 | SIM-0527A690A4C
+fresh,8,AG-427A3CAB7ED,AG-B0988A35E6E,network,network,True,True,True,6.2573,Proposed for human review,SIM-B2C4C40FB62 | SIM-A46A4F8768D | SIM-503E4DC0CB8
+fresh,8,AG-5C80FA83A7B,AG-6FF963DA5D4,network,network,True,True,True,6.5145,Proposed for human review,SIM-2293341E5FF | SIM-6F66F238E37 | SIM-3975DF5355C
+fresh,8,AG-72D0B116EE8,AG-C55CDB9EA4D,network,network,True,True,True,6.9391,Proposed for human review,SIM-1916E8E2A70 | SIM-78B800264C0 | SIM-EBA34801566
+fresh,8,AG-72D0B116EE8,AG-E3D801B88F6,network,network,True,True,True,7.2141,Proposed for human review,SIM-1916E8E2A70 | SIM-9F0F8B3C6FB | SIM-EBA34801566
+fresh,8,AG-73F71DC6B55,AG-8411EC8FD78,network,network,True,True,True,6.8172,Proposed for human review,SIM-329C7E8662F | SIM-4547AAA549A | SIM-19BFA8AE025
+fresh,8,AG-9FFD984D1E6,AG-BD65C192BFF,network,network,True,True,True,6.7243,Proposed for human review,SIM-591336796B2 | SIM-6090735918E | SIM-E6F1BA21A33
+fresh,8,AG-B0B56182BBE,AG-C68775F9D9C,isolated,isolated,False,True,False,2.3621,Insufficient independent reports or time separation,
+fresh,8,AG-BEE990FE7DD,AG-E8085578B2C,network,network,True,False,True,5.4943,Proposed for human review,SIM-6333FAB30FD | SIM-900136EAC06 | SIM-4E10C380929
+fresh,8,AG-BEE990FE7DD,AG-F933D7E6709,network,network,True,False,True,5.1943,Proposed for human review,SIM-E8863D5CE30 | SIM-0E6CB400EF8 | SIM-7F6612D92E7
+fresh,8,AG-C2476B314FD,AG-E50C8127CE1,network,network,True,True,True,6.764,Proposed for human review,SIM-69EB1591550 | SIM-63AF19AB482 | SIM-95397D7856D
+fresh,8,AG-C55CDB9EA4D,AG-E3D801B88F6,network,network,True,True,True,7.0391,Proposed for human review,SIM-78B800264C0 | SIM-9F0F8B3C6FB | SIM-B34D2A6F33E
+fresh,8,AG-D1F43803414,AG-D55B4628599,network,network,True,False,False,1.9196,Insufficient independent reports or time separation,
+fresh,8,AG-E8085578B2C,AG-F933D7E6709,network,network,True,False,True,6.8946,Proposed for human review,SIM-900136EAC06 | SIM-0E6CB400EF8 | SIM-4E10C380929
+wording,9,AG-0CB0C662BB3,AG-172EF359EE8,network,network,True,False,False,2.9601,Insufficient independent reports or time separation,
+wording,9,AG-18BCDFF1A99,AG-66F31AF572E,network,network,True,True,True,7.3,Proposed for human review,SIM-6BED62E0F5D | SIM-2BFDCAEE752 | SIM-960854123C5
+wording,9,AG-1E0E1F4D26D,AG-2EFC473A63F,network,network,True,True,True,7.839,Proposed for human review,SIM-33E54FC0EED | SIM-BE856863E9A | SIM-53DDF281030
+wording,9,AG-26D3E41D74B,AG-B43A3E2242E,network,network,True,True,True,6.9753,Proposed for human review,SIM-213F2507E5B | SIM-125C38DAF2D | SIM-50009856F8B
+wording,9,AG-2A815AEC915,AG-AC21D33B400,isolated,network,False,True,False,1.407,Insufficient independent reports or time separation,
+wording,9,AG-4677ACEC4D7,AG-5FB02F42062,network,network,True,False,False,3.8653,Insufficient independent reports or time separation,
+wording,9,AG-4677ACEC4D7,AG-6D4AA970D5E,network,network,True,False,False,2.8403,Insufficient independent reports or time separation,
+wording,9,AG-4FC7ECB1B6B,AG-515C58C8873,network,network,True,False,True,5.9002,Proposed for human review,SIM-7F16678133A | SIM-242F85A129C | SIM-38597620A78
+wording,9,AG-4FC7ECB1B6B,AG-EB1895B9652,network,network,True,True,True,6.8366,Proposed for human review,SIM-7F16678133A | SIM-960B902D43B | SIM-48DB97B228F
+wording,9,AG-515C58C8873,AG-EB1895B9652,network,network,True,True,True,6.8502,Proposed for human review,SIM-242F85A129C | SIM-960B902D43B | SIM-48DB97B228F
+wording,9,AG-5675ECABA35,AG-B5A549ED4EF,network,network,True,True,True,7.6637,Proposed for human review,SIM-ACE3A4A2EEF | SIM-35F45F5BB66 | SIM-2594BB81956
+wording,9,AG-5FB02F42062,AG-6D4AA970D5E,network,network,True,False,False,3.0903,Insufficient independent reports or time separation,
+wording,9,AG-6735A301F27,AG-B9CE461D852,network,network,True,True,True,7.7772,Proposed for human review,SIM-938FE722C15 | SIM-495DF25DE03 | SIM-48B6D9E8D3E
+wording,9,AG-6CFD64FB2FB,AG-9098809B7BE,network,network,True,True,True,7.9864,Proposed for human review,SIM-79EEC8023B4 | SIM-1C7974D16A5 | SIM-7D07F817880
+wording,9,AG-AC21D33B400,AG-D01EA9D6F32,network,network,True,True,True,7.7457,Proposed for human review,SIM-723AF7A83E8 | SIM-508BABD8588 | SIM-842D249B57F
+wording,9,AG-B2DCCC19B81,AG-F9A35DFDA0E,network,network,True,True,True,7.125,Proposed for human review,SIM-1F10ECC83EC | SIM-A4B6BA7A3DF | SIM-D6B779A93B0
+wording,9,AG-DAE033B0B43,AG-E9C1D4DA198,network,network,True,True,True,8.25,Proposed for human review,SIM-9FE14719472 | SIM-09A02B48773 | SIM-B83C1590A12
+wording,10,AG-06813082A03,AG-C29D77018CE,network,network,True,False,False,1.9969,Insufficient independent reports or time separation,
+wording,10,AG-07656E23DF0,AG-A4D5652B914,network,network,True,True,True,7.1345,Proposed for human review,SIM-64A521FA796 | SIM-FBCF08C2F6A | SIM-F09D65734D4
+wording,10,AG-07656E23DF0,AG-EB4A1C8EE77,network,network,True,True,True,6.9845,Proposed for human review,SIM-64A521FA796 | SIM-08E627A690A | SIM-F09D65734D4
+wording,10,AG-0A654919656,AG-22D46A13A9A,network,network,True,False,False,5.5454,Insufficient source or route breadth for low-weight resources,SIM-07655086A13 | SIM-FC715AD16E3 | SIM-1EF12BF8D43
+wording,10,AG-0A654919656,AG-2C04A3F405A,network,network,True,False,True,5.6954,Proposed for human review,SIM-07655086A13 | SIM-B75F0BE0A0A | SIM-1EF12BF8D43
+wording,10,AG-13286B53055,AG-34CE5E507CE,network,network,True,True,True,6.3285,Proposed for human review,SIM-6043223B9B3 | SIM-1B32773F20A | SIM-A22A811A587
+wording,10,AG-169209BAEAF,AG-E3E126468D4,network,network,True,True,True,6.9689,Proposed for human review,SIM-4E69111A05E | SIM-043085C70BE | SIM-A9E6BF8D753
+wording,10,AG-169209BAEAF,AG-E5E1D861B15,network,network,True,False,True,5.9689,Proposed for human review,SIM-4E69111A05E | SIM-6FA2AD54E31 | SIM-B7A7464C809
+wording,10,AG-1B5AF3A79CF,AG-C4C7A8005D3,network,network,True,False,True,6.75,Proposed for human review,SIM-AB33EAA7719 | SIM-2099C2AB98C | SIM-8A314406450
+wording,10,AG-22D46A13A9A,AG-2C04A3F405A,network,network,True,False,True,5.1454,Proposed for human review,SIM-FC715AD16E3 | SIM-B75F0BE0A0A | SIM-16A38763404
+wording,10,AG-23C4FF17591,AG-9451059B2E9,network,network,True,False,True,6.0545,Proposed for human review,SIM-C3659531EA3 | SIM-BCCF73E20A2 | SIM-7BE943550AF
+wording,10,AG-23C4FF17591,AG-9F367789618,network,network,True,True,True,7.7545,Proposed for human review,SIM-C3659531EA3 | SIM-C300286F7CB | SIM-E1193AA50B7
+wording,10,AG-3D49697657F,AG-F1961B76674,network,network,True,True,True,7.5048,Proposed for human review,SIM-49181DC7C0E | SIM-014BCFE56B1 | SIM-369DAF22F64
+wording,10,AG-42129A3BD63,AG-4ABFE48EAB0,network,network,True,False,True,6.0901,Proposed for human review,SIM-07C8755155C | SIM-FD7780DCA4E | SIM-C53181FA7E1
+wording,10,AG-42129A3BD63,AG-851CBFF6313,network,network,True,False,False,3.4375,Insufficient independent reports or time separation,
+wording,10,AG-4ABFE48EAB0,AG-851CBFF6313,network,network,True,False,True,5.8901,Proposed for human review,SIM-C53181FA7E1 | SIM-817E9BBAB3D | SIM-FD7780DCA4E
+wording,10,AG-6ACE8D88632,AG-F054FEA13C1,network,network,True,True,True,7.0893,Proposed for human review,SIM-1D29D9710A6 | SIM-48312DF52C7 | SIM-F0146D0E4EA
+wording,10,AG-6F6A587AB9A,AG-D37E8066D2E,network,network,True,False,True,6.725,Proposed for human review,SIM-A964D82C922 | SIM-2545BDEC8E3 | SIM-450C07D1EF9
+wording,10,AG-89BE1A10E29,AG-C7BD87161CE,network,network,True,False,True,6.8211,Proposed for human review,SIM-3851DBC44B5 | SIM-F3356A64175 | SIM-3938DA92639
+wording,10,AG-9451059B2E9,AG-9F367789618,network,network,True,True,True,6.7795,Proposed for human review,SIM-BCCF73E20A2 | SIM-C300286F7CB | SIM-E1193AA50B7
+wording,10,AG-A4D5652B914,AG-EB4A1C8EE77,network,network,True,True,True,6.9845,Proposed for human review,SIM-483C20F3FE6 | SIM-08E627A690A | SIM-FBCF08C2F6A
+wording,10,AG-E3E126468D4,AG-E5E1D861B15,network,network,True,True,True,6.1218,Proposed for human review,SIM-043085C70BE | SIM-6FA2AD54E31 | SIM-B7A7464C809
+wording,11,AG-125FC9DC2EF,AG-8478DE1C612,network,network,True,True,True,7.3976,Proposed for human review,SIM-0A977A34383 | SIM-B2FA33CE4DD | SIM-2680B0C8F32
+wording,11,AG-1AA08766822,AG-C4527A5B55E,network,network,True,False,False,5.3198,Insufficient source or route breadth for low-weight resources,SIM-4EF231EB58C | SIM-E614BB84A7E | SIM-EB15F69327B
+wording,11,AG-1AC521181C2,AG-7FC83EFEC81,network,network,True,False,True,6.7113,Proposed for human review,SIM-813B1334528 | SIM-4B1723A2036 | SIM-7165C74D443
+wording,11,AG-1B3A47E3BEB,AG-6F688CFF1E7,network,network,True,True,True,7.6419,Proposed for human review,SIM-2142576BEFB | SIM-795691C6608 | SIM-75FE4C2FE49
+wording,11,AG-24A6E956C0A,AG-4AF50174268,network,network,True,True,True,6.8533,Proposed for human review,SIM-56875C4555F | SIM-61E4C216B44 | SIM-A28BD49D622
+wording,11,AG-24A6E956C0A,AG-E6854AB148C,network,network,True,False,True,5.7815,Proposed for human review,SIM-56875C4555F | SIM-77C386EA1E4 | SIM-A28BD49D622
+wording,11,AG-251631C9282,AG-4A42219A808,network,network,True,True,True,6.0683,Proposed for human review,SIM-02212746D39 | SIM-1D1BE0B7E6D | SIM-EB309539E41
+wording,11,AG-31164253D31,AG-B58A4E96144,network,network,True,False,True,6.0946,Proposed for human review,SIM-02D9E374DEA | SIM-4811BD8ADCA | SIM-E9D73E29ABA
+wording,11,AG-38A211AB4D7,AG-DAE7FB85D4B,isolated,isolated,False,True,False,4.725,Insufficient independent reports or time separation,
+wording,11,AG-44E4C1235EE,AG-63E023E607F,network,network,True,True,True,6.3433,Proposed for human review,SIM-08B88ACCA36 | SIM-32962305E91 | SIM-3EEFF593D5E
+wording,11,AG-44E4C1235EE,AG-D916BFC2181,network,network,True,True,True,6.5433,Proposed for human review,SIM-08B88ACCA36 | SIM-1DD116B5A4A | SIM-3EEFF593D5E
+wording,11,AG-4AF50174268,AG-E6854AB148C,network,network,True,False,False,5.4815,Insufficient source or route breadth for low-weight resources,SIM-61E4C216B44 | SIM-77C386EA1E4 | SIM-CD3A7EB6F2A
+wording,11,AG-5BBC6D39FD9,AG-864EB1A9D53,network,network,True,False,True,5.431,Proposed for human review,SIM-01DCE22B1B4 | SIM-1C604D8643F | SIM-9D0B5C13C38
+wording,11,AG-63E023E607F,AG-D916BFC2181,network,network,True,True,True,6.5433,Proposed for human review,SIM-32962305E91 | SIM-1DD116B5A4A | SIM-3E6E5509FA3
+wording,11,AG-95F8D562C96,AG-B66C97D4D75,network,network,True,True,True,7.3785,Proposed for human review,SIM-09C4D1B0E50 | SIM-506DFFDF9DF | SIM-28142928524
+wording,11,AG-B09D4F69D38,AG-C7C6123D200,network,network,True,False,False,2.2096,Insufficient independent reports or time separation,
+wording,11,AG-C991B4B04A5,AG-CA9AFB4C989,network,network,True,True,True,7.4117,Proposed for human review,SIM-1807A7E02AF | SIM-C023AD096BC | SIM-8EF73155604
+wording,12,AG-02221D2B425,AG-B69ED71BF59,network,network,True,True,True,6.3132,Proposed for human review,SIM-2209726B97A | SIM-F7CA26D4078 | SIM-F7D23897BF0
+wording,12,AG-16E2C8FA28C,AG-C2BC1259DBD,network,network,True,True,False,4.025,Insufficient independent reports or time separation,
+wording,12,AG-23467CAC73B,AG-74409718791,network,network,True,True,True,7.1795,Proposed for human review,SIM-48E8F5565AC | SIM-C96FC6678DD | SIM-4E539071114
+wording,12,AG-23467CAC73B,AG-E0CBFFB80E1,network,network,True,True,True,7.0295,Proposed for human review,SIM-48E8F5565AC | SIM-0212A7C8392 | SIM-4E539071114
+wording,12,AG-423027E8A33,AG-943B8AC4E85,network,network,True,True,True,6.8655,Proposed for human review,SIM-7E28DEA7523 | SIM-1C7439FE8E4 | SIM-7F249BAB3CE
+wording,12,AG-423027E8A33,AG-B160D8163D4,network,network,True,True,True,7.4405,Proposed for human review,SIM-7E28DEA7523 | SIM-18FBFBCF8DB | SIM-7F249BAB3CE
+wording,12,AG-425DDD10C0B,AG-4BE75D22533,network,network,True,True,True,7.098,Proposed for human review,SIM-1E9845D3556 | SIM-FE101AD8B8D | SIM-3C1BC84DEAF
+wording,12,AG-425DDD10C0B,AG-887140E94DA,network,network,True,False,True,5.398,Proposed for human review,SIM-1E9845D3556 | SIM-BB44371D072 | SIM-3C1BC84DEAF
+wording,12,AG-4BE75D22533,AG-887140E94DA,network,network,True,False,False,5.148,Insufficient source or route breadth for low-weight resources,SIM-FE101AD8B8D | SIM-CE3EA379D78 | SIM-BB44371D072
+wording,12,AG-59301CBD880,AG-C9FBBBD3554,network,network,True,False,True,5.3314,Proposed for human review,SIM-40FF670E17C | SIM-11205CECC1E | SIM-366DCFEFABF
+wording,12,AG-59301CBD880,AG-E620829DD9F,network,network,True,False,False,2.4538,Insufficient independent reports or time separation,
+wording,12,AG-74409718791,AG-E0CBFFB80E1,network,network,True,True,True,6.5795,Proposed for human review,SIM-6B2D839EBDC | SIM-0212A7C8392 | SIM-57A6933BE50
+wording,12,AG-832705B0875,AG-DE29E44D7F2,network,network,True,False,False,3.3,Insufficient independent reports or time separation,
+wording,12,AG-83BBDACB925,AG-D2F318209E4,network,network,True,True,True,7.1119,Proposed for human review,SIM-729ED060800 | SIM-B2C9B171AAA | SIM-BD70B294FC4
+wording,12,AG-943B8AC4E85,AG-B160D8163D4,network,network,True,True,True,6.6905,Proposed for human review,SIM-1C7439FE8E4 | SIM-18FBFBCF8DB | SIM-9618A661E4C
+wording,12,AG-9E596C01083,AG-E3D71907BDA,network,network,True,True,True,6.5787,Proposed for human review,SIM-5CC9AAF202F | SIM-7C2BFF0D432 | SIM-7A982DEEE80
+wording,12,AG-9E596C01083,AG-EED844E7DBE,network,network,True,True,True,7.6287,Proposed for human review,SIM-5CC9AAF202F | SIM-4F9FB0C1906 | SIM-7A982DEEE80
+wording,12,AG-A6DCC6CBE82,AG-CED38A8BFBB,network,network,True,False,False,3.5843,No usable evidence on one or both sides,
+wording,12,AG-A6DCC6CBE82,AG-D46CE19AC25,network,network,True,True,True,6.8843,Proposed for human review,SIM-10CB1962E8F | SIM-03017DE8917 | SIM-85E8B36AFAB
+wording,12,AG-C335AB31D56,AG-D93A945C3FF,network,network,True,True,True,7.6,Proposed for human review,SIM-28D84434597 | SIM-631818A0725 | SIM-B4C48AE7774
+wording,12,AG-C9FBBBD3554,AG-E620829DD9F,network,network,True,True,True,6.6064,Proposed for human review,SIM-11205CECC1E | SIM-4C5C3B0B06C | SIM-366DCFEFABF
+wording,12,AG-CED38A8BFBB,AG-D46CE19AC25,network,network,True,False,False,3.2843,No usable evidence on one or both sides,
+wording,12,AG-E3D71907BDA,AG-EED844E7DBE,network,network,True,True,True,6.5787,Proposed for human review,SIM-7C2BFF0D432 | SIM-4F9FB0C1906 | SIM-A4616D85EDC
+wording,12,AG-EEA019E03A8,AG-F379F999373,network,network,True,True,True,7.1,Proposed for human review,SIM-22D03BF26AF | SIM-A61E44628E9 | SIM-F7F51411CD8
+heldout,13,AG-07085BFF06C,AG-403C4139DB0,network,network,True,True,True,6.3801,Proposed for human review,SIM-352319F9108 | SIM-6D033A3FE32 | SIM-365003A51A5
+heldout,13,AG-07085BFF06C,AG-527F360FEC5,network,network,True,True,True,6.2301,Proposed for human review,SIM-352319F9108 | SIM-19F496C2113 | SIM-365003A51A5
+heldout,13,AG-14B21347130,AG-6E388D6DF9F,network,network,True,True,True,6.4442,Proposed for human review,SIM-136755D8F19 | SIM-A1C26512141 | SIM-4C21F03556E
+heldout,13,AG-2159D85F86B,AG-A16511AF026,network,network,True,False,False,2.4738,Insufficient independent reports or time separation,
+heldout,13,AG-2159D85F86B,AG-B803760739A,network,network,True,True,True,6.8238,Proposed for human review,SIM-68E57402159 | SIM-1B03FC7A283 | SIM-8EC22F85A95
+heldout,13,AG-215CC542F62,AG-7F288BF1E1D,network,network,True,True,True,7.6158,Proposed for human review,SIM-6790CEAFC03 | SIM-044E522509F | SIM-137C3A2C805
+heldout,13,AG-2C1FC05347C,AG-678F6D442CC,network,network,True,True,True,7.35,Proposed for human review,SIM-13AECA79F32 | SIM-EE2786AA539 | SIM-CF56A0E5DC5
+heldout,13,AG-3C45B20A7CC,AG-EF00D3215EE,network,network,True,False,True,5.9904,Proposed for human review,SIM-1ED619E1341 | SIM-87F50CBE62B | SIM-6C71C35A90F
+heldout,13,AG-403C4139DB0,AG-527F360FEC5,network,network,True,True,True,6.6649,Proposed for human review,SIM-6D033A3FE32 | SIM-19F496C2113 | SIM-D43DEC67D8B
+heldout,13,AG-427851FFCDB,AG-EFCF86BF0F6,network,network,True,False,True,6.2907,Proposed for human review,SIM-A46A86C9A89 | SIM-07E1BE1255A | SIM-C3ABE27ED4A
+heldout,13,AG-4588DE4A8FB,AG-70DA660501D,network,network,True,False,True,6.8926,Proposed for human review,SIM-27044A313E0 | SIM-3B754F46A2B | SIM-38F7C9F2CCF
+heldout,13,AG-50D8AB923AC,AG-E3CB9F6A3C3,network,network,True,False,False,3.0272,Insufficient independent reports or time separation,
+heldout,13,AG-8BD49539536,AG-AA837067010,network,network,True,True,True,6.9379,Proposed for human review,SIM-197A8D10A5A | SIM-50E7F075EAC | SIM-7F51B14BF3E
+heldout,13,AG-8BD49539536,AG-ACC45E23B1D,network,network,True,True,True,6.7379,Proposed for human review,SIM-197A8D10A5A | SIM-264CF2CFAEC | SIM-7F51B14BF3E
+heldout,13,AG-A16511AF026,AG-B803760739A,network,network,True,False,True,6.2349,Proposed for human review,SIM-7F0D41264F3 | SIM-1B03FC7A283 | SIM-8EC22F85A95
+heldout,13,AG-A924858EF6B,AG-C1F97005EA7,network,network,True,True,True,7.1364,Proposed for human review,SIM-435A08BE6F2 | SIM-7A2296D31AD | SIM-CFFAEE5C275
+heldout,13,AG-AA837067010,AG-ACC45E23B1D,network,network,True,True,True,7.1853,Proposed for human review,SIM-50E7F075EAC | SIM-264CF2CFAEC | SIM-62A3640BD58
+heldout,13,AG-B5FC7616FCE,AG-EA1036495F9,network,network,True,True,True,7.275,Proposed for human review,SIM-3FE267393A1 | SIM-1DDFEFC596A | SIM-672380024C3
+heldout,14,AG-017E648540F,AG-184C87E04A2,network,network,True,True,True,8.2848,Proposed for human review,SIM-46D65AE211C | SIM-058E1F37511 | SIM-BD8CC515E72
+heldout,14,AG-1418DE93F34,AG-4AB5BC581D1,network,network,True,True,True,6.7736,Proposed for human review,SIM-9319CBCC014 | SIM-7087A9F061A | SIM-D243B343003
+heldout,14,AG-3172E312702,AG-4EBDB37704D,network,network,True,True,False,4.0561,Insufficient independent reports or time separation,
+heldout,14,AG-336840D7005,AG-7BCE2E53AC5,network,network,True,True,True,6.8045,Proposed for human review,SIM-551C1414204 | SIM-B73A85F4976 | SIM-FC8B871F94D
+heldout,14,AG-336840D7005,AG-F33B8EA9B37,network,network,True,True,True,6.8045,Proposed for human review,SIM-551C1414204 | SIM-561DC7734F1 | SIM-FC8B871F94D
+heldout,14,AG-494806367D6,AG-C1C0FA03863,network,network,True,True,True,8.0614,Proposed for human review,SIM-92F7D6362C0 | SIM-87E77BFB5A5 | SIM-C1060CAFFA8
+heldout,14,AG-5193C51EEB8,AG-5DE9A0DD20A,network,network,True,True,True,6.4228,Proposed for human review,SIM-0393D078EB3 | SIM-73C6B1B4701 | SIM-E6BF84BCCDD
+heldout,14,AG-5193C51EEB8,AG-9A9C86833F4,network,network,True,True,True,7.2728,Proposed for human review,SIM-0393D078EB3 | SIM-1304409467B | SIM-613E32B4F20
+heldout,14,AG-5DE9A0DD20A,AG-9A9C86833F4,network,network,True,True,True,6.5228,Proposed for human review,SIM-73C6B1B4701 | SIM-1304409467B | SIM-E6BF84BCCDD
+heldout,14,AG-6997EB3EAD1,AG-A38FE20ABCE,network,network,True,False,False,2.65,Insufficient independent reports or time separation,
+heldout,14,AG-7ADF7720970,AG-F0EE8933A6C,network,network,True,True,True,6.9,Proposed for human review,SIM-4900AE4F839 | SIM-25018128EBD | SIM-F55B7A40F00
+heldout,14,AG-7BCE2E53AC5,AG-F33B8EA9B37,network,network,True,True,True,7.2618,Proposed for human review,SIM-B73A85F4976 | SIM-561DC7734F1 | SIM-0BCE5A8A7F4
+heldout,14,AG-7EE9D9D11ED,AG-E22279264A1,network,network,True,False,False,2.4,Insufficient independent reports or time separation,
+heldout,14,AG-84807B14128,AG-BE5ED8041C8,network,network,True,True,True,7.8654,Proposed for human review,SIM-19056D58909 | SIM-3BA9266A345 | SIM-840D50684E1
+heldout,14,AG-9F0339A1BC6,AG-A29AA360E5A,network,network,True,False,True,6.0162,Proposed for human review,SIM-83149BAD484 | SIM-CE2EAE12627 | SIM-846FBD5A90F
+heldout,14,AG-9F0339A1BC6,AG-F46A77FFA58,network,network,True,False,True,6.4412,Proposed for human review,SIM-83149BAD484 | SIM-841F8BF7A36 | SIM-9EE664E199D
+heldout,14,AG-A29AA360E5A,AG-F46A77FFA58,network,network,True,True,True,6.9162,Proposed for human review,SIM-CE2EAE12627 | SIM-841F8BF7A36 | SIM-9EE664E199D
+heldout,14,AG-DCF837DE1B1,AG-F5A289CC11F,network,network,True,False,True,6.9786,Proposed for human review,SIM-6CDEE4126EE | SIM-0E68AA0712D | SIM-5099CE4B405
+heldout,15,AG-008CE8C0146,AG-43E8B1490C2,network,network,True,True,True,6.538,Proposed for human review,SIM-5F438F0A343 | SIM-DC002B6524A | SIM-DF755918EC1
+heldout,15,AG-008CE8C0146,AG-B06825CE085,network,network,True,True,True,7.588,Proposed for human review,SIM-5F438F0A343 | SIM-2C8D7B73AC9 | SIM-DF755918EC1
+heldout,15,AG-08DB8275079,AG-5C40452A020,network,network,True,True,True,6.8907,Proposed for human review,SIM-15850E2FA58 | SIM-13894EA45B2 | SIM-564210FDD41
+heldout,15,AG-08DB8275079,AG-AC495B4C707,network,network,True,True,True,6.9907,Proposed for human review,SIM-15850E2FA58 | SIM-1614869D0DD | SIM-564210FDD41
+heldout,15,AG-0E70045A070,AG-10891ECF4A8,network,network,True,True,True,7.35,Proposed for human review,SIM-83BEB0D70E9 | SIM-AC9C6ACB014 | SIM-D913D1BC87B
+heldout,15,AG-1E4EC5C1ADD,AG-A3004C01A6B,network,network,True,True,True,6.5,Proposed for human review,SIM-42797F45CE4 | SIM-77A64E3825E | SIM-A897112321A
+heldout,15,AG-29EEA78A939,AG-CFC309BBD7B,network,network,True,True,False,3.7224,No usable evidence on one or both sides,
+heldout,15,AG-3DEE3887FFA,AG-834C0E1B11D,network,network,True,False,True,6.4418,Proposed for human review,SIM-95B99202D6F | SIM-4C9D16EAFA1 | SIM-DA05388078D
+heldout,15,AG-3DEE3887FFA,AG-8410A194E6C,network,network,True,False,False,4.9418,Insufficient source or route breadth for low-weight resources,SIM-95B99202D6F | SIM-6C47238FF65 | SIM-DA05388078D
+heldout,15,AG-3F4D5DC22AC,AG-BCDE7CBA39C,network,network,True,True,True,7.8812,Proposed for human review,SIM-0CBB6F8C17C | SIM-197FE42B299 | SIM-93B8C00A7E5
+heldout,15,AG-3FBBE17676C,AG-6828637C826,network,network,True,False,False,2.55,Insufficient independent reports or time separation,
+heldout,15,AG-43E8B1490C2,AG-B06825CE085,network,network,True,True,True,6.438,Proposed for human review,SIM-DC002B6524A | SIM-AA6D953F868 | SIM-FC0101C95FD
+heldout,15,AG-59F3A6EC95D,AG-F1D0204D5FB,network,network,True,True,True,7.8974,Proposed for human review,SIM-29793A50DFA | SIM-117CDC4FF42 | SIM-81D14873BF4
+heldout,15,AG-5C40452A020,AG-AC495B4C707,network,network,True,True,True,6.8907,Proposed for human review,SIM-13894EA45B2 | SIM-1614869D0DD | SIM-51C7585A29B
+heldout,15,AG-650B897B979,AG-AC86AF6E6A4,network,network,True,False,True,6.1561,Proposed for human review,SIM-13DD188ACC0 | SIM-C5C5B351A7C | SIM-3E66D5CBB77
+heldout,15,AG-799057381BA,AG-8B0C95F6946,network,network,True,False,True,6.135,Proposed for human review,SIM-0C5A25AA527 | SIM-6721C62714D | SIM-CD832E64ABC
+heldout,15,AG-834C0E1B11D,AG-8410A194E6C,network,network,True,False,False,2.3418,Insufficient independent reports or time separation,
+heldout,15,AG-C8BAFFFAF26,AG-D755F26D4A3,network,network,True,True,True,6.939,Proposed for human review,SIM-66A1ABE6C00 | SIM-5708FB459E6 | SIM-692051368CE
+heldout,16,AG-0D66DB03439,AG-DF34D245726,network,network,True,True,True,7.95,Proposed for human review,SIM-30D5D5AC061 | SIM-0C5A72C1A47 | SIM-262A8CF1993
+heldout,16,AG-143DEC3B6D2,AG-9EFB596AA26,network,network,True,True,True,7.175,Proposed for human review,SIM-353B5B41FD8 | SIM-51F539659D2 | SIM-92AC129AC84
+heldout,16,AG-22659536D9E,AG-605AD63FE32,network,network,True,True,True,8.075,Proposed for human review,SIM-2A70029F77E | SIM-1DBF527AAB3 | SIM-46E3467EC92
+heldout,16,AG-271596F4F50,AG-7E74409A9EC,network,network,True,True,True,6.6,Proposed for human review,SIM-D1BB8FFF28A | SIM-10F07AC905E | SIM-E5CD44F571C
+heldout,16,AG-2945AE9AE43,AG-B375FD0B30D,network,network,True,False,True,6.7082,Proposed for human review,SIM-7035802C037 | SIM-342B1BE4B26 | SIM-7C7B394437C
+heldout,16,AG-2BFF70A836C,AG-E99122E40C2,network,network,True,True,True,6.3205,Proposed for human review,SIM-6AD9AEC97B4 | SIM-C52963091C3 | SIM-C41EC09F345
+heldout,16,AG-36E37F12E45,AG-6E258F54A49,network,network,True,True,True,7.7811,Proposed for human review,SIM-1AF2CEFF8A8 | SIM-BF9C33B7986 | SIM-66E147D49A4
+heldout,16,AG-4BB808460F2,AG-D97662EEF87,network,network,True,True,True,7.2632,Proposed for human review,SIM-2E8A295D227 | SIM-578FC3514CD | SIM-39ABEB3ED88
+heldout,16,AG-5D805CBA7E5,AG-A01855084EF,network,network,True,True,True,6.6488,Proposed for human review,SIM-21B332DF96D | SIM-2694C5EFB60 | SIM-6BE8627977B
+heldout,16,AG-5D805CBA7E5,AG-F3A5A194BDF,network,network,True,True,True,7.3488,Proposed for human review,SIM-21B332DF96D | SIM-424C88A66DF | SIM-2822C20D59A
+heldout,16,AG-7E06B4F9A8B,AG-FEAB7F3FDEB,network,network,True,False,False,4.2141,Insufficient independent reports or time separation,
+heldout,16,AG-953F0A8439D,AG-ED07D170F17,network,network,True,False,True,5.2358,Proposed for human review,SIM-8C1BC3A754F | SIM-A7B94B64091 | SIM-058F6267442
+heldout,16,AG-953F0A8439D,AG-F094E8ABFD5,network,network,True,False,True,5.6608,Proposed for human review,SIM-8C1BC3A754F | SIM-B787D91449C | SIM-C61B56BB4A8
+heldout,16,AG-A01855084EF,AG-F3A5A194BDF,network,network,True,True,True,6.6988,Proposed for human review,SIM-2694C5EFB60 | SIM-2822C20D59A | SIM-6BE8627977B
+heldout,16,AG-A4776F4D9E3,AG-F1DB4211D57,network,network,True,True,True,7.089,Proposed for human review,SIM-0474995D333 | SIM-9F16A490D61 | SIM-0A60F7B2208
+heldout,16,AG-ED07D170F17,AG-F094E8ABFD5,network,network,True,True,True,7.4108,Proposed for human review,SIM-A7B94B64091 | SIM-C61B56BB4A8 | SIM-B787D91449C
+alternate,17,AG-32A0266E49D,AG-B1FE2BB784E,network,network,True,True,False,3.5193,Insufficient independent reports or time separation,
+alternate,17,AG-32A0266E49D,AG-B3421AB4039,network,network,True,False,False,3.4443,Insufficient independent reports or time separation,
+alternate,17,AG-365EF392657,AG-410CD76E525,network,network,True,True,True,6.9132,Proposed for human review,SIM-4AD24801E85 | SIM-67A0BB3BF68 | SIM-F68A0AA7833
+alternate,17,AG-3D84417770D,AG-841385662EF,network,network,True,True,True,7.9882,Proposed for human review,SIM-83829BC4FFF | SIM-74C8BCB7E35 | SIM-DB9381B9A43
+alternate,17,AG-3FA91B18D4F,AG-4DA6FAE3EDD,network,network,True,False,True,5.9075,Proposed for human review,SIM-4666D2076EC | SIM-35126B56505 | SIM-D872F381862
+alternate,17,AG-3FA91B18D4F,AG-9B54E18AFF9,network,network,True,False,True,5.3075,Proposed for human review,SIM-4666D2076EC | SIM-A2B80960E2D | SIM-D872F381862
+alternate,17,AG-3FDFC90DEBC,AG-B1F86B71922,network,network,True,False,True,5.8504,Proposed for human review,SIM-70B7AD0836C | SIM-C1D2FB4AD73 | SIM-A27D3BF21BF
+alternate,17,AG-3FFF2BF213D,AG-F48C756D383,isolated,isolated,False,True,False,3.3476,Insufficient independent reports or time separation,
+alternate,17,AG-4DA6FAE3EDD,AG-9B54E18AFF9,network,network,True,False,True,6.7075,Proposed for human review,SIM-AEB9423A278 | SIM-A2B80960E2D | SIM-35126B56505
+alternate,17,AG-544117FF60F,AG-85A398A988F,network,network,True,True,True,7.5634,Proposed for human review,SIM-73954198F9D | SIM-4A39FFDA2C3 | SIM-A6B8B83876A
+alternate,17,AG-544117FF60F,AG-9D6EB3C1DEC,network,network,True,True,True,7.3634,Proposed for human review,SIM-73954198F9D | SIM-40788B0CA4B | SIM-A6B8B83876A
+alternate,17,AG-58C94C3768E,AG-A576790EC23,network,network,True,True,True,7.3974,Proposed for human review,SIM-08D07CB1E9E | SIM-20BCEF358A8 | SIM-14D3A8F69C8
+alternate,17,AG-63757A7821A,AG-EF65CDC6BC2,network,network,True,True,True,7.1523,Proposed for human review,SIM-CAF968BDDC5 | SIM-3799A429E0A | SIM-17683C330EC
+alternate,17,AG-85A398A988F,AG-9D6EB3C1DEC,network,network,True,True,True,7.4634,Proposed for human review,SIM-4A39FFDA2C3 | SIM-40788B0CA4B | SIM-B5242340548
+alternate,17,AG-93744284B18,AG-DD728E3CD06,network,network,True,False,True,5.4696,Proposed for human review,SIM-02A56C15EF7 | SIM-E3FBB6D4F6C | SIM-682310E13F3
+alternate,17,AG-9793000C05A,AG-A499669E1BB,network,network,True,False,False,2.4439,Insufficient independent reports or time separation,
+alternate,17,AG-9793000C05A,AG-AFFF72387CE,network,network,True,False,True,5.4439,Proposed for human review,SIM-6F41A07E7A6 | SIM-7D58B31AB2D | SIM-2E0FFC63CF4
+alternate,17,AG-A31E672E9B3,AG-DE15348DE23,network,network,True,True,True,6.7941,Proposed for human review,SIM-305FC5C418B | SIM-C2F6D4E25E8 | SIM-4BD33BACD6F
+alternate,17,AG-A499669E1BB,AG-AFFF72387CE,network,network,True,False,True,5.4939,Proposed for human review,SIM-503687C947E | SIM-23EB1C8089B | SIM-2E0FFC63CF4
+alternate,17,AG-AFFF72387CE,AG-DE15348DE23,network,network,False,True,False,5.4621,Weak temporal or geographic overlap,SIM-23EB1C8089B | SIM-C2F6D4E25E8 | SIM-2E0FFC63CF4
+alternate,17,AG-B1839ABACBC,AG-B7422F83BC8,network,network,True,False,False,3.1206,Insufficient independent reports or time separation,
+alternate,17,AG-B1839ABACBC,AG-D7EA3476B21,network,network,True,True,True,6.2963,Proposed for human review,SIM-5D724F0DDD0 | SIM-654DAE8BB37 | SIM-75887EDA47D
+alternate,17,AG-B1FE2BB784E,AG-B3421AB4039,network,network,True,True,False,3.3443,Insufficient independent reports or time separation,
+alternate,17,AG-B7422F83BC8,AG-D7EA3476B21,network,network,True,False,True,6.1559,Proposed for human review,SIM-AB2F1192F7C | SIM-654DAE8BB37 | SIM-75887EDA47D
+alternate,18,AG-149BB618588,AG-BE9E99F977A,network,network,True,False,False,2.9493,Insufficient independent reports or time separation,
+alternate,18,AG-149BB618588,AG-FE96F49BFDE,network,network,True,False,False,3.2493,Insufficient independent reports or time separation,
+alternate,18,AG-1AF7784BB19,AG-D9940AD5B33,network,network,True,True,True,6.8,Proposed for human review,SIM-EB70F8A8C31 | SIM-76687FA3EB4 | SIM-2131418BF8F
+alternate,18,AG-1D05293E492,AG-3269B452649,network,network,True,True,True,6.4913,Proposed for human review,SIM-1DC0C2D17F7 | SIM-E54FC07C111 | SIM-1244EE3DBD0
+alternate,18,AG-1D05293E492,AG-A1C9326B0AA,network,network,True,False,True,5.3413,Proposed for human review,SIM-1DC0C2D17F7 | SIM-1A0C5BE2B63 | SIM-EAE908EE85D
+alternate,18,AG-29F42C5C34C,AG-582C8447BAA,network,network,False,True,False,5.447,Sector disagreement without strong corroboration,SIM-0715F414DD6 | SIM-31CAC353FB9 | SIM-7AB10C90EAB
+alternate,18,AG-29F42C5C34C,AG-77F4633F22C,network,network,True,True,True,7.3073,Proposed for human review,SIM-0715F414DD6 | SIM-3D09F11CFD2 | SIM-E50E0D7DA77
+alternate,18,AG-29F42C5C34C,AG-9E96A019E5A,network,routine,False,True,False,4.91,Sector disagreement without strong corroboration,SIM-0715F414DD6 | SIM-31DB81C91CF | SIM-7AB10C90EAB
+alternate,18,AG-29F42C5C34C,AG-C5A6BAA9BBE,network,network,False,True,False,5.5637,Sector disagreement without strong corroboration,SIM-0715F414DD6 | SIM-0F65EF9B1E3 | SIM-7AB10C90EAB
+alternate,18,AG-2E853AE35D2,AG-334C15AFC70,network,network,True,True,True,8.0273,Proposed for human review,SIM-1734FFAFC2D | SIM-13E532DD328 | SIM-1FD43E511BB
+alternate,18,AG-3269B452649,AG-A1C9326B0AA,network,network,True,True,True,6.3413,Proposed for human review,SIM-1244EE3DBD0 | SIM-1A0C5BE2B63 | SIM-E54FC07C111
+alternate,18,AG-43D52108FA1,AG-FF50BD8F215,isolated,isolated,False,True,False,3.1007,Insufficient independent reports or time separation,
+alternate,18,AG-52DC5014899,AG-8CBB5AEC384,network,network,True,False,True,5.9272,Proposed for human review,SIM-79627E5AF7E | SIM-2AF29DB5F25 | SIM-9291A57325B
+alternate,18,AG-531BA7B17BE,AG-B8D41591BAC,network,network,True,True,True,6.525,Proposed for human review,SIM-30088ACABD4 | SIM-C8A72D52385 | SIM-9A58356A949
+alternate,18,AG-557C81AD26D,AG-63F91D5E8F8,network,network,True,True,True,7.6252,Proposed for human review,SIM-19F3ACCFF20 | SIM-6AD640AD1FA | SIM-7BDE4290F67
+alternate,18,AG-582C8447BAA,AG-C5A6BAA9BBE,network,network,True,True,True,6.6752,Proposed for human review,SIM-31CAC353FB9 | SIM-0F65EF9B1E3 | SIM-856AF30091A
+alternate,18,AG-5CEAABC5813,AG-AF913B383F3,network,network,True,True,True,6.4141,Proposed for human review,SIM-F170A0979C1 | SIM-6AEF1699E9C | SIM-F0157DAF080
+alternate,18,AG-82AF37719CC,AG-A869BDEF2A9,network,network,True,False,True,6.025,Proposed for human review,SIM-A865CC86256 | SIM-517B405A739 | SIM-73E0988C56D
+alternate,18,AG-911A96D960A,AG-B44D7A75793,network,network,True,False,False,0,No shared resource,
+alternate,18,AG-911A96D960A,AG-DEE957E8116,network,network,True,False,False,0,No shared resource,
+alternate,18,AG-B44D7A75793,AG-DEE957E8116,network,network,True,False,True,6.65,Proposed for human review,SIM-0A3DE04794F | SIM-2130667312B | SIM-64704CB6B64
+alternate,18,AG-BE9E99F977A,AG-FE96F49BFDE,network,network,True,True,False,3.3246,Insufficient independent reports or time separation,
+alternate,19,AG-10FE3890072,AG-144E66A3626,network,network,True,True,True,6.8272,Proposed for human review,SIM-0BA7D0EB103 | SIM-CC223E51382 | SIM-FC41FC48708
+alternate,19,AG-1284C78AB18,AG-4FACE99DCB3,network,network,True,True,True,6.8463,Proposed for human review,SIM-C2E3EBA5C6C | SIM-CF50714C4C7 | SIM-3DCEC408A75
+alternate,19,AG-1284C78AB18,AG-9D15AA05DBF,network,network,True,True,False,3.5963,Insufficient independent reports or time separation,
+alternate,19,AG-20342B15E77,AG-88E9216036B,network,network,True,True,True,7.322,Proposed for human review,SIM-C0E10CEB11A | SIM-08F0D1BFF1D | SIM-8854DE18532
+alternate,19,AG-21853193525,AG-CB136F89B69,network,network,True,False,True,5.9744,Proposed for human review,SIM-450190994F4 | SIM-87E8AB6506C | SIM-6DAA8AA0F4B
+alternate,19,AG-21853193525,AG-DFA93AB7799,network,network,True,True,True,7.4494,Proposed for human review,SIM-450190994F4 | SIM-3D0E668BA2C | SIM-6DAA8AA0F4B
+alternate,19,AG-28AB8D2CEEF,AG-4D2F5C049C9,network,network,True,True,True,7.3273,Proposed for human review,SIM-24076C622F0 | SIM-A54747FC490 | SIM-627430C5DDF
+alternate,19,AG-28AB8D2CEEF,AG-509D514B8AC,network,network,False,True,False,4.8854,Weak temporal or geographic overlap,SIM-24076C622F0 | SIM-24D4694488F | SIM-627430C5DDF
+alternate,19,AG-2BC247E902C,AG-5E44EBAD0ED,network,network,True,True,True,6.5389,Proposed for human review,SIM-F7D7101E414 | SIM-0B1AD4E2AB4 | SIM-25E6CDEB9F9
+alternate,19,AG-2BC247E902C,AG-C9EF591AA51,network,network,True,False,False,2.8889,Insufficient independent reports or time separation,
+alternate,19,AG-3BE8FB121D9,AG-603417D6819,network,network,True,False,True,6.3,Proposed for human review,SIM-050F4951F73 | SIM-4A614181183 | SIM-BE8F5EC01F0
+alternate,19,AG-4FACE99DCB3,AG-9D15AA05DBF,network,network,True,True,True,6.1963,Proposed for human review,SIM-3DCEC408A75 | SIM-7D2C6843533 | SIM-CF50714C4C7
+alternate,19,AG-509D514B8AC,AG-6DC22A25B7C,network,network,True,True,True,7.7767,Proposed for human review,SIM-24D4694488F | SIM-FDECBCE5138 | SIM-7FB105143F2
+alternate,19,AG-5E44EBAD0ED,AG-C9EF591AA51,network,network,True,True,True,7.203,Proposed for human review,SIM-0B1AD4E2AB4 | SIM-1034C0BE542 | SIM-25E6CDEB9F9
+alternate,19,AG-7335CC3BDDC,AG-9E3E3DDC190,network,network,True,False,True,6.0449,Proposed for human review,SIM-3D91B00BE3A | SIM-C3CA48A5B52 | SIM-058C5AB2F38
+alternate,19,AG-745DC510677,AG-9F988A33D43,network,network,True,True,False,4.242,Insufficient independent reports or time separation,
+alternate,19,AG-971ACF1413C,AG-A0782DF852F,network,network,True,True,True,6.9311,Proposed for human review,SIM-CEDE21F3D3D | SIM-99689ECD1B2 | SIM-7588FAF1796
+alternate,19,AG-971ACF1413C,AG-F05B63C2136,network,network,True,True,True,7.3218,Proposed for human review,SIM-CEDE21F3D3D | SIM-1787828ED46 | SIM-49DBCE4533A
+alternate,19,AG-A0782DF852F,AG-F05B63C2136,network,network,True,True,True,7.1311,Proposed for human review,SIM-7588FAF1796 | SIM-1787828ED46 | SIM-99689ECD1B2
+alternate,19,AG-B45303C0CDD,AG-F17A0630A4C,network,network,True,True,True,7.0884,Proposed for human review,SIM-8038FB189B8 | SIM-3A45E8451E2 | SIM-0D13D6F5A89
+alternate,19,AG-CB136F89B69,AG-DFA93AB7799,network,network,True,False,True,5.2494,Proposed for human review,SIM-87E8AB6506C | SIM-3D0E668BA2C | SIM-A913326FEA5
+alternate,20,AG-069DBCF7D32,AG-4EB8F5CC70E,network,network,True,True,False,3.4311,Insufficient independent reports or time separation,
+alternate,20,AG-069DBCF7D32,AG-E3E2CBF4099,network,network,True,False,True,6.7184,Proposed for human review,SIM-A8AE93B30BB | SIM-618A662516B | SIM-249C56A9657
+alternate,20,AG-0D0DA417D31,AG-6DDA5A83CE9,network,network,True,True,False,3.6517,Insufficient independent reports or time separation,
+alternate,20,AG-0D0DA417D31,AG-9D0BFD9176C,network,network,True,False,True,5.746,Proposed for human review,SIM-1B622D044FF | SIM-5336EDE60D8 | SIM-D88014DC6DC
+alternate,20,AG-1983FDCCD91,AG-C5C12601E46,network,network,True,True,False,4.1273,Insufficient independent reports or time separation,
+alternate,20,AG-41D69DF375B,AG-8F8D3C3EE77,network,network,True,False,True,6.3309,Proposed for human review,SIM-3E25E4AD146 | SIM-132659E7C2F | SIM-0CF494DAA6C
+alternate,20,AG-41D69DF375B,AG-F7781C5F30E,network,network,True,True,False,2.5536,Insufficient independent reports or time separation,
+alternate,20,AG-4D1516A49BC,AG-5E650EF2A22,network,network,True,True,True,5.7232,Proposed for human review,SIM-690AF6D159D | SIM-2F4AB523385 | SIM-E5564DD4485
+alternate,20,AG-4D1516A49BC,AG-FBC75002C99,network,network,True,True,True,5.8482,Proposed for human review,SIM-690AF6D159D | SIM-21379338435 | SIM-E5564DD4485
+alternate,20,AG-4EB8F5CC70E,AG-E3E2CBF4099,network,network,True,True,True,6.9311,Proposed for human review,SIM-97370BF75C8 | SIM-618A662516B | SIM-249C56A9657
+alternate,20,AG-4F2E78F4FD2,AG-957A86D709B,network,network,True,False,True,6.5894,Proposed for human review,SIM-AE267DD197E | SIM-4D65973158F | SIM-78B71FEC6E2
+alternate,20,AG-5E650EF2A22,AG-FBC75002C99,network,network,True,True,True,7.8982,Proposed for human review,SIM-2F4AB523385 | SIM-21379338435 | SIM-8D381BC11FC
+alternate,20,AG-6DDA5A83CE9,AG-9D0BFD9176C,network,network,True,False,True,5.746,Proposed for human review,SIM-32379459E6A | SIM-AE4B013B0B4 | SIM-D88014DC6DC
+alternate,20,AG-72D00972048,AG-C751D87150E,network,network,True,True,True,7.814,Proposed for human review,SIM-3783DCC31FB | SIM-860D10CA6A1 | SIM-C4D898FA551
+alternate,20,AG-7BC8A463377,AG-96A9243F6B4,network,network,True,False,False,4.2696,Insufficient independent reports or time separation,
+alternate,20,AG-7D5C45F536A,AG-C8CDB72DF1A,network,network,True,True,True,6.2298,Proposed for human review,SIM-5604AE31FF1 | SIM-6ED3CDDD431 | SIM-927E69F0476
+alternate,20,AG-7D5C45F536A,AG-FE19BA5BE8F,network,network,False,True,False,5.5491,Sector disagreement without strong corroboration,SIM-5604AE31FF1 | SIM-16EC1E77CBA | SIM-927E69F0476
+alternate,20,AG-8B9968CF686,AG-C96E21B19C5,network,network,True,True,True,7.025,Proposed for human review,SIM-B72046EAB3B | SIM-5C96CB7FA8C | SIM-9FFA872A444
+alternate,20,AG-8F8D3C3EE77,AG-F7781C5F30E,network,network,True,True,True,5.7786,Proposed for human review,SIM-132659E7C2F | SIM-41228B4312A | SIM-0CF494DAA6C
+alternate,20,AG-B99E424BA12,AG-D71C6293B1B,network,network,True,False,True,5.6726,Proposed for human review,SIM-62B28B4512D | SIM-3E796A9665D | SIM-35E203D736C
+alternate,20,AG-E0568FBEB0B,AG-F659E4D1738,network,network,True,True,True,6.9995,Proposed for human review,SIM-93A2F7DCB62 | SIM-742F6964BC2 | SIM-C8561DA537B
+alternate,20,AG-E0568FBEB0B,AG-FE19BA5BE8F,network,network,True,True,True,7.2745,Proposed for human review,SIM-93A2F7DCB62 | SIM-16EC1E77CBA | SIM-C8561DA537B
+alternate,20,AG-F659E4D1738,AG-FE19BA5BE8F,network,network,True,True,True,7.0995,Proposed for human review,SIM-742F6964BC2 | SIM-16EC1E77CBA | SIM-B5A57F447B9
+noise,21,AG-25AF4482538,AG-6A8B60C379F,network,network,True,True,True,6.5885,Proposed for human review,SIM-69B3667F2ED | SIM-8DE9566D15E | SIM-D50EC139E65
+noise,21,AG-25AF4482538,AG-B82F9D55A31,network,network,True,True,True,7.0733,Proposed for human review,SIM-69B3667F2ED | SIM-C49E85929CC | SIM-0BD6234F7C1
+noise,21,AG-36DBDC3129B,AG-AB2191CF9B0,network,network,True,True,True,7.2218,Proposed for human review,SIM-234E862269B | SIM-24A04C876E2 | SIM-AAFC1E2DB32
+noise,21,AG-36DBDC3129B,AG-BB955E49FD5,network,network,True,True,True,7.1218,Proposed for human review,SIM-234E862269B | SIM-161330D1AAC | SIM-AAFC1E2DB32
+noise,21,AG-3DA35CCC150,AG-D752D9F55AA,network,network,True,False,True,5.75,Proposed for human review,SIM-7FCC97BF391 | SIM-33BF09D7D24 | SIM-A25E8D28FDA
+noise,21,AG-47D657CD942,AG-67E9639E190,network,network,True,False,True,6.9183,Proposed for human review,SIM-05833FAA2FD | SIM-F93AC9DE098 | SIM-67B473D0B27
+noise,21,AG-47D657CD942,AG-EECEB753ADE,network,network,True,False,True,5.9962,Proposed for human review,SIM-05833FAA2FD | SIM-E50F0690346 | SIM-67B473D0B27
+noise,21,AG-4C535DCE96E,AG-942137E9D29,network,network,True,True,True,6.855,Proposed for human review,SIM-401269048F1 | SIM-A19DB23264A | SIM-5736806E31A
+noise,21,AG-4C535DCE96E,AG-9CF5AA29A95,network,network,True,True,True,6.78,Proposed for human review,SIM-401269048F1 | SIM-458B0EE6DD8 | SIM-5736806E31A
+noise,21,AG-5603C1454FA,AG-68BEE151FD8,network,network,True,True,True,8.0614,Proposed for human review,SIM-05EC8F890B5 | SIM-AA9505F61F5 | SIM-5397826A175
+noise,21,AG-5B6B431CBDD,AG-72064FA3BB1,network,network,True,True,True,7.5053,Proposed for human review,SIM-9E94A06E650 | SIM-3053728592E | SIM-31B033FC9F8
+noise,21,AG-67E9639E190,AG-EECEB753ADE,network,network,True,False,False,5.6683,Insufficient source or route breadth for low-weight resources,SIM-F93AC9DE098 | SIM-E50F0690346 | SIM-7D9DF2AE2F4
+noise,21,AG-6A8B60C379F,AG-B82F9D55A31,network,network,True,True,True,6.3233,Proposed for human review,SIM-8DE9566D15E | SIM-C49E85929CC | SIM-D50EC139E65
+noise,21,AG-74A73016F20,AG-C1EE5D66BD1,network,network,True,False,False,5.375,Single resource without independent context,SIM-0A1A63EBC9E | SIM-C5B637843FF | SIM-F8764EB2250
+noise,21,AG-87036A5B6AF,AG-8DB94F7314B,network,network,True,True,True,7.25,Proposed for human review,SIM-59CDD271064 | SIM-413FB7DDE8F | SIM-355BA6DF5C6
+noise,21,AG-942137E9D29,AG-9CF5AA29A95,network,network,True,True,False,3.08,Insufficient independent reports or time separation,
+noise,21,AG-9778D41B81C,AG-BB6CB0AD344,network,network,True,False,False,3.0998,Insufficient independent reports or time separation,
+noise,21,AG-9778D41B81C,AG-F8070B51219,network,network,True,False,True,6.0498,Proposed for human review,SIM-06A8F375087 | SIM-14AC28828BD | SIM-43F017E96F5
+noise,21,AG-AB2191CF9B0,AG-BB955E49FD5,network,network,True,True,True,7.3551,Proposed for human review,SIM-24A04C876E2 | SIM-90286F29C93 | SIM-A8A133595FC
+noise,21,AG-BB6CB0AD344,AG-F8070B51219,network,network,True,False,True,6.8248,Proposed for human review,SIM-E383DEE0DEF | SIM-43F017E96F5 | SIM-14AC28828BD
+noise,21,AG-BB6CB0AD344,AG-FBAA290A444,network,network,False,False,True,4.8452,Proposed for human review,SIM-E383DEE0DEF | SIM-7B450333537 | SIM-2C5CB23E743
+noise,21,AG-DFC22A12C12,AG-FBAA290A444,network,network,True,True,True,5.8168,Proposed for human review,SIM-803C1060D90 | SIM-7B450333537 | SIM-2C5CB23E743
+noise,21,AG-F4B659129A6,AG-FBB65E5D553,network,network,True,True,True,7.0836,Proposed for human review,SIM-204CD36F0A5 | SIM-A3F6425C819 | SIM-C9C14AEEE41
+noise,22,AG-0872572BD84,AG-C14B47D1DF4,network,network,True,False,True,6.3192,Proposed for human review,SIM-49A86A2F6B2 | SIM-17EFE439728 | SIM-8E4F99A0467
+noise,22,AG-0872572BD84,AG-E5ADF0042B9,network,network,True,False,True,6.1942,Proposed for human review,SIM-49A86A2F6B2 | SIM-B55F3305210 | SIM-8E4F99A0467
+noise,22,AG-0BBD6F92EF7,AG-25841502FDE,network,network,True,False,True,6.6118,Proposed for human review,SIM-6EACF683B5B | SIM-57729B165A8 | SIM-683A2B5C2F6
+noise,22,AG-0BBD6F92EF7,AG-5DD9CE56CD2,network,network,True,False,True,6.7368,Proposed for human review,SIM-6EACF683B5B | SIM-F8D55053BC2 | SIM-B017C73C446
+noise,22,AG-12D26AB576B,AG-5016CC72A49,network,network,True,False,False,3.8718,Insufficient independent reports or time separation,
+noise,22,AG-25841502FDE,AG-5DD9CE56CD2,network,network,True,True,True,7.3368,Proposed for human review,SIM-57729B165A8 | SIM-F8D55053BC2 | SIM-683A2B5C2F6
+noise,22,AG-26CDAEA6D03,AG-967F45F79AB,network,network,True,False,True,5.5774,Proposed for human review,SIM-4350988F078 | SIM-B7F8057E719 | SIM-4EFDA7FB775
+noise,22,AG-26CDAEA6D03,AG-B22A68BDBB2,network,network,True,False,True,6.5774,Proposed for human review,SIM-4350988F078 | SIM-699C6094C2F | SIM-4EFDA7FB775
+noise,22,AG-443815CCDE1,AG-AC74D22F052,network,network,True,True,True,7.716,Proposed for human review,SIM-0EA25295323 | SIM-80C56D95DB9 | SIM-338EB588D76
+noise,22,AG-46F60529E48,AG-5B2943D2C95,isolated,isolated,False,True,True,6.95,Proposed for human review,SIM-8045D5B3E7D | SIM-588BDFE9780 | SIM-4FC17C0CEA0
+noise,22,AG-5BC3AB623F1,AG-7E803305AC4,network,network,True,False,True,5.9728,Proposed for human review,SIM-03AA725CFC2 | SIM-2644C61A1D8 | SIM-23FFD2FC3C9
+noise,22,AG-5BC3AB623F1,AG-AA4D40DE9AB,network,network,True,False,True,7.2978,Proposed for human review,SIM-03AA725CFC2 | SIM-475F95831D2 | SIM-47967FA04BA
+noise,22,AG-65384A59035,AG-810127D1F56,network,network,True,False,False,1.6746,No usable evidence on one or both sides,
+noise,22,AG-65384A59035,AG-FE776D1C65C,network,network,True,False,False,1.7003,Insufficient independent reports or time separation,
+noise,22,AG-6DEDAE36CFE,AG-C3C258467BB,network,network,True,True,True,7.5158,Proposed for human review,SIM-4EC0C7084FA | SIM-3B58C523966 | SIM-857ED9B1C29
+noise,22,AG-7E803305AC4,AG-AA4D40DE9AB,network,network,True,False,True,6.0728,Proposed for human review,SIM-2644C61A1D8 | SIM-3F28071C34A | SIM-23FFD2FC3C9
+noise,22,AG-810127D1F56,AG-FE776D1C65C,network,network,True,False,False,1.3003,No usable evidence on one or both sides,
+noise,22,AG-83BD77B071F,AG-D1A7337D256,network,network,True,True,True,7.3103,Proposed for human review,SIM-1B58AAF9BDF | SIM-172EEFBAFA1 | SIM-80FE613B881
+noise,22,AG-967F45F79AB,AG-B22A68BDBB2,network,network,True,False,False,2.5774,Insufficient independent reports or time separation,
+noise,22,AG-9804FCF6035,AG-B8D65784F67,network,network,True,False,True,6.5,Proposed for human review,SIM-6633D211682 | SIM-1B2FEF077A9 | SIM-88EAC0C8687
+noise,22,AG-9B836A276F0,AG-CA0B25EECE7,network,network,True,True,True,7.6,Proposed for human review,SIM-494F854FE5E | SIM-1CADB5724E8 | SIM-58882565C3C
+noise,22,AG-C14B47D1DF4,AG-E5ADF0042B9,network,network,True,False,True,6.1442,Proposed for human review,SIM-17EFE439728 | SIM-CC0CFC566FA | SIM-B55F3305210
+noise,22,AG-C245C74E776,AG-DDF5291ADB1,network,network,True,True,True,8.05,Proposed for human review,SIM-134DFBAA2FF | SIM-30EE1575C33 | SIM-BF29E894815
+noise,23,AG-040EB0EA4C3,AG-B1929F6BD25,network,network,True,True,True,6.8893,Proposed for human review,SIM-95412CAFAEE | SIM-E9BB05EC52C | SIM-A0EFC308268
+noise,23,AG-040EB0EA4C3,AG-B7B78DD6887,network,network,True,True,False,6.4893,Sector disagreement without strong corroboration,SIM-95412CAFAEE | SIM-1DAC36C0210 | SIM-A0EFC308268
+noise,23,AG-08D0D56C8FE,AG-79F610DA36B,network,network,True,True,True,6.78,Proposed for human review,SIM-4B8740449AF | SIM-3CBFCC57936 | SIM-F6AD062A1CE
+noise,23,AG-08D0D56C8FE,AG-C5176B85F47,network,network,True,True,True,7.066,Proposed for human review,SIM-F6AD062A1CE | SIM-9AFA6D40B9E | SIM-4B8740449AF
+noise,23,AG-13062EEF5EB,AG-1AD713E6368,network,network,True,False,True,5.4,Proposed for human review,SIM-E31A32B70BD | SIM-389310A7828 | SIM-397D6A73385
+noise,23,AG-1444E7D5DEF,AG-7753B03636A,network,network,True,True,True,6.8064,Proposed for human review,SIM-10223EF652E | SIM-261A128CB7E | SIM-3CEA168A412
+noise,23,AG-15CF013EE94,AG-6A5165B0CEE,network,network,True,False,False,3.9573,Insufficient independent reports or time separation,
+noise,23,AG-3451CF28C44,AG-F35EE81F7A5,network,network,True,False,True,6.6087,Proposed for human review,SIM-D2E48955B68 | SIM-0C9EB478D0F | SIM-1465637837C
+noise,23,AG-48488A22FE8,AG-5876C7F6917,busy,network,False,False,True,5.1536,Proposed for human review,SIM-68FD8E4C40B | SIM-D3637460BE9 | SIM-D808972EC92
+noise,23,AG-5876C7F6917,AG-6E1D648C84A,network,network,True,True,True,6.7045,Proposed for human review,SIM-D3637460BE9 | SIM-0A4C5CD6F58 | SIM-D808972EC92
+noise,23,AG-5876C7F6917,AG-82A615CB341,network,network,True,True,True,6.6545,Proposed for human review,SIM-D808972EC92 | SIM-F8FC0D6D425 | SIM-D3637460BE9
+noise,23,AG-6E1D648C84A,AG-82A615CB341,network,network,True,True,True,7.4545,Proposed for human review,SIM-0A4C5CD6F58 | SIM-F8FC0D6D425 | SIM-B2221198104
+noise,23,AG-79F610DA36B,AG-C5176B85F47,network,network,True,True,True,7.33,Proposed for human review,SIM-3CBFCC57936 | SIM-9AFA6D40B9E | SIM-49716979C8F
+noise,23,AG-8E7D9790FCD,AG-9D351E35B9A,network,network,True,True,True,6.9,Proposed for human review,SIM-4B9CCE9F5B7 | SIM-0CC9FE653E7 | SIM-EA0FD8F7EC7
+noise,23,AG-93BEF873B71,AG-94602D1F853,network,network,True,True,True,7.0314,Proposed for human review,SIM-55D2716144B | SIM-17BE221681F | SIM-F6D9B15F1D1
+noise,23,AG-B1929F6BD25,AG-B7B78DD6887,network,network,True,True,True,6.6893,Proposed for human review,SIM-E9BB05EC52C | SIM-1DAC36C0210 | SIM-DBA1056F91E
+noise,23,AG-B3C1B2D4C24,AG-F5E240ECFB1,network,network,True,True,True,7.122,Proposed for human review,SIM-A1F5480F40E | SIM-652B452BEFF | SIM-5AA618D6CC2
+noise,23,AG-B7B78DD6887,AG-F2828954C20,network,network,False,False,True,5.5,Proposed for human review,SIM-1DAC36C0210 | SIM-9B5A9F13837 | SIM-DBA1056F91E
+noise,23,AG-BA1C49F9616,AG-F2828954C20,network,network,True,False,False,5.689,Insufficient source or route breadth for low-weight resources,SIM-0462BEC9C6F | SIM-9B5A9F13837 | SIM-42773256639
+noise,23,AG-FAF338F1B8A,AG-FC24D326707,network,network,True,True,True,6.65,Proposed for human review,SIM-24C2F5FC6AD | SIM-310A920EDE9 | SIM-16D4E2B5E3A
+noise,24,AG-08C54CD6B59,AG-6B2726736CB,network,network,True,True,False,4.1,Insufficient independent reports or time separation,
+noise,24,AG-1042DEB7AA9,AG-6F87BC4399D,network,network,True,False,True,6.577,Proposed for human review,SIM-2A0EED24AA7 | SIM-E4013779B1D | SIM-CE66E3B47FB
+noise,24,AG-1042DEB7AA9,AG-9216FEEAABF,network,network,True,False,True,6.677,Proposed for human review,SIM-2A0EED24AA7 | SIM-D5A5C897640 | SIM-07BBA46F7D2
+noise,24,AG-11FB30EAFDA,AG-B8DF4FF2ECB,network,network,True,True,True,8.15,Proposed for human review,SIM-8A7BEF00FDE | SIM-AA25F00A228 | SIM-DD59DE6F402
+noise,24,AG-1E227074F2E,AG-786A564BB94,network,network,True,True,True,7.1728,Proposed for human review,SIM-7DE25BCE6B4 | SIM-1F814C2793F | SIM-B2B273C0F3F
+noise,24,AG-1E227074F2E,AG-CEAE99093C6,network,denial,False,False,True,4.7882,Proposed for human review,SIM-7DE25BCE6B4 | SIM-6B2949E6DB8 | SIM-B2B273C0F3F
+noise,24,AG-2750F4BB5F2,AG-8CAE23EB443,network,network,True,False,True,5.7309,Proposed for human review,SIM-3D100336B1A | SIM-4E9EE3E74C6 | SIM-D3F3101BB34
+noise,24,AG-2750F4BB5F2,AG-A5DB283EB25,network,network,True,True,False,5.7697,Insufficient source or route breadth for low-weight resources,SIM-3D100336B1A | SIM-DD35F891513 | SIM-D3F3101BB34
+noise,24,AG-3C9CAC92C04,AG-E3228814F0C,network,network,True,True,True,7.175,Proposed for human review,SIM-843C57F5546 | SIM-5CF3556CAC4 | SIM-EC9216CEDA3
+noise,24,AG-40C9B6A1F09,AG-8979465ADA9,network,network,True,True,True,7.132,Proposed for human review,SIM-0693EB2BAAD | SIM-0CABD264100 | SIM-1414CDB7455
+noise,24,AG-40C9B6A1F09,AG-A6B01E4DC47,network,network,True,True,True,7.132,Proposed for human review,SIM-0693EB2BAAD | SIM-2E0E0B29255 | SIM-1414CDB7455
+noise,24,AG-4D6F11E04B1,AG-C31A8537683,network,network,True,False,True,5.1254,Proposed for human review,SIM-544B2C541C3 | SIM-000B9D74D70 | SIM-F626EC52992
+noise,24,AG-51A008F375B,AG-65E41D53B17,network,network,True,False,False,5.0307,Single resource without independent context,SIM-3AB8991890A | SIM-6133CE870DF | SIM-9046A28BCD8
+noise,24,AG-51A008F375B,AG-E082B5D889A,network,network,True,True,True,6.1557,Proposed for human review,SIM-200AEF22251 | SIM-2304D05200D | SIM-50BB2113F76
+noise,24,AG-5E1A2CA9EF6,AG-5FB2415C9C5,network,network,True,True,True,6.8589,Proposed for human review,SIM-1632982654B | SIM-31801F94BDB | SIM-AFDEA62A5B6
+noise,24,AG-5E1A2CA9EF6,AG-A5DB283EB25,network,network,False,True,False,5.5773,Sector disagreement without strong corroboration,SIM-1632982654B | SIM-AC3A96578F7 | SIM-DD35F891513
+noise,24,AG-5E1A2CA9EF6,AG-AF073D90618,network,network,True,False,True,6.0422,Proposed for human review,SIM-1632982654B | SIM-23071368A01 | SIM-2E1A30A1331
+noise,24,AG-5FB2415C9C5,AG-AF073D90618,network,network,True,False,True,6.1339,Proposed for human review,SIM-31801F94BDB | SIM-23071368A01 | SIM-AFDEA62A5B6
+noise,24,AG-61F319B88F1,AG-6BE5B5BFCD5,network,network,True,False,True,4.7864,Proposed for human review,SIM-038CC9711C9 | SIM-8BB1201783B | SIM-AC959017B64
+noise,24,AG-61F319B88F1,AG-A93064A0369,network,network,True,False,True,6.0864,Proposed for human review,SIM-038CC9711C9 | SIM-4B784857D58 | SIM-55402E5854B
+noise,24,AG-65E41D53B17,AG-E082B5D889A,network,network,True,True,True,6.9807,Proposed for human review,SIM-6133CE870DF | SIM-2304D05200D | SIM-DC6A18068DE
+noise,24,AG-6BE5B5BFCD5,AG-A93064A0369,network,network,True,False,True,5.8614,Proposed for human review,SIM-8BB1201783B | SIM-4B784857D58 | SIM-55402E5854B
+noise,24,AG-6F87BC4399D,AG-9216FEEAABF,network,network,True,True,True,7.352,Proposed for human review,SIM-CE66E3B47FB | SIM-D5A5C897640 | SIM-E4013779B1D
+noise,24,AG-7AC0A9F9FF3,AG-D60EB8FDABB,network,network,True,False,True,7.1273,Proposed for human review,SIM-144EE7EB9AB | SIM-258FCD12AA3 | SIM-5ADC7155AAE
+noise,24,AG-88E0EA1AB8E,AG-F0B57ED5A80,isolated,isolated,False,True,True,7.9132,Proposed for human review,SIM-CF72946B2D0 | SIM-9CD4316C493 | SIM-E2924F49C51
+noise,24,AG-8979465ADA9,AG-A6B01E4DC47,network,network,True,True,True,7.257,Proposed for human review,SIM-0CABD264100 | SIM-2E0E0B29255 | SIM-39A77324E7C
+noise,24,AG-8CAE23EB443,AG-A5DB283EB25,network,network,True,False,True,6.2197,Proposed for human review,SIM-4E9EE3E74C6 | SIM-AC3A96578F7 | SIM-DD35F891513

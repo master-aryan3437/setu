@@ -1,0 +1,120 @@
+{
+  "train": {
+    "rows": 5880,
+    "families": 1435,
+    "languages": {
+      "en": 1540,
+      "hi-Latn": 280,
+      "hi": 1540,
+      "mr": 1540,
+      "mr-en": 350,
+      "hi-en": 280,
+      "mr-Latn": 350
+    },
+    "positive_targets": {
+      "DECEPTION": 360,
+      "MOVEMENT_RESTRICTION": 369,
+      "ISOLATION": 346,
+      "THREAT": 301,
+      "PHYSICAL_ABUSE": 359,
+      "DOCUMENT_RETENTION": 307,
+      "WAGE_WITHHOLDING": 334,
+      "DEBT_COERCION": 291,
+      "ABUSIVE_CONDITIONS": 314,
+      "FORCED_WORK": 624,
+      "COMMUNICATION_RESTRICTION": 382,
+      "ASSISTANCE_REQUEST": 313
+    },
+    "distinct_normalized_claims": 805
+  },
+  "test": {
+    "rows": 1050,
+    "families": 300,
+    "languages": {
+      "hi": 300,
+      "mr": 300,
+      "en": 300,
+      "hi-Latn": 30,
+      "mr-Latn": 45,
+      "mr-en": 45,
+      "hi-en": 30
+    },
+    "positive_targets": {
+      "DECEPTION": 61,
+      "MOVEMENT_RESTRICTION": 52,
+      "ISOLATION": 64,
+      "THREAT": 64,
+      "PHYSICAL_ABUSE": 59,
+      "DOCUMENT_RETENTION": 68,
+      "WAGE_WITHHOLDING": 76,
+      "DEBT_COERCION": 58,
+      "ABUSIVE_CONDITIONS": 61,
+      "FORCED_WORK": 113,
+      "COMMUNICATION_RESTRICTION": 45,
+      "ASSISTANCE_REQUEST": 82
+    },
+    "distinct_normalized_claims": 230
+  },
+  "validation": {
+    "rows": 1050,
+    "families": 300,
+    "languages": {
+      "en": 300,
+      "hi-en": 30,
+      "hi": 300,
+      "mr": 300,
+      "mr-Latn": 45,
+      "mr-en": 45,
+      "hi-Latn": 30
+    },
+    "positive_targets": {
+      "DECEPTION": 70,
+      "MOVEMENT_RESTRICTION": 69,
+      "ISOLATION": 59,
+      "THREAT": 57,
+      "PHYSICAL_ABUSE": 69,
+      "DOCUMENT_RETENTION": 62,
+      "WAGE_WITHHOLDING": 56,
+      "DEBT_COERCION": 67,
+      "ABUSIVE_CONDITIONS": 63,
+      "FORCED_WORK": 140,
+      "COMMUNICATION_RESTRICTION": 52,
+      "ASSISTANCE_REQUEST": 62
+    },
+    "distinct_normalized_claims": 221
+  },
+  "challenge": {
+    "rows": 168,
+    "families": 12,
+    "languages": {
+      "en": 24,
+      "mr": 24,
+      "hi": 24,
+      "mr-Latn": 24,
+      "hi-Latn": 24,
+      "mr-en": 24,
+      "hi-en": 24
+    },
+    "positive_targets": {
+      "DECEPTION": 21,
+      "MOVEMENT_RESTRICTION": 21,
+      "ISOLATION": 7,
+      "THREAT": 0,
+      "PHYSICAL_ABUSE": 7,
+      "DOCUMENT_RETENTION": 0,
+      "WAGE_WITHHOLDING": 0,
+      "DEBT_COERCION": 0,
+      "ABUSIVE_CONDITIONS": 0,
+      "FORCED_WORK": 0,
+      "COMMUNICATION_RESTRICTION": 21,
+      "ASSISTANCE_REQUEST": 7
+    },
+    "distinct_normalized_claims": 112
+  },
+  "original_train_claims": 441,
+  "new_primary": 490,
+  "new_quoted": 490,
+  "direct_train_counterpairs": 35,
+  "challenge_counterpairs": 12,
+  "training_overlap_with_challenge": 0
+}

@@ -1,0 +1,117 @@
+{
+  "winner": {
+    "epoch": 4,
+    "validation": {
+      "t": 0.12,
+      "tp": 614,
+      "fp": 504,
+      "fn": 212,
+      "support": 826,
+      "precision": 0.5491949910554562,
+      "recall": 0.7433414043583535,
+      "f1": 0.6316872427983539
+    },
+    "train_loss": 0.026921472328314645,
+    "attention_weight_change": 3.544321298599243,
+    "seconds": 469.93592070019804
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "validation": {
+        "t": 0.34,
+        "tp": 520,
+        "fp": 436,
+        "fn": 306,
+        "support": 826,
+        "precision": 0.5439330543933054,
+        "recall": 0.6295399515738499,
+        "f1": 0.5836139169472503
+      },
+      "train_loss": 0.3210816042689241,
+      "attention_weight_change": 2.4865834712982178,
+      "seconds": 120.61496919998899
+    },
+    {
+      "epoch": 2,
+      "validation": {
+        "t": 0.3,
+        "tp": 586,
+        "fp": 476,
+        "fn": 240,
+        "support": 826,
+        "precision": 0.551789077212806,
+        "recall": 0.7094430992736077,
+        "f1": 0.6207627118644068
+      },
+      "train_loss": 0.08825601233500187,
+      "attention_weight_change": 3.102057456970215,
+      "seconds": 234.11465760017745
+    },
+    {
+      "epoch": 3,
+      "validation": {
+        "t": 0.09,
+        "tp": 627,
+        "fp": 561,
+        "fn": 199,
+        "support": 826,
+        "precision": 0.5277777777777778,
+        "recall": 0.7590799031476998,
+        "f1": 0.6226415094339622
+      },
+      "train_loss": 0.04410203865285371,
+      "attention_weight_change": 3.4048168659210205,
+      "seconds": 349.9285804000683
+    },
+    {
+      "epoch": 4,
+      "validation": {
+        "t": 0.12,
+        "tp": 614,
+        "fp": 504,
+        "fn": 212,
+        "support": 826,
+        "precision": 0.5491949910554562,
+        "recall": 0.7433414043583535,
+        "f1": 0.6316872427983539
+      },
+      "train_loss": 0.026921472328314645,
+      "attention_weight_change": 3.544321298599243,
+      "seconds": 469.93592070019804
+    },
+    {
+      "epoch": 5,
+      "validation": {
+        "t": 0.11,
+        "tp": 618,
+        "fp": 537,
+        "fn": 208,
+        "support": 826,
+        "precision": 0.535064935064935,
+        "recall": 0.7481840193704601,
+        "f1": 0.6239273094396769
+      },
+      "train_loss": 0.020469159602674994,
+      "attention_weight_change": 3.596846342086792,
+      "seconds": 604.0183375000488
+    }
+  ],
+  "labels": [
+    "DECEPTION",
+    "MOVEMENT_RESTRICTION",
+    "ISOLATION",
+    "THREAT",
+    "PHYSICAL_ABUSE",
+    "DOCUMENT_RETENTION",
+    "WAGE_WITHHOLDING",
+    "DEBT_COERCION",
+    "ABUSIVE_CONDITIONS",
+    "FORCED_WORK",
+    "COMMUNICATION_RESTRICTION",
+    "ASSISTANCE_REQUEST"
+  ],
+  "base_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+  "train_sha": "824dd5a71c8feffb615d27d5150394922324037274bd34d7152149f9e0a5fde9",
+  "validation_sha": "2ea578cf237cbe49cb376264587f198fcf9ca0a162bc52bb9d49d24fd547ab85"
+}

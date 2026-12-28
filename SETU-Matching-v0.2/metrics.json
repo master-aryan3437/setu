@@ -1,0 +1,799 @@
+{
+  "person": {
+    "V0.1": {
+      "pairs": 172782,
+      "tp": 244,
+      "fp": 202,
+      "fn": 76,
+      "precision": 0.547085201793722,
+      "recall": 0.7625,
+      "f1": 0.6370757180156658,
+      "lost": 0,
+      "gained": 0,
+      "removed_false": 0,
+      "added_false": 0,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 123,
+          "fp": 0,
+          "fn": 43,
+          "precision": 1.0,
+          "recall": 0.7409638554216867,
+          "f1": 0.8512110726643599
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 44,
+          "fp": 19,
+          "fn": 11,
+          "precision": 0.6984126984126984,
+          "recall": 0.8,
+          "f1": 0.7457627118644068
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 122,
+          "fp": 97,
+          "fn": 40,
+          "precision": 0.5570776255707762,
+          "recall": 0.7530864197530864,
+          "f1": 0.6404199475065617
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 94,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.71745125083806
+    },
+    "standard": {
+      "pairs": 172782,
+      "tp": 279,
+      "fp": 40,
+      "fn": 41,
+      "precision": 0.8746081504702194,
+      "recall": 0.871875,
+      "f1": 0.8732394366197183,
+      "lost": 14,
+      "gained": 49,
+      "removed_false": 175,
+      "added_false": 13,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 135,
+          "fp": 0,
+          "fn": 31,
+          "precision": 1.0,
+          "recall": 0.8132530120481928,
+          "f1": 0.8970099667774086
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 0,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 50,
+          "fp": 5,
+          "fn": 5,
+          "precision": 0.9090909090909091,
+          "recall": 0.9090909090909091,
+          "f1": 0.9090909090909091
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 139,
+          "fp": 22,
+          "fn": 23,
+          "precision": 0.8633540372670807,
+          "recall": 0.8580246913580247,
+          "f1": 0.8606811145510835
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 29,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.9245387444220625
+    },
+    "sensitive": {
+      "pairs": 172782,
+      "tp": 292,
+      "fp": 71,
+      "fn": 28,
+      "precision": 0.8044077134986226,
+      "recall": 0.9125,
+      "f1": 0.8550512445095169,
+      "lost": 6,
+      "gained": 54,
+      "removed_false": 158,
+      "added_false": 27,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 146,
+          "fp": 0,
+          "fn": 20,
+          "precision": 1.0,
+          "recall": 0.8795180722891566,
+          "f1": 0.9358974358974359
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 0,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 51,
+          "fp": 10,
+          "fn": 4,
+          "precision": 0.8360655737704918,
+          "recall": 0.9272727272727272,
+          "f1": 0.8793103448275862
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 146,
+          "fp": 39,
+          "fn": 16,
+          "precision": 0.7891891891891892,
+          "recall": 0.9012345679012346,
+          "f1": 0.8414985590778098
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 54,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.9245387444220625
+    },
+    "intermediate": {
+      "pairs": 172782,
+      "tp": 284,
+      "fp": 47,
+      "fn": 36,
+      "precision": 0.8580060422960725,
+      "recall": 0.8875,
+      "f1": 0.8725038402457758,
+      "lost": 10,
+      "gained": 50,
+      "removed_false": 173,
+      "added_false": 18,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 140,
+          "fp": 0,
+          "fn": 26,
+          "precision": 1.0,
+          "recall": 0.8433734939759037,
+          "f1": 0.9150326797385621
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 0,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 50,
+          "fp": 8,
+          "fn": 5,
+          "precision": 0.8620689655172413,
+          "recall": 0.9090909090909091,
+          "f1": 0.8849557522123894
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 142,
+          "fp": 27,
+          "fn": 20,
+          "precision": 0.8402366863905325,
+          "recall": 0.8765432098765432,
+          "f1": 0.8580060422960725
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 35,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.9245387444220625
+    },
+    "recommended": {
+      "pairs": 172782,
+      "tp": 279,
+      "fp": 40,
+      "fn": 41,
+      "precision": 0.8746081504702194,
+      "recall": 0.871875,
+      "f1": 0.8732394366197183,
+      "lost": 14,
+      "gained": 49,
+      "removed_false": 175,
+      "added_false": 13,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 135,
+          "fp": 0,
+          "fn": 31,
+          "precision": 1.0,
+          "recall": 0.8132530120481928,
+          "f1": 0.8970099667774086
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 0,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 50,
+          "fp": 5,
+          "fn": 5,
+          "precision": 0.9090909090909091,
+          "recall": 0.9090909090909091,
+          "f1": 0.9090909090909091
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 139,
+          "fp": 22,
+          "fn": 23,
+          "precision": 0.8633540372670807,
+          "recall": 0.8580246913580247,
+          "f1": 0.8606811145510835
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 29,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.9245387444220625
+    },
+    "matched_recall_diagnostic": {
+      "pairs": 172782,
+      "tp": 244,
+      "fp": 21,
+      "fn": 76,
+      "precision": 0.9207547169811321,
+      "recall": 0.7625,
+      "f1": 0.8341880341880342,
+      "lost": 36,
+      "gained": 36,
+      "removed_false": 185,
+      "added_false": 4,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 108,
+          "fp": 0,
+          "fn": 58,
+          "precision": 1.0,
+          "recall": 0.6506024096385542,
+          "f1": 0.7883211678832117
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 41,
+          "fp": 5,
+          "fn": 14,
+          "precision": 0.8913043478260869,
+          "recall": 0.7454545454545455,
+          "f1": 0.8118811881188119
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 124,
+          "fp": 9,
+          "fn": 38,
+          "precision": 0.9323308270676691,
+          "recall": 0.7654320987654321,
+          "f1": 0.8406779661016949
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.9245387444220625
+    }
+  },
+  "incident": {
+    "V0.1": {
+      "pairs": 172782,
+      "tp": 313,
+      "fp": 113,
+      "fn": 134,
+      "precision": 0.7347417840375586,
+      "recall": 0.7002237136465325,
+      "f1": 0.7170675830469645,
+      "lost": 0,
+      "gained": 0,
+      "removed_false": 0,
+      "added_false": 0,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 0,
+          "fp": 32,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 208,
+          "fp": 0,
+          "fn": 85,
+          "precision": 1.0,
+          "recall": 0.7098976109215017,
+          "f1": 0.8303393213572854
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 49,
+          "fp": 12,
+          "fn": 26,
+          "precision": 0.8032786885245902,
+          "recall": 0.6533333333333333,
+          "f1": 0.7205882352941176
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 161,
+          "fp": 58,
+          "fn": 71,
+          "precision": 0.7351598173515982,
+          "recall": 0.6939655172413793,
+          "f1": 0.7139689578713969
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.7605212906310704
+    },
+    "standard": {
+      "pairs": 172782,
+      "tp": 349,
+      "fp": 119,
+      "fn": 98,
+      "precision": 0.7457264957264957,
+      "recall": 0.7807606263982103,
+      "f1": 0.7628415300546448,
+      "lost": 14,
+      "gained": 50,
+      "removed_false": 40,
+      "added_false": 46,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 0,
+          "fp": 24,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 227,
+          "fp": 0,
+          "fn": 66,
+          "precision": 1.0,
+          "recall": 0.7747440273037542,
+          "f1": 0.8730769230769231
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 66,
+          "fp": 19,
+          "fn": 9,
+          "precision": 0.7764705882352941,
+          "recall": 0.88,
+          "f1": 0.825
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 180,
+          "fp": 66,
+          "fn": 52,
+          "precision": 0.7317073170731707,
+          "recall": 0.7758620689655172,
+          "f1": 0.7531380753138075
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 18,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.8088378887826667
+    },
+    "sensitive": {
+      "pairs": 172782,
+      "tp": 391,
+      "fp": 243,
+      "fn": 56,
+      "precision": 0.6167192429022083,
+      "recall": 0.8747203579418344,
+      "f1": 0.723404255319149,
+      "lost": 2,
+      "gained": 80,
+      "removed_false": 7,
+      "added_false": 137,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 0,
+          "fp": 54,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 255,
+          "fp": 0,
+          "fn": 38,
+          "precision": 1.0,
+          "recall": 0.8703071672354948,
+          "f1": 0.9306569343065694
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 70,
+          "fp": 39,
+          "fn": 5,
+          "precision": 0.6422018348623854,
+          "recall": 0.9333333333333333,
+          "f1": 0.7608695652173914
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 201,
+          "fp": 127,
+          "fn": 31,
+          "precision": 0.6128048780487805,
+          "recall": 0.8663793103448276,
+          "f1": 0.7178571428571429
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 33,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.8088378887826667
+    },
+    "intermediate": {
+      "pairs": 172782,
+      "tp": 364,
+      "fp": 159,
+      "fn": 83,
+      "precision": 0.6959847036328872,
+      "recall": 0.814317673378076,
+      "f1": 0.7505154639175258,
+      "lost": 5,
+      "gained": 56,
+      "removed_false": 23,
+      "added_false": 69,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 0,
+          "fp": 33,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 237,
+          "fp": 0,
+          "fn": 56,
+          "precision": 1.0,
+          "recall": 0.8088737201365188,
+          "f1": 0.8943396226415095
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 67,
+          "fp": 23,
+          "fn": 8,
+          "precision": 0.7444444444444445,
+          "recall": 0.8933333333333333,
+          "f1": 0.8121212121212121
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 187,
+          "fp": 83,
+          "fn": 45,
+          "precision": 0.6925925925925925,
+          "recall": 0.8060344827586207,
+          "f1": 0.7450199203187251
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 22,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.8088378887826667
+    },
+    "priority": {
+      "pairs": 172782,
+      "tp": 321,
+      "fp": 90,
+      "fn": 126,
+      "precision": 0.781021897810219,
+      "recall": 0.7181208053691275,
+      "f1": 0.7482517482517482,
+      "lost": 24,
+      "gained": 32,
+      "removed_false": 49,
+      "added_false": 26,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 0,
+          "fp": 20,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 208,
+          "fp": 0,
+          "fn": 85,
+          "precision": 1.0,
+          "recall": 0.7098976109215017,
+          "f1": 0.8303393213572854
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 61,
+          "fp": 16,
+          "fn": 14,
+          "precision": 0.7922077922077922,
+          "recall": 0.8133333333333334,
+          "f1": 0.8026315789473685
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 165,
+          "fp": 50,
+          "fn": 67,
+          "precision": 0.7674418604651163,
+          "recall": 0.7112068965517241,
+          "f1": 0.738255033557047
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 11,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.8088378887826667
+    },
+    "recommended": {
+      "pairs": 172782,
+      "tp": 321,
+      "fp": 90,
+      "fn": 126,
+      "precision": 0.781021897810219,
+      "recall": 0.7181208053691275,
+      "f1": 0.7482517482517482,
+      "lost": 24,
+      "gained": 32,
+      "removed_false": 49,
+      "added_false": 26,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 0,
+          "fp": 20,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 208,
+          "fp": 0,
+          "fn": 85,
+          "precision": 1.0,
+          "recall": 0.7098976109215017,
+          "f1": 0.8303393213572854
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 61,
+          "fp": 16,
+          "fn": 14,
+          "precision": 0.7922077922077922,
+          "recall": 0.8133333333333334,
+          "f1": 0.8026315789473685
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 165,
+          "fp": 50,
+          "fn": 67,
+          "precision": 0.7674418604651163,
+          "recall": 0.7112068965517241,
+          "f1": 0.738255033557047
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 11,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.8088378887826667
+    },
+    "matched_recall_diagnostic": {
+      "pairs": 172782,
+      "tp": 313,
+      "fp": 78,
+      "fn": 134,
+      "precision": 0.8005115089514067,
+      "recall": 0.7002237136465325,
+      "f1": 0.747016706443914,
+      "lost": 30,
+      "gained": 30,
+      "removed_false": 56,
+      "added_false": 21,
+      "subsets": {
+        "repeat_trips": {
+          "pairs": 166,
+          "tp": 0,
+          "fp": 17,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "co_travellers": {
+          "pairs": 293,
+          "tp": 202,
+          "fp": 0,
+          "fn": 91,
+          "precision": 1.0,
+          "recall": 0.689419795221843,
+          "f1": 0.8161616161616162
+        },
+        "ordinary_agency": {
+          "pairs": 632,
+          "tp": 58,
+          "fp": 15,
+          "fn": 17,
+          "precision": 0.7945205479452054,
+          "recall": 0.7733333333333333,
+          "f1": 0.7837837837837838
+        },
+        "script_change": {
+          "pairs": 86495,
+          "tp": 163,
+          "fp": 42,
+          "fn": 69,
+          "precision": 0.7951219512195122,
+          "recall": 0.7025862068965517,
+          "f1": 0.7459954233409611
+        },
+        "namesakes": {
+          "pairs": 287,
+          "tp": 0,
+          "fp": 11,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "average_precision": 0.8088378887826667
+    }
+  }
+}

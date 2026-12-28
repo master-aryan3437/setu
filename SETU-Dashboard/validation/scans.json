@@ -1,0 +1,38 @@
+{
+  "en": {
+    "total": 15,
+    "different_or_missing": {
+      "agency": [
+        "AG-0ECD263F028",
+        "AG-OECD263F028"
+      ],
+      "worksite": [
+        "worksite-CE519B0AC77",
+        "worksite-CE519B0OAC77"
+      ]
+    },
+    "extra": [],
+    "warning": true
+  },
+  "mr": {
+    "total": 14,
+    "different_or_missing": {
+      "recruiter": [
+        "recruiter-39AC13EFB45",
+        "recruiter-39ACT3EFB45"
+      ],
+      "worksite": [
+        "worksite-97B2F3DFB92",
+        "worksite-97B2F3DFBI2"
+      ]
+    },
+    "extra": [],
+    "warning": true
+  },
+  "hi": {
+    "total": 12,
+    "different_or_missing": {},
+    "extra": [],
+    "warning": true
+  }
+}

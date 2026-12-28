@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SETU · Cross-district review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#153144;font:15px/1.5 system-ui,sans-serif}header{background:#112c41;color:white;padding:18px 5%;display:flex;align-items:center;gap:20px;flex-wrap:wrap}header b{font-size:22px;letter-spacing:4px}header small{margin-left:auto;color:#bde6db;letter-spacing:1px}main{max-width:1120px;margin:auto;padding:20px}h1{font-size:29px;margin:6px 0}p{margin:7px 0 14px}nav,.grid{display:flex;gap:12px;flex-wrap:wrap}select,button{font:inherit;border:1px solid #c1d1d5;color:#143348;background:white;border-radius:7px;padding:9px 15px;cursor:pointer}button:hover{background:#e4eeef}#reveal{background:#11685e;color:white;margin-left:auto}#pos{align-self:center}.card,section{background:white;border:1px solid #d9e3e5;border-radius:12px;margin-top:15px;padding:18px;flex:1;min-width:0}.card{border-top:4px solid #23736d}h2{font-size:20px;margin:0 0 6px}h3{margin:0;font-size:17px}small{font-size:12px;letter-spacing:.35px;color:#536c79}strong{color:#11685e}table{border-collapse:collapse;width:100%;text-align:left;margin-top:9px;font-size:14px;table-layout:fixed}td,th{padding:5px;border-top:1px solid #e5ebec;overflow-wrap:anywhere}th{color:#486475}td:first-child{width:22%}.ok{color:#076853}.bad{color:#ae4b20}.na{color:#627380}#truth{background:#fff3d6;border-radius:8px;padding:12px;margin-top:14px}footer{padding:22px 0;color:#526575}.score{float:right;font-size:18px;color:#125f61}details{margin-top:10px}summary{cursor:pointer;color:#125f61}@media(max-width:800px){.grid{display:block}#reveal{margin-left:0}header{gap:5px}main{padding:12px}section{padding:12px}table{font-size:12px}}
+</style>
+<header><b>SETU</b> Maharashtra · Cross-district review <small>FICTIONAL DATA ONLY &nbsp; / &nbsp; PROTOTYPE</small></header>
+<main><h1>Do these reports belong together?</h1><p>Compare identity and journey independently. A suggested link requires human review. Scores are not probabilities.</p>
+<nav><select id="filter" aria-label="Review queue"><option value="both">Both suggested</option><option value="person">Person only</option><option value="incident">Incident only</option><option value="fp">False suggestions</option><option value="fn">Missed links</option><option value="ordinary">Routine hiring · shared agency</option><option value="all">All audited pairs</option></select><button id="prev">←</button><span id="pos"></span><button id="next">→</button><button id="reveal">Reveal synthetic truth</button></nav>
+<div id="truth" hidden></div><div id="cards" class="grid"></div><div id="results" class="grid"></div>
+<footer>Test set · 608 records · 172,782 cross-district pairs. The audit includes suggestions and missed true links. Missing fields do not count as agreements. The Evidence Engine V1.0 scores the quoted statement separately and does not decide either match.</footer>
+</main>
+<script>
+const {rows,pairs,limits}=DATA_HERE;
+const el=id=>document.getElementById(id),tasks=['person','incident'];
+const esc=x=>String(x??'—').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const titles={given:'Given name',relative:'Relative',surname:'Surname',home:'Home district',mark:'Visible mark',contact:'Household',worksite:'Work site'};
+const modes={both:p=>p.person.review&&p.incident.review,person:p=>p.person.review&&!p.incident.review,incident:p=>p.incident.review&&!p.person.review,fp:p=>tasks.some(t=>p[t].review&&!p.truth[t]),fn:p=>tasks.some(t=>!p[t].review&&p.truth[t]),ordinary:p=>p.ordinary,all:p=>true};
+let list,i;
+function draw(){
+ const p=list[i],ab=[rows[p.left],rows[p.right]];
+ el('pos').textContent=(i+1)+' / '+list.length;
+ el('truth').hidden=true;el('reveal').textContent='Reveal synthetic truth';
+ el('truth').textContent=tasks.map(t=>(t==='person'?'Same person':'Same journey')+' · '+(p.truth[t]?'Yes':'No')+' ('+(p.truth[t]===p[t].review?'correct':p.truth[t]?'missed':'false suggestion')+')').join('     |     ');
+ el('cards').innerHTML=ab.map(r=>'<article class="card"><small>'+esc(r.id)+' · '+esc(r.record_type)+'</small><h2>'+esc(r.district)+'</h2><p>'+esc(r.narrative)+'</p><details><summary>Evidence V1.0 · quoted text only</summary>'+esc(r.assertion)+' · '+esc(r.flags.join(', ')||'No indicator flagged')+'</details></article>').join('');
+ el('results').innerHTML=tasks.map(t=>{
+ const a=p[t],status=k=>a.conflicts.includes(k)?['bad','Conflict']:a.compatible.includes(k)?['ok','Similar']:a.unobserved.includes(k)?['na','Missing']:['na','Weak'];
+ return '<section><span class="score">'+a.score.toFixed(3)+'</span><h3>'+(t==='person'?'Person match':'Journey match')+'</h3><strong>'+(a.review?'Review link':'Below review rule')+'</strong> · threshold '+limits[t].toFixed(3)+'<table><thead><tr><th>Field</th>'+ab.map(r=>'<th>'+esc(r.district)+'</th>').join('')+'<th>Signal</th></tr></thead><tbody>'+Object.keys(ab[0][t]).map(k=>'<tr><td>'+esc(titles[k]||k)+'</td>'+ab.map(r=>'<td>'+esc(r[t][k])+'</td>').join('')+'<td class="'+status(k)[0]+'">'+status(k)[1]+'</td></tr>').join('')+'</tbody></table></section>'}).join('');
+}
+function reset(){list=pairs.filter(modes[el('filter').value]);i=0;draw()}
+el('filter').onchange=reset;el('prev').onclick=()=>{i=(i+list.length-1)%list.length;draw()};el('next').onclick=()=>{i=(i+1)%list.length;draw()};el('reveal').onclick=()=>{el('truth').hidden=!el('truth').hidden;el('reveal').textContent=el('truth').hidden?'Reveal synthetic truth':'Hide synthetic truth'};reset()
+</script></html>

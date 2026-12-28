@@ -1,0 +1,27 @@
+{
+  "sizes": {
+    "train": 6821,
+    "validation": 1050,
+    "test": 1050,
+    "challenge": 168,
+    "focus": 120
+  },
+  "additions": 941,
+  "languages": {
+    "en": 78,
+    "mr": 78,
+    "hi": 78,
+    "mr-Latn": 364,
+    "hi-Latn": 343
+  },
+  "modes": {
+    "single": 271,
+    "uncertain": 79,
+    "question": 79,
+    "counter": 124,
+    "background": 149,
+    "multiple": 52,
+    "mixed_assertion": 187
+  },
+  "spellings": 551
+}

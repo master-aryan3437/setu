@@ -1,0 +1,15 @@
+.mapLayout{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(310px,1fr);gap:17px;align-items:start}
+.mapLayout section{margin:0;min-width:0;overflow:hidden}
+.geoFilters,.geoFoot{padding:15px 18px}.geoFilters{display:flex;flex-wrap:wrap;align-items:end;gap:10px}.geoFilters label{flex:1;min-width:110px}.geoFilters select{width:100%;min-width:0;padding:8px;font-size:13px}
+.geoFilters label.tick{min-width:144px;margin:0 auto 8px;font-size:12px}
+.mapPlane{position:relative;background:radial-gradient(#cddfe5 .7px,transparent .9px) 0 0/15px 15px,#f4fafb;border-block:1px solid #dbe7eb}
+#mapCanvas{aspect-ratio:1.25;overflow:auto;scrollbar-width:thin}
+#mapCanvas svg{display:block;max-width:none;text-anchor:middle;font-weight:700;user-select:none}
+.geoLabel{font-size:15px;paint-order:stroke;stroke:white;stroke-width:4;stroke-linejoin:round}
+.geoPoint,.region,.geoArc{cursor:pointer}.region:hover{fill:#96dacf}.geoArc:hover path{stroke:#c15915;stroke-width:4px}.geoPoint:hover circle{fill:#e07a33}
+.geoStats,.geoZoom{position:absolute;z-index:1;background:white;box-shadow:0 2px 6px #0e324316;border-radius:8px}.geoStats{left:12px;top:12px;padding:7px 12px;pointer-events:none;font-size:13px}.geoZoom{right:12px;bottom:12px;display:flex}.geoZoom button{padding:5px 13px;font-size:18px}
+.geoFoot{font-size:12px;color:#526d7f}.geoFoot p{margin:7px 0}.geoTabs{overflow:auto;flex-wrap:wrap}.geoPick{width:100%;justify-content:space-between;border:none;border-bottom:1px solid #edf1f5;border-radius:0;padding:9px 17px;font-size:13px}.geoPick.chosen{color:#9f420f;background:#fff3df;box-shadow:inset 3px 0 #d56524}
+.geoList{max-height:193px;overflow:auto}.geoEvidence{max-height:400px;overflow:auto}.geoUnit{padding:13px 16px;border-bottom:1px solid #dbe4eb}.geoUnit>button{font-size:12px;width:100%}.geoSource{padding:6px 0;overflow-wrap:anywhere}.geoSource small{display:block}.geoSource p{font-size:14px;margin:7px 0}.geoSource .row{justify-content:space-between;flex-wrap:wrap}.geoNote{background:#eaf7f5;padding:10px;border-radius:8px}.geoRail .bar{padding:14px 16px}.geoRail h2{font-size:15px}
+@media(max-width:1130px){.mapLayout{grid-template-columns:minmax(0,1.45fr) minmax(285px,1fr)}}
+@media(max-width:800px){.mapLayout{grid-template-columns:minmax(0,1fr)}.geoTabs button{padding:7px;font-size:12px}.geoStats{top:4px;left:5px;font-size:11px;padding:4px}.geoFilters{padding:12px}.geoFilters label{min-width:95px}.geoZoom{right:4px;bottom:4px}.geoLabel{font-size:19px}.geoList{max-height:165px}}
+

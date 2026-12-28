@@ -1,0 +1,139 @@
+{
+  "status": "PASS - mechanical checks only",
+  "rows": 7000,
+  "families": 2000,
+  "distinct_texts_normalized": 7000,
+  "distinct_claim_texts_normalized": 892,
+  "unique_core_patterns": 162,
+  "cross_split_shared_core_patterns": 0,
+  "cross_split_shared_normalized_claim_texts": 0,
+  "review_queue_rows": 809,
+  "patterns_by_language": {
+    "mr-Latn": 136,
+    "en": 162,
+    "mr": 162,
+    "hi-en": 121,
+    "hi": 162,
+    "mr-en": 127,
+    "hi-Latn": 119
+  },
+  "partitions": {
+    "train": {
+      "rows": 4900,
+      "families": 1400,
+      "languages": {
+        "en": 1400,
+        "hi-Latn": 140,
+        "hi": 1400,
+        "mr": 1400,
+        "mr-en": 210,
+        "hi-en": 140,
+        "mr-Latn": 210
+      },
+      "modes": {
+        "single": 1464,
+        "multiple": 782,
+        "background": 988,
+        "mixed_assertion": 491,
+        "question": 294,
+        "counter": 585,
+        "uncertain": 296
+      },
+      "positive_rows_by_label": {
+        "DECEPTION": 262,
+        "MOVEMENT_RESTRICTION": 271,
+        "ISOLATION": 318,
+        "THREAT": 287,
+        "PHYSICAL_ABUSE": 317,
+        "DOCUMENT_RETENTION": 293,
+        "WAGE_WITHHOLDING": 306,
+        "DEBT_COERCION": 277,
+        "ABUSIVE_CONDITIONS": 300,
+        "FORCED_WORK": 596,
+        "COMMUNICATION_RESTRICTION": 284,
+        "ASSISTANCE_REQUEST": 285
+      },
+      "claim_annotations": 5489,
+      "distinct_normalized_claim_texts": 441,
+      "ignored_target_cells": 617
+    },
+    "validation": {
+      "rows": 1050,
+      "families": 300,
+      "languages": {
+        "en": 300,
+        "hi-en": 30,
+        "hi": 300,
+        "mr": 300,
+        "mr-Latn": 45,
+        "mr-en": 45,
+        "hi-Latn": 30
+      },
+      "modes": {
+        "background": 212,
+        "single": 324,
+        "multiple": 167,
+        "counter": 121,
+        "question": 64,
+        "uncertain": 61,
+        "mixed_assertion": 101
+      },
+      "positive_rows_by_label": {
+        "DECEPTION": 70,
+        "MOVEMENT_RESTRICTION": 69,
+        "ISOLATION": 59,
+        "THREAT": 57,
+        "PHYSICAL_ABUSE": 69,
+        "DOCUMENT_RETENTION": 62,
+        "WAGE_WITHHOLDING": 56,
+        "DEBT_COERCION": 67,
+        "ABUSIVE_CONDITIONS": 63,
+        "FORCED_WORK": 140,
+        "COMMUNICATION_RESTRICTION": 52,
+        "ASSISTANCE_REQUEST": 62
+      },
+      "claim_annotations": 1176,
+      "distinct_normalized_claim_texts": 221,
+      "ignored_target_cells": 128
+    },
+    "test": {
+      "rows": 1050,
+      "families": 300,
+      "languages": {
+        "hi": 300,
+        "mr": 300,
+        "en": 300,
+        "hi-Latn": 30,
+        "mr-Latn": 45,
+        "mr-en": 45,
+        "hi-en": 30
+      },
+      "modes": {
+        "multiple": 167,
+        "single": 309,
+        "uncertain": 65,
+        "counter": 132,
+        "background": 215,
+        "question": 60,
+        "mixed_assertion": 102
+      },
+      "positive_rows_by_label": {
+        "DECEPTION": 61,
+        "MOVEMENT_RESTRICTION": 52,
+        "ISOLATION": 64,
+        "THREAT": 64,
+        "PHYSICAL_ABUSE": 59,
+        "DOCUMENT_RETENTION": 68,
+        "WAGE_WITHHOLDING": 76,
+        "DEBT_COERCION": 58,
+        "ABUSIVE_CONDITIONS": 61,
+        "FORCED_WORK": 113,
+        "COMMUNICATION_RESTRICTION": 45,
+        "ASSISTANCE_REQUEST": 82
+      },
+      "claim_annotations": 1165,
+      "distinct_normalized_claim_texts": 230,
+      "ignored_target_cells": 128
+    }
+  }
+}

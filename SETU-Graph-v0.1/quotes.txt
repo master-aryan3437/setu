@@ -1,0 +1,29 @@
+@coercion
+The contractor said I could not quit until the loan was paid off.|कर्ज फिटेपर्यंत ठेकेदाराने मला काम सोडू दिलं नाही.|ठेकेदार ने कर्ज चुकने तक मुझे काम छोड़ने नहीं दिया।
+They forced me to keep working to clear the advance.|उचल फेडण्यासाठी माझ्याकडून जबरदस्तीने काम करून घेतलं.|पेशगी चुकाने के लिए मुझसे जबरन काम करवाया।
+I tried to leave after my shift but the supervisor locked the gate and kept me inside.|पाळी संपल्यावर मी निघालो पण मुकादमाने फाटक बंद करून मला आत ठेवलं.|पाली खत्म होने के बाद मुंशी ने फाटक बंद करके मुझे अंदर रोक लिया।
+They made me work against my will and threatened to beat me if I refused.|माझ्या इच्छेविरुद्ध काम करायला लावलं आणि नकार दिला तर मारण्याची धमकी दिली.|मर्जी के खिलाफ काम करवाया और मना करने पर पीटने की धमकी दी।
+They took my identity card and refused to let me leave the worksite.|माझं ओळखपत्र घेतलं आणि मला कामाच्या ठिकाणाहून बाहेर पडू दिलं नाही.|मेरा पहचान पत्र ले लिया और मुझे काम की जगह से जाने नहीं दिया।
+I had to keep working because they threatened my family if I left.|मी काम सोडलं तर घरच्यांना इजा करण्याची धमकी दिली म्हणून काम करत राहावं लागलं.|काम छोड़ने पर परिवार को नुकसान की धमकी मिली इसलिए काम करना पड़ा।
+I was forced to work without pay after being brought here.|इथे आणल्यावर मला बिनपगारी काम करण्याची सक्ती केली.|यहाँ लाकर मुझसे बिना वेतन के जबरन काम करवाया।
+I asked to go home but the guard stopped me at the door.|मी घरी जायला निघालो पण पहारेकऱ्याने मला दारात अडवलं.|घर जाने लगा तो गार्ड ने दरवाजे पर रोक लिया।
+@concern
+The job offered to me was different from what I had to do here.|मला सांगितलेलं काम आणि प्रत्यक्षात दिलेलं काम वेगळं होतं.|मुझे जो काम बताया गया था यहाँ उससे अलग काम मिला।
+The supervisor kept my phone and refused to let me call home.|मुकादमाने माझा फोन ठेवून घेतला आणि घरी फोन करू दिला नाही.|मुंशी ने फोन रख लिया और घर बात नहीं करने दी।
+The agent kept my earned wages for two months after payment was due.|देय तारखेनंतर दोन महिन्यांची मजुरी एजंटने अडवली.|तारीख निकलने के बाद एजेंट ने दो महीने की मजदूरी रोक ली।
+They kept my original papers even after I asked for them back.|परत मागितल्यावरही त्यांनी माझी मूळ कागदपत्रं ठेवून घेतली.|वापस माँगने पर भी उन्होंने मेरे असली कागज रख लिए।
+@routine
+Our wages arrived on time and I returned home after my shift.|आमची मजुरी वेळेवर मिळाली आणि पाळी संपल्यावर मी घरी गेलो.|मजदूरी समय पर मिली और पाली के बाद मैं घर गया।
+I took an advance and repaid it in instalments after changing jobs.|मी उचल घेतली आणि काम बदलल्यावर हप्त्यांनी परत केली.|मैंने पेशगी ली और नौकरी बदलने के बाद किस्तों में चुकाई।
+There was no mobile signal at the site so I called from the station.|तिथे नेटवर्क नव्हतं म्हणून मी स्टेशनवरून फोन केला.|वहाँ नेटवर्क नहीं था इसलिए स्टेशन से फोन किया।
+The same bus takes workers from several villages to the factory.|अनेक गावांतील कामगार एकाच बसने कारखान्यात येतात.|कई गाँवों के मजदूर एक ही बस में फैक्टरी जाते हैं।
+I showed my identity card for registration and got it back immediately.|नोंदणीला ओळखपत्र दाखवलं आणि लगेच परत मिळालं.|पंजीकरण के लिए पहचान पत्र दिखाया और तुरंत वापस मिला।
+I chose the night shift because my sister works then.|बहीण रात्री काम करते म्हणून मी स्वतः रात्रपाळी निवडली.|बहन रात को काम करती है इसलिए मैंने खुद रात की पाली चुनी।
+The factory gate was closed for repairs so we used the other exit.|दुरुस्तीसाठी फाटक बंद होतं म्हणून आम्ही दुसऱ्या दाराने बाहेर गेलो.|मरम्मत के लिए फाटक बंद था इसलिए दूसरे रास्ते से बाहर गए।
+@ambiguous
+Nobody forced me to work to repay the advance.|उचल फेडण्यासाठी मला कोणी कामाची सक्ती केली नाही.|पेशगी चुकाने के लिए किसी ने मुझसे जबरन काम नहीं करवाया।
+Did the contractor stop anyone from going home?|ठेकेदाराने कोणाला घरी जायला अडवलं का?|क्या ठेकेदार ने किसी को घर जाने से रोका?
+I cannot confirm the rumour that workers were forced to work.|कामाची सक्ती केल्याची अफवा खरी आहे का ते मला माहीत नाही.|जबरन काम करवाने की अफवाह सच है या नहीं मुझे पता नहीं।
+I could quit at any time and nobody threatened me.|मला कधीही काम सोडता येत होतं आणि कोणी धमकी दिली नाही.|मैं कभी भी काम छोड़ सकता था और किसी ने धमकी नहीं दी।
+I do not know if the gate was locked to prevent anyone leaving.|कोणाला अडवण्यासाठी फाटक बंद केलं होतं का माहीत नाही.|किसी को रोकने के लिए फाटक बंद था या नहीं मुझे पता नहीं।
+No one kept us inside after the shift ended.|पाळी संपल्यावर आम्हाला कोणी आत अडवून ठेवलं नाही.|पाली खत्म होने के बाद किसी ने हमें अंदर नहीं रोका।
