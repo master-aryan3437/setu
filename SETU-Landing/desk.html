@@ -266,6 +266,43 @@
     background: #eef6f0 !important;
     color: #167632 !important;
   }
+
+  /* === FLUID MOBILE & RESPONSIVE DESK RULES === */
+  html, body { max-width: 100%; overflow-x: clip; }
+  .main, main, section, .grid, .bar, .heading, .scroll { min-width: 0; max-width: 100%; }
+  .heading h1 { font-size: clamp(20px, 2.2vw, 28px) !important; }
+  .tile b { font-size: clamp(20px, 2.1vw, 27px) !important; }
+  .scroll { -webkit-overflow-scrolling: touch; overflow-x: auto; }
+  @media (max-width: 1020px) {
+    aside.open {
+      position: fixed !important;
+      inset: 4px auto 0 0 !important;
+      width: min(260px, 82vw) !important;
+      z-index: 95 !important;
+      box-shadow: 12px 0 40px rgba(4, 18, 42, 0.45) !important;
+    }
+    .main { margin-left: 0 !important; }
+    header { padding: 10px 14px !important; gap: 10px !important; flex-wrap: wrap !important; }
+    .search { width: auto !important; flex: 1 1 180px !important; min-width: 0 !important; margin-right: 0 !important; }
+    .grid { grid-template-columns: 1fr !important; }
+    .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+    .geoLayout, .geoSplit, .mapLayout { grid-template-columns: 1fr !important; }
+    .node svg { min-width: 320px !important; }
+  }
+  @media (max-width: 640px) {
+    main { padding: 14px 10px 26px !important; }
+    .heading { flex-direction: column !important; align-items: flex-start !important; gap: 10px !important; }
+    .actions { width: 100% !important; }
+    .actions > button, .actions > select { flex: 1 1 auto !important; }
+    .bar { flex-direction: column !important; align-items: stretch !important; padding: 12px !important; }
+    .bar input, .bar select { width: 100% !important; max-width: none !important; }
+    .formgrid { grid-template-columns: 1fr !important; }
+    .tiles { grid-template-columns: 1fr !important; }
+    table { font-size: 12.2px !important; }
+    th, td { padding: 9px 10px !important; }
+    header .chip { font-size: 10.5px !important; padding: 3px 8px !important; }
+    .line { flex-direction: column !important; gap: 2px !important; }
+  }
 </style>
 </head>
 <body><div class="gov-tricolor-top" aria-hidden="true"></div><aside id="side"><div class="brand"><svg viewBox="0 0 50 50"><path d="M4 37H46M8 37V13M42 37V13M8 17Q25 44 42 17M25 31V37M15 25V37M35 25V37" stroke="#6de0ca" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="white"><circle cx="8" cy="12" r="4"/><circle cx="42" cy="12" r="4"/><circle cx="25" cy="30" r="4"/></g></svg><div><b>SETU</b><small>Investigation Desk</small></div></div><a href="index.html" class="portal-back-btn">← Home Portal</a><nav id="nav"></nav><div class="bottom"><div id="help"></div><div class="system"><b>Maharashtra · SETU</b><div>Evidence<span>V1.0</span></div><div>Matching<span>V0.2</span></div><div>Knowledge graph<span>V0.2</span></div></div></div></aside>
