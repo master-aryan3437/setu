@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SAARTHI · Every Sighting Matters. Every Life Counts.</title>
-  <meta name="description" content="SAARTHI — Smart Assistance and AI-based Rescue, Tracking & Human Identification. Citizen reporting and authorized human review portal powered by SETU." />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <title>SETU · Every Sighting Matters. Every Life Counts.</title>
+  <meta name="description" content="SETU — Smart Assistance and AI-based Rescue, Tracking & Human Identification. Citizen reporting and authorized human review portal for Maharashtra." />
+  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="portal-sections.css?v=1" />
 </head>
 <body>
   <!-- TOP NAVIGATION BAR -->
   <header class="topbar" id="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#home" aria-label="SAARTHI Home">
+      <a class="brand" href="#home" aria-label="SETU Home">
         <span class="brand-logo" aria-hidden="true">
           <svg viewBox="0 0 64 56" fill="none">
             <!-- Group of people silhouettes -->
@@ -29,7 +30,7 @@
           </svg>
         </span>
         <span class="brand-text">
-          <strong class="brand-name">SAARTHI</strong>
+          <strong class="brand-name">SETU</strong>
           <small class="brand-sub" data-i18n="brandSub">Smart Assistance and AI-based<br />Rescue, Tracking &amp; Human Identification</small>
         </span>
       </a>
@@ -83,7 +84,7 @@
           <div class="auth-drop-signed" id="authSignedPanel" hidden>
             <div class="signed-badge" id="signedRoleLabel">Citizen (Demo)</div>
             <div class="signed-name" id="signedUserName">Guest</div>
-            <a href="../SETU-Dashboard/SETU.html" class="auth-drop-btn solid" id="deskShortcut">Open SETU Desk →</a>
+            <a href="desk.html" class="auth-drop-btn solid" id="deskShortcut">Open SETU Desk →</a>
             <button type="button" class="auth-drop-btn outline" id="signOutBtn">Sign Out</button>
           </div>
         </div>
@@ -93,7 +94,7 @@
 
   <main>
     <!-- HERO SECTION (FAITHFUL TO UPLOADED DESIGN) -->
-    <section class="hero" id="home" aria-label="SAARTHI Hero Banner">
+    <section class="hero" id="home" aria-label="SETU Hero Banner">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-vignette" aria-hidden="true"></div>
 
@@ -110,7 +111,7 @@
 
         <!-- CENTER HERO CONTENT -->
         <div class="hero-center">
-          <h1 class="hero-title">SAARTHI</h1>
+          <h1 class="hero-title">SETU</h1>
           <p class="hero-tagline">
             <span class="tag-navy" data-i18n="tagLine1">Every Sighting Matters.</span>
             <span class="tag-orange" data-i18n="tagLine2">Every Life Counts.</span>
@@ -329,7 +330,7 @@
         <div class="topic-grid">
           <article class="topic-card accent-navy">
             <div class="topic-media">
-              <img src="assets/card-gateway.jpg" alt="Gateway of India, Mumbai" />
+              <img src="assets/card-missing.jpg?v=1" alt="Citizen assistance helpdesk officer supporting a family member" />
               <span class="topic-tag navy">Citizen Desk</span>
             </div>
             <div class="topic-body">
@@ -341,7 +342,7 @@
 
           <article class="topic-card accent-orange">
             <div class="topic-media">
-              <img src="assets/card-skyline.jpg" alt="Mumbai Waterfront Skyline" />
+              <img src="assets/card-sighting.jpg?v=1" alt="Vigilant citizen noting a sighting at a public transit hub" />
               <span class="topic-tag orange">Public Alert</span>
             </div>
             <div class="topic-body">
@@ -359,7 +360,7 @@
             <div class="topic-body">
               <h3>Maharashtra Route Map</h3>
               <p>Inspect reported inter-district transit links across 16 Maharashtra districts with origin and destination filtering.</p>
-              <a href="../SETU-Dashboard/SETU.html" class="topic-cta green">Explore Map →</a>
+              <a href="desk.html" class="topic-cta green">Explore Map →</a>
             </div>
           </article>
 
@@ -389,7 +390,7 @@
             </div>
             <div class="head-actions">
               <button type="button" class="btn-saffron" data-action="open-missing" data-i18n="newReportBtn">+ New Report</button>
-              <a href="../SETU-Dashboard/SETU.html" class="btn-ghost-white" data-i18n="openDeskBtn">Open Full SETU Desk →</a>
+              <a href="desk.html" class="btn-ghost-white" data-i18n="openDeskBtn">Open Full SETU Desk →</a>
             </div>
           </div>
 
@@ -453,7 +454,7 @@
             </div>
             <div class="dm-foot">
               <small>Arrows connect reported origin and destination districts for lead prioritization. Actual travel routes require independent field verification.</small>
-              <a href="../SETU-Dashboard/SETU.html" class="dm-link">Open Interactive Map →</a>
+              <a href="desk.html" class="dm-link">Open Interactive Map →</a>
             </div>
           </div>
 
@@ -469,7 +470,7 @@
               <img src="assets/card-overview.png" alt="SETU Investigation Desk Preview" />
               <div class="omp-overlay">
                 <strong>Live Investigation Overview</strong>
-                <a href="../SETU-Dashboard/SETU.html">Launch Desk →</a>
+                <a href="desk.html">Launch Desk →</a>
               </div>
             </div>
           </div>
@@ -483,7 +484,7 @@
         <div class="gov-section-head">
           <div>
             <span class="section-kicker" data-i18n="howKicker">Digital Technical Initiative</span>
-            <h2 data-i18n="howTitle">How SAARTHI &amp; SETU Work Together</h2>
+            <h2 data-i18n="howTitle">How SETU Works</h2>
           </div>
           <p class="gov-head-note" data-i18n="howSub">Citizen-friendly reporting inspired by Khoya-Paya, backed by SETU's explainable multilingual review pipeline and strict human oversight.</p>
         </div>
@@ -583,7 +584,7 @@
         </div>
 
         <div class="modules-grid">
-          <a class="module-card primary" href="../SETU-Dashboard/SETU.html">
+          <a class="module-card primary" href="desk.html">
             <div class="mod-badge">Dashboard</div>
             <h3>SETU Investigation Desk</h3>
             <p>Full case register (481 reports), Maharashtra investigation map, evidence trails, review log, and Pune / Nanded interactive replays.</p>
@@ -630,7 +631,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col brand-col">
-          <strong class="f-title">SAARTHI · SETU Portal</strong>
+          <strong class="f-title">SETU · Maharashtra Portal</strong>
           <p>Smart Assistance and AI-based Rescue, Tracking &amp; Human Identification. Authorized adult case review prototype inspired by Khoya-Paya and Maharashtra public service portals.</p>
           <p class="f-note">Note: No live CCTNS, Cri-MAC, or government server connection is active in this local workspace. All alerts require human verification.</p>
         </div>
@@ -649,7 +650,7 @@
         <div class="footer-col">
           <h4>Workspace Modules</h4>
           <ul>
-            <li><a href="../SETU-Dashboard/SETU.html">Investigation Desk</a></li>
+            <li><a href="desk.html">Investigation Desk</a></li>
             <li><a href="../SETU-Graph-v0.2/SETU-Graph-v02.html">Knowledge Graph V0.2</a></li>
             <li><a href="../SETU-Matching-v0.2/SETU-Review-v02.html">Match Review V0.2</a></li>
             <li><a href="../SETU-demo.html">Tabletop Exercise</a></li>
@@ -688,7 +689,7 @@
       </div>
       <div class="modal-body">
         <div class="preset-row">
-          <span data-i18n="loadSample">Try a SETU synthetic example:</span>
+          <span data-i18n="loadSample">Try a SETU example case:</span>
           <button type="button" class="btn-chip" id="loadPuneBtn">Load Pune Example (EN)</button>
           <button type="button" class="btn-chip" id="loadNandedBtn">Load Nanded Example (MR)</button>
         </div>
@@ -737,12 +738,12 @@
             <textarea name="statement" rows="3" required maxlength="1200" placeholder="Describe when/where the person was last seen or any statement received."></textarea>
           </label>
           <label class="full checkbox-row">
-            <input type="checkbox" required name="synthetic" />
+            <input type="checkbox" required name="confirmed" />
             <span>I confirm this entry contains <strong>accurate adult case details</strong> for review and understand it is stored locally in this browser session.</span>
           </label>
           <div class="full form-actions">
             <button type="submit" class="btn-primary">Submit &amp; Run Local Match Check</button>
-            <a href="../SETU-Dashboard/SETU.html" class="btn-outline">Need Live FIR / Voice? Open SETU →</a>
+            <a href="desk.html" class="btn-outline">Need Live FIR / Voice? Open SETU →</a>
           </div>
         </form>
         <div id="missingResult" class="result-box" hidden></div>
@@ -795,7 +796,7 @@
             <span>Adult stated they are safe and asked to <strong>withhold location from family</strong> (route as private welfare check only).</span>
           </label>
           <label class="full checkbox-row">
-            <input type="checkbox" required name="synthetic" />
+            <input type="checkbox" required name="confirmed" />
             <span>I confirm these sighting details are provided in good faith for authorized human review and stored locally in this browser session.</span>
           </label>
           <div class="full form-actions">
@@ -895,7 +896,7 @@
       <div class="modal-head navy-head">
         <div>
           <h2 id="caseModalTitle">Case Details</h2>
-          <p id="caseModalSub">Synthetic record preview</p>
+          <p id="caseModalSub">Case record preview</p>
         </div>
         <button type="button" class="modal-close" data-close aria-label="Close">×</button>
       </div>
@@ -906,6 +907,6 @@
   <div class="toast" id="toast" hidden role="status"></div>
 
   <script src="data.js"></script>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

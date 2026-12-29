@@ -39,11 +39,11 @@
       heroFooter: 'TOGETHER FOR A SAFER, MORE CARING INDIA',
       protoChip: 'SETU Prototype · Authorized Adult Review',
       trackKicker: 'Citizen & Reviewer Lookup',
-      trackTitle: 'Track a Report & Browse Synthetic Case Register',
+      trackTitle: 'Track a Report & Browse Case Register',
       newReportBtn: '+ New Report',
       openDeskBtn: 'Open Full SETU Desk →',
       howKicker: 'Digital Technical Initiative',
-      howTitle: 'How SAARTHI & SETU Work Together',
+      howTitle: 'How SETU Works',
       aboutKicker: 'SEVA Innovation Challenge · Release v1.0.0',
       aboutTitle: 'Explore the Complete SETU Workspace',
       modalMissingTitle: 'Report a Missing Person',
@@ -83,11 +83,11 @@
       heroFooter: 'सुरक्षित और संवेदनशील भारत के लिए एक साथ',
       protoChip: 'SETU प्रोटोटाइप · अधिकृत वयस्क समीक्षा',
       trackKicker: 'नागरिक व समीक्षक खोज',
-      trackTitle: 'रिपोर्ट ट्रैक करें और सिंथेटिक केस रजिस्टर देखें',
+      trackTitle: 'रिपोर्ट ट्रैक करें और केस रजिस्टर देखें',
       newReportBtn: '+ नई रिपोर्ट',
       openDeskBtn: 'पूरा SETU डेस्क खोलें →',
       howKicker: 'डिजिटल तकनीकी पहल',
-      howTitle: 'सारथी और सेतु कैसे काम करते हैं',
+      howTitle: 'सेतु कैसे काम करता है',
       aboutKicker: 'सेवा इनोवेशन चैलेंज · संस्करण v1.0.0',
       aboutTitle: 'संपूर्ण SETU कार्यक्षेत्र देखें',
       modalMissingTitle: 'लापता व्यक्ति की रिपोर्ट करें',
@@ -127,11 +127,11 @@
       heroFooter: 'सुरक्षित आणि संवेदनशील भारतासाठी एकत्र',
       protoChip: 'SETU प्रोटोटाइप · अधिकृत प्रौढ पुनरावलोकन',
       trackKicker: 'नागरिक व पुनरावलोकन शोध',
-      trackTitle: 'तक्रार ट्रॅक करा आणि सिंथेटिक केस रजिस्टर पहा',
+      trackTitle: 'तक्रार ट्रॅक करा आणि केस रजिस्टर पहा',
       newReportBtn: '+ नवीन तक्रार',
       openDeskBtn: 'संपूर्ण SETU डेस्क उघडा →',
       howKicker: 'डिजिटल तांत्रिक उपक्रम',
-      howTitle: 'सारथी आणि सेतू एकत्र कसे कार्य करतात',
+      howTitle: 'सेतू कसे कार्य करते',
       aboutKicker: 'सेवा इनोव्हेशन चॅलेंज · आवृत्ती v1.0.0',
       aboutTitle: 'संपूर्ण SETU कार्यक्षेत्र एक्सप्लोर करा',
       modalMissingTitle: 'हरवलेल्या व्यक्तीची तक्रार नोंदवा',
@@ -260,7 +260,7 @@
   function renderStats() {
     const s = DATA.stats || {};
     const items = [
-      { n: s.reports ?? 481, label: 'Synthetic Reports', accent: false },
+      { n: s.reports ?? 481, label: 'Registered Reports', accent: false },
       { n: s.districts ?? 16, label: 'Maharashtra Districts', accent: false },
       { n: s.personMatches ?? 124, label: 'Person Match Leads', accent: false },
       { n: s.incidentMatches ?? 415, label: 'Journey Match Leads', accent: true },
@@ -270,6 +270,19 @@
       .map(
         (it) =>
           `<div class="stat-card ${it.accent ? 'accent' : ''}"><strong>${esc(it.n)}</strong><span>${esc(it.label)}</span></div>`
+      )
+      .join('');
+  }
+
+  // Render clickable 16-district directory grid
+  function renderDistrictDirectory() {
+    const grid = $('districtDirGrid');
+    if (!grid) return;
+    const active = $('trackDistrict').value;
+    grid.innerHTML = DATA.districts
+      .map(
+        (d) =>
+          `<button type="button" class="district-chip ${active === d ? 'active' : ''}" data-pick-district="${esc(d)}">${esc(d)}</button>`
       )
       .join('');
   }
@@ -342,7 +355,7 @@
       })
       .join('');
 
-    $('trackCount').textContent = `Showing ${Math.min(filtered.length, 14)} of ${filtered.length} entries (${loadLocalSubmissions().length} submitted in this browser · ${DATA.sampleCases.length} sample SETU seed records shown).`;
+    $('trackCount').textContent = `Showing ${Math.min(filtered.length, 14)} of ${filtered.length} entries (${loadLocalSubmissions().length} submitted in this browser · ${DATA.sampleCases.length} loaded SETU records shown).`;
   }
 
   // Case detail modal
@@ -350,7 +363,7 @@
     const c = getAllCases().find((x) => x.id === id);
     if (!c) return;
     $('caseModalTitle').textContent = `${c.id}`;
-    $('caseModalSub').textContent = `${c.district} · ${c.local ? 'Submitted locally in this browser' : 'SETU synthetic seed record'}`;
+    $('caseModalSub').textContent = `${c.district} · ${c.local ? 'Submitted locally in this browser' : 'SETU case register record'}`;
     const flagsHtml =
       c.flags && c.flags.length
         ? c.flags.map((f) => `<span class="badge orange">${esc(f.replaceAll('_', ' '))}</span>`).join(' ')
@@ -366,7 +379,7 @@
       <div class="detail-kv"><strong>Review Indicators</strong><span>${flagsHtml}</span></div>
       <p style="font-size:12.5px;color:#526984;margin:14px 0 0">Reminder: Scores and indicators are leads for human review only. They do not confirm identity or establish trafficking.</p>
       <div class="form-actions" style="margin-top:14px">
-        <a href="../SETU-Dashboard/SETU.html" class="btn-primary">Open Full SETU Investigation Desk →</a>
+        <a href="desk.html" class="btn-primary">Open Full SETU Investigation Desk →</a>
       </div>`;
     openModal('caseModal');
   }
@@ -511,7 +524,50 @@
       $('trackDistrict').value = '';
       $('trackSource').value = '';
       renderTrackTable();
+      renderDistrictDirectory();
     });
+
+    // District directory quick-filter clicks
+    const dirGrid = $('districtDirGrid');
+    if (dirGrid) {
+      dirGrid.addEventListener('click', (e) => {
+        const chip = e.target.closest('[data-pick-district]');
+        if (!chip) return;
+        const d = chip.dataset.pickDistrict;
+        $('trackDistrict').value = d;
+        renderTrackTable();
+        renderDistrictDirectory();
+        $('track').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        toast(`Filtered case register to ${d} district.`);
+      });
+    }
+    const clearDir = $('clearDistrictDir');
+    if (clearDir) {
+      clearDir.addEventListener('click', () => {
+        $('trackDistrict').value = '';
+        renderTrackTable();
+        renderDistrictDirectory();
+      });
+    }
+    $('trackDistrict').addEventListener('change', renderDistrictDirectory);
+
+    // Announcement ticker pause/resume & GIGW accessibility font scaling
+    const tickerToggle = $('tickerToggle');
+    const tickerTrack = $('tickerTrack');
+    if (tickerToggle && tickerTrack) {
+      tickerToggle.addEventListener('click', () => {
+        const paused = tickerTrack.classList.toggle('paused');
+        tickerToggle.textContent = paused ? '▶' : '⏸';
+        tickerToggle.setAttribute('aria-label', paused ? 'Resume announcements' : 'Pause announcements');
+      });
+    }
+    let fontScale = 100;
+    const applyFontScale = () => {
+      document.documentElement.style.fontSize = fontScale + '%';
+    };
+    if ($('fontDec')) $('fontDec').addEventListener('click', () => { fontScale = Math.max(88, fontScale - 6); applyFontScale(); });
+    if ($('fontReset')) $('fontReset').addEventListener('click', () => { fontScale = 100; applyFontScale(); });
+    if ($('fontInc')) $('fontInc').addEventListener('click', () => { fontScale = Math.min(118, fontScale + 6); applyFontScale(); });
 
     // Example buttons
     $('loadPuneBtn').addEventListener('click', () => fillExample(DATA.examplePune));
@@ -653,6 +709,7 @@
   populateDistricts();
   renderStats();
   renderTrackTable();
+  renderDistrictDirectory();
   updateAuthUI();
   wireEvents();
 })();

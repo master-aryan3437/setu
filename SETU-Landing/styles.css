@@ -347,13 +347,13 @@ a {
 /* Crisp saffron-orange Maharashtra map silhouette above right skyline */
 .mh-map-silhouette {
   position: absolute;
-  right: 34px;
-  bottom: 108px;
-  width: clamp(155px, 13.5vw, 210px);
+  right: 26px;
+  bottom: 96px;
+  width: clamp(230px, 19.5vw, 300px);
   opacity: 0.9;
   z-index: 2;
   pointer-events: none;
-  filter: drop-shadow(0 6px 16px rgba(185, 72, 0, 0.26));
+  filter: drop-shadow(0 6px 14px rgba(185, 72, 0, 0.22));
 }
 
 .hero-stage {
@@ -1698,6 +1698,7 @@ a {
     display: none;
   }
   .mh-map-silhouette {
+    width: 210px;
     opacity: 0.45;
   }
   .trust-bar {
