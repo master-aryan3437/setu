@@ -1,0 +1,927 @@
+[
+  {
+    "group": "original mr",
+    "key": "mr1573original",
+    "n": 1,
+    "words": 23,
+    "raw": 7,
+    "filtered": 7,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "subject matter",
+      "negation",
+      "negative word count"
+    ],
+    "after": [
+      "subject matter",
+      "negation",
+      "negative word count"
+    ]
+  },
+  {
+    "group": "noisy mr",
+    "key": "mr1573noisy",
+    "n": 1,
+    "words": 23,
+    "raw": 4,
+    "filtered": 7,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation",
+      "subject matter"
+    ],
+    "after": [
+      "negation",
+      "subject matter",
+      "ambiguous particle \u00b7 check \u0928 / \u0928\u093e in context"
+    ]
+  },
+  {
+    "group": "original mr",
+    "key": "mr1517original",
+    "n": 0,
+    "words": 17,
+    "raw": 5,
+    "filtered": 5,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "noisy mr",
+    "key": "mr1517noisy",
+    "n": 0,
+    "words": 17,
+    "raw": 6,
+    "filtered": 6,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "original mr",
+    "key": "mr1616original",
+    "n": 0,
+    "words": 24,
+    "raw": 3,
+    "filtered": 3,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [
+      "number"
+    ],
+    "after": [
+      "number"
+    ]
+  },
+  {
+    "group": "noisy mr",
+    "key": "mr1616noisy",
+    "n": 0,
+    "words": 24,
+    "raw": 3,
+    "filtered": 3,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [
+      "number"
+    ],
+    "after": [
+      "number"
+    ]
+  },
+  {
+    "group": "original mr",
+    "key": "mr1514original",
+    "n": 0,
+    "words": 20,
+    "raw": 1,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [
+      "number"
+    ],
+    "after": [
+      "number"
+    ]
+  },
+  {
+    "group": "noisy mr",
+    "key": "mr1514noisy",
+    "n": 0,
+    "words": 20,
+    "raw": 2,
+    "filtered": 2,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [
+      "number"
+    ],
+    "after": [
+      "number"
+    ]
+  },
+  {
+    "group": "original mr",
+    "key": "mr1539original",
+    "n": 0,
+    "words": 17,
+    "raw": 1,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "noisy mr",
+    "key": "mr1539noisy",
+    "n": 0,
+    "words": 17,
+    "raw": 3,
+    "filtered": 3,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "original mr",
+    "key": "mr1632original",
+    "n": 1,
+    "words": 25,
+    "raw": 4,
+    "filtered": 3,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation"
+    ],
+    "after": [
+      "negation"
+    ]
+  },
+  {
+    "group": "noisy mr",
+    "key": "mr1632noisy",
+    "n": 1,
+    "words": 25,
+    "raw": 10,
+    "filtered": 7,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation"
+    ],
+    "after": [
+      "negation"
+    ]
+  },
+  {
+    "group": "original mr",
+    "key": "mr1516original",
+    "n": 1,
+    "words": 17,
+    "raw": 4,
+    "filtered": 4,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation",
+      "negative word count"
+    ],
+    "after": [
+      "negation",
+      "negative word count"
+    ]
+  },
+  {
+    "group": "noisy mr",
+    "key": "mr1516noisy",
+    "n": 1,
+    "words": 17,
+    "raw": 3,
+    "filtered": 5,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation",
+      "negative word count"
+    ],
+    "after": [
+      "negation",
+      "negative word count"
+    ]
+  },
+  {
+    "group": "original mr",
+    "key": "mr1629original",
+    "n": 1,
+    "words": 22,
+    "raw": 3,
+    "filtered": 3,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "noisy mr",
+    "key": "mr1629noisy",
+    "n": 1,
+    "words": 22,
+    "raw": 3,
+    "filtered": 4,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "number"
+    ],
+    "after": [
+      "number"
+    ]
+  },
+  {
+    "group": "original mr",
+    "key": "mr1526original",
+    "n": 1,
+    "words": 23,
+    "raw": 2,
+    "filtered": 2,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation"
+    ],
+    "after": [
+      "negation"
+    ]
+  },
+  {
+    "group": "noisy mr",
+    "key": "mr1526noisy",
+    "n": 1,
+    "words": 23,
+    "raw": 3,
+    "filtered": 3,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation"
+    ],
+    "after": [
+      "negation"
+    ]
+  },
+  {
+    "group": "original mr",
+    "key": "mr1560original",
+    "n": 1,
+    "words": 10,
+    "raw": 1,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation"
+    ],
+    "after": [
+      "negation"
+    ]
+  },
+  {
+    "group": "noisy mr",
+    "key": "mr1560noisy",
+    "n": 1,
+    "words": 10,
+    "raw": 1,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation"
+    ],
+    "after": [
+      "negation"
+    ]
+  },
+  {
+    "group": "original hi",
+    "key": "hi1559original",
+    "n": 0,
+    "words": 25,
+    "raw": 0,
+    "filtered": 0,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "noisy hi",
+    "key": "hi1559noisy",
+    "n": 0,
+    "words": 25,
+    "raw": 2,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "original hi",
+    "key": "hi1530original",
+    "n": 0,
+    "words": 21,
+    "raw": 1,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": [
+      "repeated word \u00b7 verify emphasis"
+    ]
+  },
+  {
+    "group": "noisy hi",
+    "key": "hi1530noisy",
+    "n": 0,
+    "words": 21,
+    "raw": 2,
+    "filtered": 2,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [
+      "number"
+    ],
+    "after": [
+      "number"
+    ]
+  },
+  {
+    "group": "original hi",
+    "key": "hi1622original",
+    "n": 0,
+    "words": 10,
+    "raw": 0,
+    "filtered": 0,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "noisy hi",
+    "key": "hi1622noisy",
+    "n": 0,
+    "words": 10,
+    "raw": 2,
+    "filtered": 2,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "original hi",
+    "key": "hi1596original",
+    "n": 0,
+    "words": 18,
+    "raw": 2,
+    "filtered": 2,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "noisy hi",
+    "key": "hi1596noisy",
+    "n": 0,
+    "words": 18,
+    "raw": 6,
+    "filtered": 5,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "original hi",
+    "key": "hi1599original",
+    "n": 1,
+    "words": 20,
+    "raw": 1,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "noisy hi",
+    "key": "hi1599noisy",
+    "n": 1,
+    "words": 20,
+    "raw": 1,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "original hi",
+    "key": "hi1650original",
+    "n": 1,
+    "words": 26,
+    "raw": 6,
+    "filtered": 6,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "noisy hi",
+    "key": "hi1650noisy",
+    "n": 1,
+    "words": 26,
+    "raw": 5,
+    "filtered": 5,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation",
+      "negative word count"
+    ],
+    "after": [
+      "negation",
+      "negative word count"
+    ]
+  },
+  {
+    "group": "original hi",
+    "key": "hi1526original",
+    "n": 1,
+    "words": 29,
+    "raw": 3,
+    "filtered": 3,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "noisy hi",
+    "key": "hi1526noisy",
+    "n": 1,
+    "words": 29,
+    "raw": 3,
+    "filtered": 3,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "original hi",
+    "key": "hi1590original",
+    "n": 1,
+    "words": 26,
+    "raw": 9,
+    "filtered": 9,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [],
+    "after": [
+      "possible self-correction"
+    ]
+  },
+  {
+    "group": "noisy hi",
+    "key": "hi1590noisy",
+    "n": 1,
+    "words": 26,
+    "raw": 9,
+    "filtered": 8,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [],
+    "after": [
+      "possible self-correction"
+    ]
+  },
+  {
+    "group": "original hi",
+    "key": "hi1546original",
+    "n": 1,
+    "words": 49,
+    "raw": 1,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation"
+    ],
+    "after": [
+      "negation",
+      "ambiguous particle \u00b7 check \u0928 / \u0928\u093e in context",
+      "possible self-correction"
+    ]
+  },
+  {
+    "group": "noisy hi",
+    "key": "hi1546noisy",
+    "n": 1,
+    "words": 49,
+    "raw": 2,
+    "filtered": 2,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation",
+      "negative word count"
+    ],
+    "after": [
+      "negation",
+      "negative word count",
+      "ambiguous particle \u00b7 check \u0928 / \u0928\u093e in context",
+      "possible self-correction"
+    ]
+  },
+  {
+    "group": "original hi",
+    "key": "hi1573original",
+    "n": 1,
+    "words": 35,
+    "raw": 1,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "subject matter"
+    ],
+    "after": [
+      "subject matter"
+    ]
+  },
+  {
+    "group": "noisy hi",
+    "key": "hi1573noisy",
+    "n": 1,
+    "words": 35,
+    "raw": 4,
+    "filtered": 4,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "subject matter"
+    ],
+    "after": [
+      "subject matter"
+    ]
+  },
+  {
+    "group": "conversation variant",
+    "key": "381",
+    "n": 1,
+    "words": 12,
+    "raw": 3,
+    "filtered": 4,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation",
+      "negative word count",
+      "possible omitted passage"
+    ],
+    "after": [
+      "negation",
+      "negative word count",
+      "possible omitted passage"
+    ]
+  },
+  {
+    "group": "conversation variant",
+    "key": "1195",
+    "n": 1,
+    "words": 24,
+    "raw": 5,
+    "filtered": 5,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation",
+      "negative word count"
+    ],
+    "after": [
+      "negation",
+      "negative word count",
+      "ambiguous particle \u00b7 check \u0928 / \u0928\u093e in context",
+      "repeated word \u00b7 verify emphasis"
+    ]
+  },
+  {
+    "group": "conversation variant",
+    "key": "1523",
+    "n": 3,
+    "words": 15,
+    "raw": 11,
+    "filtered": 10,
+    "old": true,
+    "new": true,
+    "raw_count": 3,
+    "filtered_count": 3,
+    "before": [
+      "negation",
+      "negative word count",
+      "possible omitted passage"
+    ],
+    "after": [
+      "negation",
+      "negative word count",
+      "possible omitted passage",
+      "possible self-correction",
+      "repeated word \u00b7 verify emphasis"
+    ]
+  },
+  {
+    "group": "conversation variant",
+    "key": "1750",
+    "n": 2,
+    "words": 13,
+    "raw": 11,
+    "filtered": 9,
+    "old": true,
+    "new": true,
+    "raw_count": 2,
+    "filtered_count": 2,
+    "before": [
+      "negation",
+      "repeated wording",
+      "negative word count",
+      "possible omitted passage"
+    ],
+    "after": [
+      "negation",
+      "repeated wording",
+      "negative word count",
+      "possible omitted passage"
+    ]
+  },
+  {
+    "group": "conversation variant",
+    "key": "1753",
+    "n": 3,
+    "words": 11,
+    "raw": 6,
+    "filtered": 6,
+    "old": true,
+    "new": true,
+    "raw_count": 3,
+    "filtered_count": 3,
+    "before": [
+      "negation"
+    ],
+    "after": [
+      "negation",
+      "repeated word \u00b7 verify emphasis"
+    ]
+  },
+  {
+    "group": "conversation standard",
+    "key": "1192",
+    "n": 1,
+    "words": 14,
+    "raw": 4,
+    "filtered": 4,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation"
+    ],
+    "after": [
+      "negation"
+    ]
+  },
+  {
+    "group": "conversation standard",
+    "key": "1196",
+    "n": 1,
+    "words": 24,
+    "raw": 2,
+    "filtered": 2,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation",
+      "negative word count"
+    ],
+    "after": [
+      "negation",
+      "negative word count",
+      "ambiguous particle \u00b7 check \u0928 / \u0928\u093e in context"
+    ]
+  },
+  {
+    "group": "conversation standard",
+    "key": "2092",
+    "n": 1,
+    "words": 17,
+    "raw": 5,
+    "filtered": 5,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation",
+      "negative word count",
+      "possible omitted passage"
+    ],
+    "after": [
+      "negation",
+      "negative word count",
+      "possible omitted passage"
+    ]
+  },
+  {
+    "group": "conversation standard",
+    "key": "2297",
+    "n": 1,
+    "words": 11,
+    "raw": 2,
+    "filtered": 2,
+    "old": true,
+    "new": true,
+    "raw_count": 1,
+    "filtered_count": 1,
+    "before": [
+      "negation",
+      "repeated wording",
+      "negative word count",
+      "possible omitted passage"
+    ],
+    "after": [
+      "negation",
+      "repeated wording",
+      "negative word count",
+      "possible omitted passage"
+    ]
+  },
+  {
+    "group": "conversation control",
+    "key": "84",
+    "n": 0,
+    "words": 10,
+    "raw": 5,
+    "filtered": 4,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  },
+  {
+    "group": "conversation control",
+    "key": "90",
+    "n": 0,
+    "words": 11,
+    "raw": 1,
+    "filtered": 1,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": [
+      "possible self-correction"
+    ]
+  },
+  {
+    "group": "conversation control",
+    "key": "137",
+    "n": 0,
+    "words": 15,
+    "raw": 2,
+    "filtered": 2,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": [
+      "repeated word \u00b7 verify emphasis"
+    ]
+  },
+  {
+    "group": "conversation control",
+    "key": "307",
+    "n": 0,
+    "words": 8,
+    "raw": 5,
+    "filtered": 5,
+    "old": true,
+    "new": true,
+    "raw_count": 0,
+    "filtered_count": 0,
+    "before": [],
+    "after": []
+  }
+]

@@ -26,6 +26,22 @@ The restore script downloads about 1.3 GiB of pinned multilingual E5 and XLM-R b
 
 For separate training experiments run python SETU-E5/fetch.py and python SETU-XLMR/fetch_xlr.py in the repository root. Regenerate embedding and tensor caches using the respective training guides.
 
+## Frozen Hybrid Voice Intelligence Engine V0.6
+
+The release tag is `voice-v0.6`. After setting up the main project, run the following from the repository root on Windows with Python 3.14.
+
+```powershell
+python SETU-Voice-Engine/verify_release.py
+.\SETU-Voice-Engine\setup.cmd
+.\SETU-Voice-Engine\.venv\Scripts\python.exe SETU-Voice-Engine\download_medium.py
+python SETU-Voice-Engine/verify_release.py --models
+& ".\SETU-Dashboard\Start SETU Voice.cmd"
+```
+
+At http://127.0.0.1:8780 choose **New complaint**, **V0.6**, and Marathi or Hindi. Try [the fictional Marathi clip](SETU-Voice-Engine/benchmark/mr21.wav). Review each passage against the original recording. For English choose Whisper.
+
+The release includes [source and setup notes](SETU-Voice-Engine/README.md), [benchmark scores](SETU-Voice-Engine/natural/v6-results.md), synthetic fixtures and [SHA-256 checksums](SETU-Voice-Engine/release-v0.6.json). Model weights download separately. Evaluation recordings from external datasets and local case sessions stay outside Git. Filtering had mixed results, and named dialects have not been validated.
+
 ## Explore
 
 - [Dashboard and FIR walkthrough](SETU-Dashboard/README.md)

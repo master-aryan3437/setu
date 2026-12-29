@@ -1,0 +1,82 @@
+[
+  {
+    "id": "mr00",
+    "language": "mr",
+    "reference": "I work in a packing factory. मला दोन महिने पगार मिळाला.",
+    "negative": 0,
+    "terms": [
+      "packing factory"
+    ],
+    "sha256": "f196fa294b84ff6be05ae6d84039d5c55ea328e6d771e14a31e15a8d17b3c2fd"
+  },
+  {
+    "id": "mr01",
+    "language": "mr",
+    "reference": "I work in a packing factory. मला दोन महिने पगार मिळाला नाही.",
+    "negative": 1,
+    "terms": [
+      "packing factory"
+    ],
+    "sha256": "298d4294f8f2dfb1d31b7b7a4472d1eb3a81b7fdbbfe105582c8ce02ab534e18"
+  },
+  {
+    "id": "mr10",
+    "language": "mr",
+    "reference": "I work in a packing factory. त्याने मला धमकी दिली.",
+    "negative": 0,
+    "terms": [
+      "packing factory"
+    ],
+    "sha256": "d643a3b37b24a39735a6b852e90dc90a8d66bedd88d63c4407dbb25fe1390861"
+  },
+  {
+    "id": "mr11",
+    "language": "mr",
+    "reference": "I work in a packing factory. त्याने मला धमकी दिली नाही.",
+    "negative": 1,
+    "terms": [
+      "packing factory"
+    ],
+    "sha256": "74532ae572ca84c5c1da4b9f81aa54fb80fb79c5a899bd7673a99c6e5a82ad74"
+  },
+  {
+    "id": "hi00",
+    "language": "hi",
+    "reference": "I work in a packing factory. मुझे दो महीने का वेतन मिला।",
+    "negative": 0,
+    "terms": [
+      "packing factory"
+    ],
+    "sha256": "c4fda67a2b585345b1b16b25e4e83e3ac4585227bc8441ef087c82ecaeeeeb9c"
+  },
+  {
+    "id": "hi01",
+    "language": "hi",
+    "reference": "I work in a packing factory. मुझे दो महीने का वेतन नहीं मिला।",
+    "negative": 1,
+    "terms": [
+      "packing factory"
+    ],
+    "sha256": "dd94d4dc2015a2560f66863772756af3a40fc7c57487800504d35fb23d403eaa"
+  },
+  {
+    "id": "hi10",
+    "language": "hi",
+    "reference": "I work in a packing factory. उसने मुझे धमकी दी।",
+    "negative": 0,
+    "terms": [
+      "packing factory"
+    ],
+    "sha256": "0d08c91ffb3cac550bb62308b2778f66063fc3b8008575aa1684a8bd734067b0"
+  },
+  {
+    "id": "hi11",
+    "language": "hi",
+    "reference": "I work in a packing factory. उसने मुझे धमकी नहीं दी।",
+    "negative": 1,
+    "terms": [
+      "packing factory"
+    ],
+    "sha256": "c2dc48e323c056362d97a72f20791233c2e9779741524ef028733ff27cd60efa"
+  }
+]

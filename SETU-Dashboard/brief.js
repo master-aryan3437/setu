@@ -107,7 +107,7 @@ function renderBrief(q){
     const alerts=keys.map(l=>'<div><b>'+esc(title(l))+'</b> · '+(ev.high_recall.review.includes(l)?num(ev.high_recall.scores[l]):'below')+' / '+(ev.balanced.review.includes(l)?num(ev.balanced.scores[l]):'below')+'</div>').join('');
     return card(row(esc(r.id)+' · '+esc(r.district),esc(title(ev.assertion))+' / '+esc(title(data.screen[r.id])))+
       sub(esc(nameOf(r))+' · Age '+esc(r.person.age??'unknown')+' · '+esc(inc.agency||'Agency unknown')+' · '+esc(r.language.toUpperCase()))+
-      '<div class="brQuote" lang="'+esc(r.language)+'">'+esc(r.statement)+'</div>'+
+      (r.voice?'<p>Reviewed voice statement · SETU Voice '+({v6:'V0.6 Hybrid',v5:'V0.5 Hybrid',hybrid:'V0.4 Hybrid',indic:'V0.3 IndicConformer',plain:'V0.2 Medium plain',v2:'V0.2 Medium',small2:'V0.2 Small'}[r.voiceEngine]||'V0.1 Small')+' · Audio not retained</p>':'')+'<div class="brQuote" lang="'+esc(r.language)+'">'+esc(r.statement)+'</div>'+
       (caution.includes(r)?warn('Wording check required. Do not treat a model flag as an affirmed claim.'):'')+
       (alerts?'<div class="brFields">'+alerts+'</div>':sub('No indicator crossed either threshold. This cannot rule out exploitation.')))
  });

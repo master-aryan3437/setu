@@ -16,6 +16,7 @@ function toast(t){$('toast').hidden=false;$('toast').textContent=t;clearTimeout(
 let log={};try{log=JSON.parse(localStorage.getItem('setu.demo.review.v1')||'{}')}catch{}
 function go(p,id=''){
  if(busy)return toast('Analysis is still running.');
+ if(caseRecording&&(p!=='case'||id!==caseRecording.id)){URL.revokeObjectURL(caseRecording.url);caseRecording=null}
  if(p!==page)offset=0;
  if(p==='register'&&page!=='register'){term='';district='';filter=''}
  if(p==='networks'&&page!=='networks'){agencyTerm='';netQueue='primary'}

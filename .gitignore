@@ -16,3 +16,5 @@ model_qint8_avx512_vnni.onnx
 /SETU-XLMR/validation.pt
 *.part
 .venv/
+/SETU-Voice-Engine/models/
+/SETU-Voice-Engine/natural/local/

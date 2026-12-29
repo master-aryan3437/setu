@@ -36,7 +36,7 @@ def clean(data):
     person={k:field(k) for k in ['given','surname','relative','contact','mark']}
     person['home']=district('home')
     age=field('age',3)
-    if age and (not age.isdecimal() or not 18<=int(age)<=100):raise ValueError('Use a fictional adult aged 18–100.')
+    if age and (not age.isdecimal() or not 18<=int(age)<=100):raise ValueError('Use a fictional adult aged 18â€“100.')
     person['age']=int(age) if age else None
     inc={k:field(k) for k in ['date','agency','vehicle','pickup','worksite','sector','recruiter']}
     for k in ['origin','destination']:inc[k]=district(k)
@@ -57,7 +57,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(code)
         self.send_header('Content-Type',mime);self.send_header('Cache-Control','no-store')
         self.send_header('X-Content-Type-Options','nosniff')
-        self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'")
+        self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'")
         self.send_header('Content-Length',str(len(b)));self.end_headers();self.wfile.write(b)
     def do_GET(self):
         if self.headers.get('Host')!='127.0.0.1:'+str(port):return self.reply({},403)
@@ -81,6 +81,28 @@ class Handler(BaseHTTPRequestHandler):
                 traceback.print_exc()
                 return self.reply(dict(error='Local PDF service unavailable. Use Print / Save as PDF.'),503)
             return self.reply(pdf,200,'application/pdf')
+        if self.path=='/api/voice':
+            if not reader.acquire(False):return self.reply(dict(error='Another input is processing.'),409)
+            try:
+                n=int(self.headers.get('Content-Length','0'))
+                if not 0<n<14100000:raise ValueError()
+                body=json.loads(self.rfile.read(n))
+                if not isinstance(body,dict) or body.get('synthetic') is not True or body.get('consent') is not True:raise ValueError()
+                lang=body.get('language')
+                if lang not in ('auto','mr','hi','en'):raise ValueError()
+                raw=base64.b64decode(body['data'],validate=True)
+                if not 0<len(raw)<=10485760:raise ValueError()
+                engine=body.get('engine','v1')
+                if engine not in ('v1','small2','v2','plain','indic','hybrid','v5','v6'):raise ValueError()
+                folder=P.parent/'SETU-Voice-Engine'
+                worker=folder/'.venv'/('Scripts/python.exe' if os.name=='nt' else 'bin/python')
+                result=subprocess.run([str(worker),str(folder/'voice.py'),lang,engine],input=raw,capture_output=True,timeout=600 if engine in ("hybrid","v5","v6") else 300,check=True)
+                report=json.loads(result.stdout)
+                return self.reply(report,400 if 'error' in report else 200)
+            except (ValueError,KeyError,TypeError):return self.reply(dict(error='Check consent, language and audio size.'),400)
+            except subprocess.TimeoutExpired:return self.reply(dict(error='Timed out. Try a shorter clip.'),408)
+            except Exception:return self.reply(dict(error='Local transcription unavailable. Check voice setup and model files.'),503)
+            finally:reader.release()
         if self.path=='/api/extract':
             if not reader.acquire(False):return self.reply(dict(error='Another file is being read.'),409)
             try:
@@ -96,7 +118,7 @@ class Handler(BaseHTTPRequestHandler):
                 result=subprocess.run([sys.executable,str(P/'document.py'),kind,lang,'1' if body.get('force') else '0']+(['--review'] if v3 else []),input=b,capture_output=True,timeout=110,check=True)
                 report=json.loads(result.stdout)
                 if (v3 or body.get('narrative') is True) and 'error' not in report:
-                    if ready!='ready':return self.reply(dict(error='Wait for Live · local.'),503)
+                    if ready!='ready':return self.reply(dict(error='Wait for Live Â· local.'),503)
                     if not lock.acquire(False):return self.reply(dict(error='Analysis busy. Retry shortly.'),409)
                     try:
                         if v3:from fir3_live import enrich
@@ -116,7 +138,13 @@ class Handler(BaseHTTPRequestHandler):
         try:
             n=int(self.headers.get('Content-Length','0'))
             if n<1 or n>16000:raise ValueError('Invalid request size.')
-            row=clean(json.loads(self.rfile.read(n)))
+            body=json.loads(self.rfile.read(n))
+            row=clean(body)
+            if body.get('voiceReviewed')=='yes':
+                row['voice']=True
+                engine=body.get('voiceEngine','v1')
+                if engine not in ('v1','small2','v2','plain','indic','hybrid','v5','v6'):raise ValueError('Invalid voice source.')
+                row['voiceEngine']=engine
             new=model.analyse(state['rows'],row)
             tmp=snapshot.with_suffix('.tmp')
             tmp.write_text(json.dumps(new,ensure_ascii=False,separators=(',',':')),encoding='utf8')

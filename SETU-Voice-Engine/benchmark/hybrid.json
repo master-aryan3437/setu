@@ -1,0 +1,831 @@
+[
+  {
+    "group": "mr",
+    "id": "mr00",
+    "reference": "मला दोन महिने पगार मिळाला.",
+    "negative": 0,
+    "indic": "मला आर्मीला आला",
+    "whisper": "मालादोन मेकिने पढर्मिलाला.",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mr",
+    "id": "mr01",
+    "reference": "मला दोन महिने पगार मिळाला नाही.",
+    "negative": 1,
+    "indic": "मला आ",
+    "whisper": "मालादोन मेकि नेपणार मिलाला नाकी.",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mr",
+    "id": "mr10",
+    "reference": "त्याने मला धमकी दिली.",
+    "negative": 0,
+    "indic": "त्याने मला नमकी दिली",
+    "whisper": "यानेमालादम्कीडिली।",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mr",
+    "id": "mr11",
+    "reference": "त्याने मला धमकी दिली नाही.",
+    "negative": 1,
+    "indic": "त्याने मला नमकी दिली नाही",
+    "whisper": "याणे मालादं की भिली नाकी.",
+    "issues": [
+      "negation"
+    ],
+    "first": {
+      "negation": [
+        "नाही"
+      ],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": [
+        "?"
+      ]
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": true,
+    "w": false
+  },
+  {
+    "group": "mr",
+    "id": "mr20",
+    "reference": "मी पुणे येथे काम केले.",
+    "negative": 0,
+    "indic": "मी तम ये काम केले",
+    "whisper": "मी पूने येते काम केले.",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mr",
+    "id": "mr21",
+    "reference": "मी पुणे येथे काम केले नाही.",
+    "negative": 1,
+    "indic": "मी पुणे येचे काम केले नाही",
+    "whisper": "मी पूने येते काम के ले नाइजी.",
+    "issues": [
+      "negation",
+      "location"
+    ],
+    "first": {
+      "negation": [
+        "नाही"
+      ],
+      "number": [],
+      "location": [
+        "पुणे"
+      ],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": [
+        "work"
+      ]
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": []
+    },
+    "i": true,
+    "w": false
+  },
+  {
+    "group": "mr",
+    "id": "mr30",
+    "reference": "रवी पाटील यांनी मला नाशिकला जॉब दिला.",
+    "negative": 0,
+    "indic": "आणि मला नाशदला शॉक दिला",
+    "whisper": "मराठी पादिल्यानी मदाषिक्ला संभाषण.",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mr",
+    "id": "mr31",
+    "reference": "रवी पाटील यांनी मला नाशिकला जॉब दिला नाही.",
+    "negative": 1,
+    "indic": "मलाला शॉक दिला",
+    "whisper": "मराठी पादिल्यानी मलाणाशिक्ला संभादिलाणाशी.",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mr",
+    "id": "mr40",
+    "reference": "मला बाहेर जाण्याची परवानगी होती.",
+    "negative": 0,
+    "indic": "मला माफेर मण्याची परवानगी होवी",
+    "whisper": "मालाबा केर्षान्या कीपर्मान्गी होडी.",
+    "issues": [
+      "subject matter"
+    ],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [
+        "permission"
+      ],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mr",
+    "id": "mr41",
+    "reference": "मला बाहेर जाण्याची परवानगी नव्हती.",
+    "negative": 1,
+    "indic": "मला माेरनाम याची परवानगी न",
+    "whisper": "मालाबा फेर्साम्या कीपर्मान्गी नाम्धपी.",
+    "issues": [
+      "negation",
+      "subject matter",
+      "incomplete denial"
+    ],
+    "first": {
+      "negation": [
+        "न"
+      ],
+      "number": [],
+      "location": [],
+      "subject matter": [
+        "permission"
+      ],
+      "possible scope": [
+        "permission"
+      ]
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "hi",
+    "id": "hi00",
+    "reference": "मुझे दो महीने का वेतन मिला।",
+    "negative": 0,
+    "indic": "मुझे वो मने का मन मिला",
+    "whisper": "मुजे दोम खीने का में तुन्मिला",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "hi",
+    "id": "hi01",
+    "reference": "मुझे दो महीने का वेतन नहीं मिला।",
+    "negative": 1,
+    "indic": "मुझे वो म देखा मे तो नहीं मिला",
+    "whisper": "मुजे दोम खीने कामे नहीं मिला",
+    "issues": [],
+    "first": {
+      "negation": [
+        "नहीं"
+      ],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": [
+        "?"
+      ]
+    },
+    "second": {
+      "negation": [
+        "नहीं"
+      ],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": [
+        "?"
+      ]
+    },
+    "i": true,
+    "w": true
+  },
+  {
+    "group": "hi",
+    "id": "hi10",
+    "reference": "उसने मुझे धमकी दी।",
+    "negative": 0,
+    "indic": "उसने मुझे दमकीी दी",
+    "whisper": "उसे मुझे दंखी दी।",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "hi",
+    "id": "hi11",
+    "reference": "उसने मुझे धमकी नहीं दी।",
+    "negative": 1,
+    "indic": "उसने मुझे नमफ़ी नहीं दी",
+    "whisper": "उसे मुझे बंकि नहीं दी।",
+    "issues": [],
+    "first": {
+      "negation": [
+        "नहीं"
+      ],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": [
+        "?"
+      ]
+    },
+    "second": {
+      "negation": [
+        "नहीं"
+      ],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": [
+        "?"
+      ]
+    },
+    "i": true,
+    "w": true
+  },
+  {
+    "group": "hi",
+    "id": "hi20",
+    "reference": "मैंने पुणे में काम किया।",
+    "negative": 0,
+    "indic": "मैंने पुणे में काम किया",
+    "whisper": "माने पुने में काम किया",
+    "issues": [
+      "location"
+    ],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [
+        "पुणे"
+      ],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "hi",
+    "id": "hi21",
+    "reference": "मैंने पुणे में काम नहीं किया।",
+    "negative": 1,
+    "indic": "मैंने पुणे में काम नहीं किया",
+    "whisper": "माने पुणे में काम नहीं किया",
+    "issues": [],
+    "first": {
+      "negation": [
+        "नहीं"
+      ],
+      "number": [],
+      "location": [
+        "पुणे"
+      ],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": [
+        "work"
+      ]
+    },
+    "second": {
+      "negation": [
+        "नहीं"
+      ],
+      "number": [],
+      "location": [
+        "पुणे"
+      ],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": [
+        "work"
+      ]
+    },
+    "i": true,
+    "w": true
+  },
+  {
+    "group": "hi",
+    "id": "hi30",
+    "reference": "रवि पाटिल ने मुझे नाशिक में जॉब दी।",
+    "negative": 0,
+    "indic": "उंग पार्टियों ने मुझे नशिक में जॉकपी",
+    "whisper": "रमी पाटिल ने मुझे नाशिक में जोब दी।",
+    "issues": [
+      "location"
+    ],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [
+        "नाशिक"
+      ],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "hi",
+    "id": "hi31",
+    "reference": "रवि पाटिल ने मुझे नाशिक में जॉब नहीं दी।",
+    "negative": 1,
+    "indic": "पाट ने मुझे नाशिक में जॉब दी",
+    "whisper": "रणी पाटिल ने मुझे नाशिक में जोब नहीं दी।",
+    "issues": [
+      "negation",
+      "subject matter"
+    ],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [
+        "नाशिक"
+      ],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [
+        "नहीं"
+      ],
+      "number": [],
+      "location": [
+        "नाशिक"
+      ],
+      "subject matter": [],
+      "possible scope": [
+        "?"
+      ]
+    },
+    "i": false,
+    "w": true
+  },
+  {
+    "group": "hi",
+    "id": "hi40",
+    "reference": "मुझे बाहर जाने की अनुमति थी।",
+    "negative": 0,
+    "indic": "मुजेब कर जाने की अनुमपिति",
+    "whisper": "मुझे बातर्जाने किया नॉम डिती.",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "hi",
+    "id": "hi41",
+    "reference": "मुझे बाहर जाने की अनुमति नहीं थी।",
+    "negative": 1,
+    "indic": "मुझे बा घर जाने की अनुम थी",
+    "whisper": "मुझे बातर्जाने किया नुभिन अचिती।",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mixed mr",
+    "id": "mr00",
+    "reference": "I work in a packing factory. मला दोन महिने पगार मिळाला.",
+    "negative": 0,
+    "indic": "आय वर्क इन अ फॅकिंग फॅक्चरिंग मलाला आला",
+    "whisper": "में पाक्किंपाक्टरी के लिए आपने पार्णा।",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mixed mr",
+    "id": "mr01",
+    "reference": "I work in a packing factory. मला दोन महिने पगार मिळाला नाही.",
+    "negative": 1,
+    "indic": "आय वर्क इन अ फॅकिंग फॅक्चुरिंग मला",
+    "whisper": "मालादोन मेकिने पडर्मिलालानाकी.",
+    "issues": [],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mixed mr",
+    "id": "mr10",
+    "reference": "I work in a packing factory. त्याने मला धमकी दिली.",
+    "negative": 0,
+    "indic": "आय वर्क इन अ फॅकिंग फॅक्चरिंग त्याने मला नमकी दिली",
+    "whisper": "में पाक्किंप्राइ के लिए आपने कुछाने के लिए आपने पाक्किंप्राइ के लिए आपने पाक्किंप्राइ के लिए आपने पाक्किंप्राइ के लिए आपने पाक्किंप्राइ के लिए आपने पाक्किंप्राइ के लिए आपने पाक्किंप्राइ के लिए आपने पा",
+    "issues": [
+      "repeated wording"
+    ],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mixed mr",
+    "id": "mr11",
+    "reference": "I work in a packing factory. त्याने मला धमकी दिली नाही.",
+    "negative": 1,
+    "indic": "आय वर्क इन अ फॅकिंग फॅक्चुरिंग त्याने मला नमकी दिली ना की",
+    "whisper": "में पाक्किंप्राइ के लिए आपने कुछाने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के लिए आपने के",
+    "issues": [
+      "negation",
+      "repeated wording"
+    ],
+    "first": {
+      "negation": [
+        "ना"
+      ],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": [
+        "?"
+      ]
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mixed hi",
+    "id": "hi00",
+    "reference": "I work in a packing factory. मुझे दो महीने का वेतन मिला।",
+    "negative": 0,
+    "indic": "ई वर्क इन आ फकिंग फक्टरिंग मुझे मिला",
+    "whisper": "I work in a packing factory. मुझे दोम हीने कामे पान्मिला",
+    "issues": [
+      "subject matter"
+    ],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mixed hi",
+    "id": "hi01",
+    "reference": "I work in a packing factory. मुझे दो महीने का वेतन नहीं मिला।",
+    "negative": 1,
+    "indic": "ई वर्क इन आ फऐकिंग फक्टरिंग मु",
+    "whisper": "I work in a packing factory. मुझे दोम हीने कामे नहीं मिला",
+    "issues": [
+      "negation",
+      "subject matter"
+    ],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [
+        "नहीं"
+      ],
+      "number": [],
+      "location": [],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": [
+        "work"
+      ]
+    },
+    "i": false,
+    "w": true
+  },
+  {
+    "group": "mixed hi",
+    "id": "hi10",
+    "reference": "I work in a packing factory. उसने मुझे धमकी दी।",
+    "negative": 0,
+    "indic": "ई वर्क इन आ फकिंग फक्टरिंग मुमकी जी",
+    "whisper": "I work in a packing factory. उसे मुझे दम्की दी!",
+    "issues": [
+      "subject matter"
+    ],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": []
+    },
+    "i": false,
+    "w": false
+  },
+  {
+    "group": "mixed hi",
+    "id": "hi11",
+    "reference": "I work in a packing factory. उसने मुझे धमकी नहीं दी।",
+    "negative": 1,
+    "indic": "ई वर्क इन आ फकिंग फक्टरिंग मुी",
+    "whisper": "I work in a packing factory. उसे मुझे दाम्की नहीं दी!",
+    "issues": [
+      "negation",
+      "subject matter"
+    ],
+    "first": {
+      "negation": [],
+      "number": [],
+      "location": [],
+      "subject matter": [],
+      "possible scope": []
+    },
+    "second": {
+      "negation": [
+        "नहीं"
+      ],
+      "number": [],
+      "location": [],
+      "subject matter": [
+        "work"
+      ],
+      "possible scope": [
+        "work"
+      ]
+    },
+    "i": false,
+    "w": true
+  }
+]

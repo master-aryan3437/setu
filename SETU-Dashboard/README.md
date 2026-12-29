@@ -37,3 +37,8 @@ Live submissions persist locally in session-8765.json. Repeated submissions can 
 ## Developer checks on the original laptop
 
 Run python SETU-Dashboard/pipeline.py from the project root to verify baseline proposals and match counts and check live evidence decisions in three languages. Run python SETU-Dashboard/build.py after editing the interface to regenerate SETU.html. The standalone presentation contains recorded outputs only. The local browser test uses an isolated test server on port 8767 and writes synthetic submissions there.
+
+## Voice intake V0.6
+
+See [voice setup and limitations](../SETU-Voice-Engine/README.md). Start SETU Voice.cmd opens the separate voice demo register.
+
