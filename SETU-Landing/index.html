@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SAARTHI · Every Sighting Matters. Every Life Counts.</title>
+  <meta name="description" content="SAARTHI — Smart Assistance and AI-based Rescue, Tracking & Human Identification. Citizen reporting and authorized human review portal powered by SETU." />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+  <!-- TOP NAVIGATION BAR -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#home" aria-label="SAARTHI Home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 56" fill="none">
+            <!-- Group of people silhouettes -->
+            <circle cx="20" cy="14" r="6.5" fill="#f58220" />
+            <path d="M9 36c0-7.5 4.8-13 11-13s11 5.5 11 13" fill="#f58220" />
+            <circle cx="44" cy="14" r="6.5" fill="#63b3ff" />
+            <path d="M33 36c0-7.5 4.8-13 11-13s11 5.5 11 13" fill="#63b3ff" />
+            <circle cx="32" cy="11" r="7.5" fill="#ffd29d" />
+            <!-- Magnifying glass with person inside -->
+            <circle cx="32" cy="30" r="14" fill="#0b2d6b" stroke="#ffffff" stroke-width="3.6" />
+            <circle cx="32" cy="26" r="4.3" fill="#ffffff" />
+            <path d="M23.5 38.5c1.3-4.6 4.5-6.8 8.5-6.8s7.2 2.2 8.5 6.8" fill="#ffffff" />
+            <line x1="42" y1="40" x2="54" y2="51" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" />
+            <line x1="44" y1="42" x2="53" y2="50" stroke="#f58220" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong class="brand-name">SAARTHI</strong>
+          <small class="brand-sub" data-i18n="brandSub">Smart Assistance and AI-based<br />Rescue, Tracking &amp; Human Identification</small>
+        </span>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home" class="nav-item active" data-i18n="navHome">Home</a>
+        <a href="#missing" class="nav-item" data-action="open-missing" data-i18n="navMissing">Report Missing Person</a>
+        <a href="#sighting" class="nav-item" data-action="open-sighting" data-i18n="navSighting">Report a Sighting</a>
+        <a href="#emergency" class="nav-item" data-action="open-emergency" data-i18n="navEmergency">Emergency Help</a>
+        <a href="#track" class="nav-item" data-i18n="navTrack">Track Report</a>
+        <a href="#how-it-works" class="nav-item" data-i18n="navHow">How It Works</a>
+        <a href="#about" class="nav-item" data-i18n="navAbout">About Us</a>
+      </nav>
+
+      <!-- LOGIN / REGISTER MOVED TO TOP-RIGHT OF NAVIGATION -->
+      <div class="auth-menu-wrap" id="authMenuWrap">
+        <button type="button" class="auth-trigger" id="authTrigger" aria-haspopup="true" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M19 8v6M22 11h-6" />
+          </svg>
+          <span id="authTriggerLabel" data-i18n="authNav">Login / Register</span>
+          <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9" />
+          </svg>
+        </button>
+
+        <div class="auth-dropdown" id="authDropdown" role="menu" hidden>
+          <div class="auth-dropdown-head" data-i18n="authDropdownTitle">Access Portal</div>
+          <button type="button" class="auth-drop-btn solid" data-action="open-auth" data-tab="citizen" role="menuitem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="7" r="4"/><path d="M2 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/><path d="M19 8v6M22 11h-6"/></svg>
+            <span data-i18n="citizenLogin">Citizen Login</span>
+          </button>
+          <button type="button" class="auth-drop-btn outline" data-action="open-auth" data-tab="investigator" role="menuitem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span data-i18n="investigatorLogin">Investigator Login</span>
+          </button>
+          <div class="auth-drop-foot">
+            <span data-i18n="newUser">New User?</span>
+            <button type="button" class="auth-link" data-action="open-auth" data-tab="register" data-i18n="createAccount">Create Account →</button>
+          </div>
+          <div class="auth-drop-signed" id="authSignedPanel" hidden>
+            <div class="signed-badge" id="signedRoleLabel">Citizen (Demo)</div>
+            <div class="signed-name" id="signedUserName">Guest</div>
+            <a href="../SETU-Dashboard/SETU.html" class="auth-drop-btn solid" id="deskShortcut">Open SETU Desk →</a>
+            <button type="button" class="auth-drop-btn outline" id="signOutBtn">Sign Out</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION (FAITHFUL TO UPLOADED DESIGN) -->
+    <section class="hero" id="home" aria-label="SAARTHI Hero Banner">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <!-- Subtle Maharashtra state silhouette map above right skyline -->
+      <img src="assets/maharashtra.svg?v=2" alt="Maharashtra State Map" class="mh-map-silhouette" aria-hidden="true" />
+
+      <div class="hero-stage">
+        <!-- LEFT PORTRAIT: Narendra Modi (clean transparent cutout, no name label) -->
+        <figure class="leader leader-left">
+          <div class="leader-photo-wrap">
+            <img src="assets/person-left.png?v=3" alt="Narendra Modi, Hon'ble Prime Minister of India" class="leader-img leader-img-left" />
+          </div>
+        </figure>
+
+        <!-- CENTER HERO CONTENT -->
+        <div class="hero-center">
+          <h1 class="hero-title">SAARTHI</h1>
+          <p class="hero-tagline">
+            <span class="tag-navy" data-i18n="tagLine1">Every Sighting Matters.</span>
+            <span class="tag-orange" data-i18n="tagLine2">Every Life Counts.</span>
+          </p>
+
+          <div class="chakra-divider" aria-hidden="true">
+            <span class="div-line"></span>
+            <svg class="ashoka-chakra" viewBox="0 0 100 100" id="chakraSvg">
+              <circle cx="50" cy="50" r="45" fill="none" stroke="#0c2d6b" stroke-width="5" />
+              <circle cx="50" cy="50" r="9" fill="#0c2d6b" />
+            </svg>
+            <span class="div-line"></span>
+          </div>
+
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Help us by sharing information about missing persons<br class="hide-sm" />
+            or suspicious sightings, for authorized review.
+          </p>
+
+          <!-- TWO PRIMARY CTA BUTTONS -->
+          <div class="cta-pair">
+            <button type="button" class="cta-btn cta-navy" data-action="open-missing">
+              <span class="cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <circle cx="9.5" cy="7.5" r="4" />
+                  <path d="M2 20c0-4.2 3.4-7.2 7.5-7.2S17 15.8 17 20v1H2v-1z" />
+                  <rect x="17.2" y="11" width="2.4" height="8" rx="1" />
+                  <rect x="14.4" y="13.8" width="8" height="2.4" rx="1" />
+                </svg>
+              </span>
+              <span class="cta-sep" aria-hidden="true"></span>
+              <span class="cta-label" data-i18n="ctaMissing">Report a<br />Missing Person</span>
+              <span class="cta-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </span>
+            </button>
+
+            <button type="button" class="cta-btn cta-orange" data-action="open-sighting">
+              <span class="cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 4l-1.8 2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3.2L15 4H9zm3 13.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-2a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z" />
+                </svg>
+              </span>
+              <span class="cta-sep" aria-hidden="true"></span>
+              <span class="cta-label" data-i18n="ctaSighting">Report a<br />Sighting</span>
+              <span class="cta-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </span>
+            </button>
+          </div>
+
+          <!-- EMERGENCY ASSISTANCE PILL -->
+          <button type="button" class="emergency-pill" data-action="open-emergency">
+            <span class="siren-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <path d="M14 2v3M5.5 5.5l2.2 2.2M22.5 5.5l-2.2 2.2M2 14h3M23 14h3" stroke="#d91c1c" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M8.5 19.5V14a5.5 5.5 0 0 1 11 0v5.5" fill="#e11d1d" />
+                <rect x="6" y="19.5" width="16" height="4" rx="1.5" fill="#b91c1c" />
+                <path d="M11.5 14a2.5 2.5 0 0 1 2.5-2.5" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="emergency-text">
+              <strong data-i18n="emergencyTitle">Emergency Assistance</strong>
+              <small data-i18n="emergencySub">Report urgent cases that need immediate attention.</small>
+            </span>
+            <span class="emergency-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <!-- RIGHT PORTRAIT (SHIFTED TO FAR RIGHT, USING UPLOADED IMAGE, no name label) -->
+        <figure class="leader leader-right">
+          <div class="leader-photo-wrap leader-photo-right">
+            <img src="assets/person-right.png?v=3" alt="Devendra Fadnavis, Hon'ble Chief Minister, Maharashtra" class="leader-img leader-img-right" />
+          </div>
+        </figure>
+      </div>
+
+      <!-- TRUST / FEATURE GLASS BAR -->
+      <div class="trust-bar" role="region" aria-label="Portal features">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L4 5.2v6.1c0 5 3.4 9.6 8 10.7 4.6-1.1 8-5.7 8-10.7V5.2L12 2zm0 7a2 2 0 0 1 2 2v1h.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h.5v-1a2 2 0 0 1 2-2zm0 1.4a.6.6 0 0 0-.6.6v1h1.2v-1a.6.6 0 0 0-.6-.6z" />
+            </svg>
+          </span>
+          <span class="trust-label" data-i18n="trustSecure">Secure<br />&amp; Trusted</span>
+        </div>
+
+        <div class="trust-sep" aria-hidden="true"></div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="9" cy="8" r="3.4" />
+              <path d="M2.5 19c0-3.3 2.9-5.8 6.5-5.8s6.5 2.5 6.5 5.8v1h-13v-1z" />
+              <circle cx="17" cy="9" r="2.7" />
+              <path d="M15.8 19c0-2-.7-3.7-1.9-5 .9-.4 2-.6 3.1-.6 2.9 0 5.2 2 5.2 4.6v1h-6.4z" />
+            </svg>
+          </span>
+          <span class="trust-label" data-i18n="trustAI">AI-Powered<br />Analysis</span>
+        </div>
+
+        <div class="trust-sep" aria-hidden="true"></div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L4 5.2v6.1c0 5 3.4 9.6 8 10.7 4.6-1.1 8-5.7 8-10.7V5.2L12 2zm-1.1 13.7L7.5 12.3l1.4-1.4 2 2 4.6-4.6 1.4 1.4-6 6z" />
+            </svg>
+          </span>
+          <span class="trust-label" data-i18n="trustPrivacy">Privacy<br />First</span>
+        </div>
+
+        <div class="trust-sep" aria-hidden="true"></div>
+
+        <div class="trust-item trust-lang">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="9.5" />
+              <ellipse cx="12" cy="12" rx="4.2" ry="9.5" />
+              <line x1="2.5" y1="12" x2="21.5" y2="12" />
+              <path d="M4.2 7.5h15.6M4.2 16.5h15.6" />
+            </svg>
+          </span>
+          <div class="trust-lang-body">
+            <span class="trust-label" data-i18n="trustLang">Multilingual<br />Support</span>
+            <div class="lang-pills" role="group" aria-label="Choose language">
+              <button type="button" class="lang-pill active" data-lang="en">EN</button>
+              <button type="button" class="lang-pill" data-lang="hi">हिंदी</button>
+              <button type="button" class="lang-pill" data-lang="mr">मराठी</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DARK NAVY BANNER STRIP -->
+      <div class="hero-footer-strip">
+        <span class="strip-line" aria-hidden="true"></span>
+        <span class="strip-text" data-i18n="heroFooter">TOGETHER FOR A SAFER, MORE CARING INDIA</span>
+        <span class="strip-line" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- GOVERNMENT PORTAL ANNOUNCEMENT TICKER (maharashtra.gov.in style) -->
+    <div class="ticker-bar" role="region" aria-label="Latest Updates">
+      <div class="ticker-inner">
+        <span class="ticker-badge">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.3C6.6 5.2 4 8.3 4 12v5l-2 2v1h20v-1l-2-2v-5c0-3.7-2.6-6.8-6-7.7V4a2 2 0 0 0-2-2zm0 20a2.5 2.5 0 0 0 2.4-2h-4.8A2.5 2.5 0 0 0 12 22z"/></svg>
+          UPDATES
+        </span>
+        <div class="ticker-viewport">
+          <div class="ticker-track" id="tickerTrack">
+            <span>Immediate danger? Dial <strong>112</strong> (National Emergency) or <strong>1098</strong> (Childline) — do not wait for matching software.</span>
+            <span class="t-sep">•</span>
+            <span>Multilingual support enabled in <strong>English, हिंदी, and मराठी</strong> across missing-person intake and case screening.</span>
+            <span class="t-sep">•</span>
+            <span>Active Maharashtra coverage spans <strong>16 districts</strong> with separate identity and journey lead comparison.</span>
+            <span class="t-sep">•</span>
+            <span>Women Safety Helpline <strong>181 / 1091</strong> · Crime Stopper <strong>1090</strong> · Cyber Crime Helpline <strong>1930</strong>.</span>
+            <span class="t-sep">•</span>
+            <span>All system matches are investigative leads requiring <strong>independent human verification</strong>.</span>
+          </div>
+        </div>
+        <div class="ticker-tools">
+          <button type="button" class="ticker-btn" id="tickerToggle" aria-label="Pause announcements" title="Pause / Resume">⏸</button>
+          <span class="a11y-divider" aria-hidden="true"></span>
+          <button type="button" class="a11y-btn" id="fontDec" title="Decrease text size" aria-label="Decrease text size">A-</button>
+          <button type="button" class="a11y-btn" id="fontReset" title="Default text size" aria-label="Default text size">A</button>
+          <button type="button" class="a11y-btn" id="fontInc" title="Increase text size" aria-label="Increase text size">A+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TRANSPARENCY NOTICE STRIP -->
+    <div class="proto-banner" role="note">
+      <div class="container proto-inner">
+        <span class="proto-chip" data-i18n="protoChip">SETU Prototype · Authorized Adult Review</span>
+        <p data-i18n="protoText">
+          Inspired by the citizen-participation model of the Khoya-Paya portal and Maharashtra civic service design, powered by the local SETU multilingual review engine.
+          No live CCTNS or Cri-MAC server connection is active in this workspace. Every alert is a lead requiring independent human verification.
+        </p>
+      </div>
+    </div>
+
+    <!-- OFFICIAL KPI BANNER BAND -->
+    <section class="kpi-band" aria-label="Portal case summary">
+      <div class="container">
+        <div class="stats-grid" id="statsGrid">
+          <!-- Populated from window.SETU_DATA.stats -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CITIZEN SERVICES & TOPIC PORTAL (maharashtra-next.in/select-topic style) -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="gov-section-head">
+          <div>
+            <span class="section-kicker" data-i18n="srvKicker">Citizen &amp; Investigator Services</span>
+            <h2 data-i18n="srvTitle">Select a Service Topic</h2>
+          </div>
+          <p class="gov-head-note">Choose a portal module below to submit information, inspect Maharashtra district movement routes, or review agency network connections.</p>
+        </div>
+
+        <div class="topic-grid">
+          <article class="topic-card accent-navy">
+            <div class="topic-media">
+              <img src="assets/card-gateway.jpg" alt="Gateway of India, Mumbai" />
+              <span class="topic-tag navy">Citizen Desk</span>
+            </div>
+            <div class="topic-body">
+              <h3>Report a Missing Person</h3>
+              <p>Submit structured adult missing-person details, route endpoints, and multilingual statements for authorized human review.</p>
+              <button type="button" class="topic-cta navy" data-action="open-missing">Open Filing Form →</button>
+            </div>
+          </article>
+
+          <article class="topic-card accent-orange">
+            <div class="topic-media">
+              <img src="assets/card-skyline.jpg" alt="Mumbai Waterfront Skyline" />
+              <span class="topic-tag orange">Public Alert</span>
+            </div>
+            <div class="topic-body">
+              <h3>Report a Sighting</h3>
+              <p>Share observations, landmarks, and optional local-only reference photos, including private welfare checks for adults.</p>
+              <button type="button" class="topic-cta orange" data-action="open-sighting">Submit Sighting →</button>
+            </div>
+          </article>
+
+          <article class="topic-card accent-green">
+            <div class="topic-media media-contain">
+              <img src="assets/card-map.png" alt="Maharashtra 16-District Inter-District Route Map" />
+              <span class="topic-tag green">Spatial View</span>
+            </div>
+            <div class="topic-body">
+              <h3>Maharashtra Route Map</h3>
+              <p>Inspect reported inter-district transit links across 16 Maharashtra districts with origin and destination filtering.</p>
+              <a href="../SETU-Dashboard/SETU.html" class="topic-cta green">Explore Map →</a>
+            </div>
+          </article>
+
+          <article class="topic-card accent-teal">
+            <div class="topic-media media-contain">
+              <img src="assets/card-network.png" alt="Agency Shared Resource Network Graph" />
+              <span class="topic-tag teal">Graph V0.2</span>
+            </div>
+            <div class="topic-body">
+              <h3>Network &amp; Link Review</h3>
+              <p>Evaluate shared recruiters, pickup points, vehicles, and worksites weighted by estimated source independence.</p>
+              <a href="../SETU-Graph-v0.2/SETU-Graph-v02.html" class="topic-cta teal">Inspect Network →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CITIZEN'S CORNER: TRACK REPORT & CASE REGISTER -->
+    <section class="section alt-bg" id="track">
+      <div class="container">
+        <div class="gov-panel">
+          <div class="gov-panel-head">
+            <div>
+              <span class="panel-kicker" data-i18n="trackKicker">Citizen &amp; Reviewer Lookup</span>
+              <h2 data-i18n="trackTitle">Track a Report &amp; Browse Case Register</h2>
+            </div>
+            <div class="head-actions">
+              <button type="button" class="btn-saffron" data-action="open-missing" data-i18n="newReportBtn">+ New Report</button>
+              <a href="../SETU-Dashboard/SETU.html" class="btn-ghost-white" data-i18n="openDeskBtn">Open Full SETU Desk →</a>
+            </div>
+          </div>
+
+          <div class="gov-panel-body">
+            <p class="panel-intro" data-i18n="trackSub">Search by reference ID (e.g. <code>DEMO-</code>, <code>SIGHT-</code>, <code>SIM-</code>), district, name, or agency token. Includes reports submitted in this browser session.</p>
+
+            <div class="search-panel">
+              <input type="search" id="trackSearch" placeholder="Search report ID, name, district, or agency token…" aria-label="Search reports" />
+              <select id="trackDistrict" aria-label="Filter by district">
+                <option value="">All 16 Districts</option>
+              </select>
+              <select id="trackSource" aria-label="Filter by source">
+                <option value="">All Reports</option>
+                <option value="local">Submitted Here (Browser)</option>
+                <option value="flagged">With Review Indicators</option>
+                <option value="check">Check Wording</option>
+              </select>
+              <button type="button" class="btn-outline" id="trackReset">Reset</button>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="colId">Report ID</th>
+                    <th data-i18n="colPerson">Person / Subject</th>
+                    <th data-i18n="colDistrict">District</th>
+                    <th data-i18n="colDate">Date</th>
+                    <th data-i18n="colScreen">Screening / Indicators</th>
+                    <th data-i18n="colAction">Review</th>
+                  </tr>
+                </thead>
+                <tbody id="trackTableBody"></tbody>
+              </table>
+            </div>
+            <p class="table-note" id="trackCount"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAHARASHTRA 16-DISTRICT COVERAGE & INTERACTIVE DIRECTORY -->
+    <section class="section" id="districts">
+      <div class="container">
+        <div class="gov-section-head">
+          <div>
+            <span class="section-kicker">State Coverage Directory</span>
+            <h2>Maharashtra 16-District Review Network</h2>
+          </div>
+          <p class="gov-head-note">Click any district tile below to filter the live Case Register above to reports filed in that district.</p>
+        </div>
+
+        <div class="district-layout">
+          <div class="district-map-card">
+            <div class="dm-head">
+              <strong>Inter-District Movement Overview</strong>
+              <span class="badge orange">Maharashtra · 16 Districts</span>
+            </div>
+            <div class="dm-img-wrap">
+              <img src="assets/card-map.png" alt="Maharashtra 16-district movement routes" />
+            </div>
+            <div class="dm-foot">
+              <small>Arrows connect reported origin and destination districts for lead prioritization. Actual travel routes require independent field verification.</small>
+              <a href="../SETU-Dashboard/SETU.html" class="dm-link">Open Interactive Map →</a>
+            </div>
+          </div>
+
+          <div class="district-dir-card">
+            <div class="dm-head">
+              <strong>Active Districts Directory</strong>
+              <button type="button" class="btn-chip" id="clearDistrictDir">Show All</button>
+            </div>
+            <div class="district-grid" id="districtDirGrid">
+              <!-- Populated dynamically by app.js -->
+            </div>
+            <div class="overview-mini-preview">
+              <img src="assets/card-overview.png" alt="SETU Investigation Desk Preview" />
+              <div class="omp-overlay">
+                <strong>Live Investigation Overview</strong>
+                <a href="../SETU-Dashboard/SETU.html">Launch Desk →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS — OFFICIAL 4-STAGE PROCESS TIMELINE -->
+    <section class="section alt-bg" id="how-it-works">
+      <div class="container">
+        <div class="gov-section-head">
+          <div>
+            <span class="section-kicker" data-i18n="howKicker">Digital Technical Initiative</span>
+            <h2 data-i18n="howTitle">How SAARTHI &amp; SETU Work Together</h2>
+          </div>
+          <p class="gov-head-note" data-i18n="howSub">Citizen-friendly reporting inspired by Khoya-Paya, backed by SETU's explainable multilingual review pipeline and strict human oversight.</p>
+        </div>
+
+        <div class="steps-grid gov-timeline">
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num">01</span>
+              <span class="step-tag">Intake · EN / हिं / म</span>
+            </div>
+            <h3 data-i18n="step1Title">Report or Upload FIR</h3>
+            <p data-i18n="step1Desc">Citizens report missing adults or sightings with photos and location. Investigators can also import Marathi, Hindi, or English FIR text, PDFs, or Voice V0.6 transcripts in the live workspace.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num orange">02</span>
+              <span class="step-tag">Evidence V1.0</span>
+            </div>
+            <h3 data-i18n="step2Title">Evidence Screening V1.0</h3>
+            <p data-i18n="step2Desc">Frozen multilingual E5-base + XLM-R classifiers screen passages for exploitation cues while checking negations and mixed wording—so denials never falsely corroborate links.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num green">03</span>
+              <span class="step-tag">Matching V0.2</span>
+            </div>
+            <h3 data-i18n="step3Title">Cross-District Matching V0.2</h3>
+            <p data-i18n="step3Desc">Compares identity and journey details separately across 16 Maharashtra districts using phonetics, timing, and context. Different people travelling together are never auto-merged.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num">04</span>
+              <span class="step-tag">Graph V0.2</span>
+            </div>
+            <h3 data-i18n="step4Title">Case Graph &amp; Human Review</h3>
+            <p data-i18n="step4Desc">Knowledge Graph V0.2 groups recurring agency links by estimated source independence and holds back weak connections. Authorized humans verify every lead before action.</p>
+          </article>
+        </div>
+
+        <!-- OFFICIAL EMERGENCY HELPLINE STRIP -->
+        <div class="helpline-banner">
+          <div class="hb-title">
+            <span class="hb-kicker">24×7 Toll-Free Public Support</span>
+            <h3>Emergency Helplines &amp; Safety Guidelines</h3>
+          </div>
+          <div class="hb-cards">
+            <a href="tel:112" class="hb-item urgent">
+              <strong>112</strong>
+              <span>National Emergency<small>Police · Fire · Medical</small></span>
+            </a>
+            <a href="tel:1098" class="hb-item">
+              <strong>1098</strong>
+              <span>Childline India<small>Children in Distress</small></span>
+            </a>
+            <a href="tel:181" class="hb-item">
+              <strong>181 / 1091</strong>
+              <span>Women Helpline<small>Safety &amp; Rescue Support</small></span>
+            </a>
+            <a href="tel:1090" class="hb-item">
+              <strong>1090</strong>
+              <span>Crime Stopper<small>Anonymous Tips</small></span>
+            </a>
+            <a href="tel:1930" class="hb-item">
+              <strong>1930</strong>
+              <span>Cyber Crime<small>Online Fraud &amp; Abuse</small></span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Khoya-Paya Inspired Core Safeguards -->
+        <div class="khoya-strip">
+          <div class="khoya-card">
+            <h4 data-i18n="kp1Title">Immediate Action First</h4>
+            <p data-i18n="kp1Desc">If someone is in immediate danger, call <strong>112</strong> (Emergency) or <strong>1098</strong> (Childline). Never wait for matching software before seeking help.</p>
+          </div>
+          <div class="khoya-card green">
+            <h4 data-i18n="kp2Title">Privacy &amp; Consent</h4>
+            <p data-i18n="kp2Desc">If an adult says they are safe and asks to withhold their location from family, restrict to a private welfare check with no public disclosure.</p>
+          </div>
+          <div class="khoya-card navy">
+            <h4 data-i18n="kp3Title">Shared Context ≠ Guilt</h4>
+            <p data-i18n="kp3Desc">A shared contractor, vehicle, or worksite does not establish trafficking. Matches are investigative leads requiring independent corroboration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US & SETU SUITE LINKS -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="gov-section-head">
+          <div>
+            <span class="section-kicker" data-i18n="aboutKicker">SEVA Innovation Challenge · Release v1.0.0</span>
+            <h2 data-i18n="aboutTitle">Explore the Complete SETU Workspace</h2>
+          </div>
+          <p class="gov-head-note" data-i18n="aboutSub">This portal fronts every working module in the SETU repository. Open any tool below to inspect the underlying datasets, graphs, and review tools.</p>
+        </div>
+
+        <div class="modules-grid">
+          <a class="module-card primary" href="../SETU-Dashboard/SETU.html">
+            <div class="mod-badge">Dashboard</div>
+            <h3>SETU Investigation Desk</h3>
+            <p>Full case register (481 reports), Maharashtra investigation map, evidence trails, review log, and Pune / Nanded interactive replays.</p>
+            <span class="mod-link">Launch Desk →</span>
+          </a>
+          <a class="module-card" href="../SETU-Graph-v0.2/SETU-Graph-v02.html">
+            <div class="mod-badge">Graph V0.2</div>
+            <h3>Knowledge Graph Explorer</h3>
+            <p>Interactive agency network showing primary review (17), secondary review (4), and held-back links (833) with resource weights.</p>
+            <span class="mod-link">Open Graph →</span>
+          </a>
+          <a class="module-card" href="../SETU-Matching-v0.2/SETU-Review-v02.html">
+            <div class="mod-badge">Matching V0.2</div>
+            <h3>Cross-District Match Review</h3>
+            <p>Side-by-side comparison of candidate person pairs (124) and journey pairs (415) with phonetic and temporal scoring breakdowns.</p>
+            <span class="mod-link">Open Review →</span>
+          </a>
+          <a class="module-card" href="../SETU-demo.html">
+            <div class="mod-badge">Exercise</div>
+            <h3>Tabletop Handoff Exercise</h3>
+            <p>Step through 4 bilingual handoff scenarios including urgent alerts, shared worksites, and adult privacy requests.</p>
+            <span class="mod-link">Start Exercise →</span>
+          </a>
+          <a class="module-card" href="../SETU-research.html">
+            <div class="mod-badge">Research</div>
+            <h3>Research Brief &amp; Limits</h3>
+            <p>Methodology, Khoya-Paya context, validation findings, benchmarks, and human-rights safeguards documented for reviewers.</p>
+            <span class="mod-link">Read Brief →</span>
+          </a>
+          <a class="module-card" href="../SETU-Voice-Engine/benchmark/hybrid.html">
+            <div class="mod-badge">Voice V0.6</div>
+            <h3>Hybrid Voice Audit</h3>
+            <p>Side-by-side Marathi and Hindi IndicConformer vs Whisper Medium transcript comparison with audio playback.</p>
+            <span class="mod-link">Inspect Voice →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GIGW-STYLE MULTI-COLUMN GOVERNMENT FOOTER -->
+  <footer class="site-footer gov-footer">
+    <div class="gov-tricolor-rule" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col brand-col">
+          <strong class="f-title">SAARTHI · SETU Portal</strong>
+          <p>Smart Assistance and AI-based Rescue, Tracking &amp; Human Identification. Authorized adult case review prototype inspired by Khoya-Paya and Maharashtra public service portals.</p>
+          <p class="f-note">Note: No live CCTNS, Cri-MAC, or government server connection is active in this local workspace. All alerts require human verification.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Citizen Services</h4>
+          <ul>
+            <li><a href="#missing" data-action="open-missing">Report Missing Person</a></li>
+            <li><a href="#sighting" data-action="open-sighting">Report a Sighting</a></li>
+            <li><a href="#track">Track Report / Case Lookup</a></li>
+            <li><a href="#districts">16-District Directory</a></li>
+            <li><a href="#emergency" data-action="open-emergency">Emergency Assistance</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Workspace Modules</h4>
+          <ul>
+            <li><a href="../SETU-Dashboard/SETU.html">Investigation Desk</a></li>
+            <li><a href="../SETU-Graph-v0.2/SETU-Graph-v02.html">Knowledge Graph V0.2</a></li>
+            <li><a href="../SETU-Matching-v0.2/SETU-Review-v02.html">Match Review V0.2</a></li>
+            <li><a href="../SETU-demo.html">Tabletop Exercise</a></li>
+            <li><a href="../SETU-research.html">Research Brief</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Official References &amp; Helplines</h4>
+          <ul class="f-links-ext">
+            <li><a href="tel:112">Emergency: <strong>112</strong> (24×7)</a></li>
+            <li><a href="tel:1098">Childline: <strong>1098</strong></a></li>
+            <li><a href="tel:181">Women Helpline: <strong>181 / 1091</strong></a></li>
+            <li><a href="https://citizen.mahapolice.gov.in/" target="_blank" rel="noopener noreferrer">Maharashtra Police Citizen Portal ↗</a></li>
+            <li><a href="https://www.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer">Govt. of Maharashtra Portal ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Release: <strong>challenge-v1.0.0</strong> · Local Prototype Environment</span>
+        <span>Last Updated: <strong>29 Dec 2026</strong> · Languages: EN | हिंदी | मराठी</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: REPORT MISSING PERSON -->
+  <div class="modal-backdrop" id="missingModal" hidden role="dialog" aria-modal="true" aria-labelledby="missingModalTitle">
+    <div class="modal-card modal-wide">
+      <div class="modal-head navy-head">
+        <div>
+          <h2 id="missingModalTitle" data-i18n="modalMissingTitle">Report a Missing Person</h2>
+          <p data-i18n="modalMissingSub">Screens statement &amp; checks matching SETU case leads locally in this browser.</p>
+        </div>
+        <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="preset-row">
+          <span data-i18n="loadSample">Try a SETU synthetic example:</span>
+          <button type="button" class="btn-chip" id="loadPuneBtn">Load Pune Example (EN)</button>
+          <button type="button" class="btn-chip" id="loadNandedBtn">Load Nanded Example (MR)</button>
+        </div>
+        <form id="missingForm" class="form-grid">
+          <label>Reporting District *
+            <select name="district" id="mDistrict" required></select>
+          </label>
+          <label>Statement Language
+            <select name="language">
+              <option value="en">English</option>
+              <option value="mr">Marathi (मराठी)</option>
+              <option value="hi">Hindi (हिंदी)</option>
+            </select>
+          </label>
+          <label>Journey / Last Seen Date
+            <input type="date" name="date" />
+          </label>
+          <label>Given Name
+            <input type="text" name="given" maxlength="60" placeholder="Enter first name" />
+          </label>
+          <label>Surname
+            <input type="text" name="surname" maxlength="60" placeholder="Enter surname" />
+          </label>
+          <label>Age (18–100)
+            <input type="number" name="age" min="18" max="100" placeholder="e.g. 33" />
+          </label>
+          <label>Relative Name
+            <input type="text" name="relative" maxlength="60" />
+          </label>
+          <label>Home District
+            <select name="home" id="mHome"></select>
+          </label>
+          <label>Distinguishing Mark
+            <input type="text" name="mark" maxlength="75" placeholder="Bag, scar, clothing..." />
+          </label>
+          <label>Origin District
+            <select name="origin" id="mOrigin"></select>
+          </label>
+          <label>Destination District
+            <select name="destination" id="mDestination"></select>
+          </label>
+          <label>Agency / Contractor Token
+            <input type="text" name="agency" maxlength="60" placeholder="e.g. AG-..." />
+          </label>
+          <label class="full">Statement / Circumstances *
+            <textarea name="statement" rows="3" required maxlength="1200" placeholder="Describe when/where the person was last seen or any statement received."></textarea>
+          </label>
+          <label class="full checkbox-row">
+            <input type="checkbox" required name="synthetic" />
+            <span>I confirm this entry contains <strong>accurate adult case details</strong> for review and understand it is stored locally in this browser session.</span>
+          </label>
+          <div class="full form-actions">
+            <button type="submit" class="btn-primary">Submit &amp; Run Local Match Check</button>
+            <a href="../SETU-Dashboard/SETU.html" class="btn-outline">Need Live FIR / Voice? Open SETU →</a>
+          </div>
+        </form>
+        <div id="missingResult" class="result-box" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: REPORT A SIGHTING -->
+  <div class="modal-backdrop" id="sightingModal" hidden role="dialog" aria-modal="true" aria-labelledby="sightingModalTitle">
+    <div class="modal-card modal-wide">
+      <div class="modal-head orange-head">
+        <div>
+          <h2 id="sightingModalTitle" data-i18n="modalSightingTitle">Report a Sighting</h2>
+          <p data-i18n="modalSightingSub">Khoya-Paya inspired citizen sighting report · Photos stay strictly in browser memory.</p>
+        </div>
+        <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="alert-strip">
+          <strong>Immediate danger?</strong> Call <a href="tel:112">112</a> now. Do not follow or confront anyone.
+        </div>
+        <form id="sightingForm" class="form-grid">
+          <label>District Observed *
+            <select name="district" id="sDistrict" required></select>
+          </label>
+          <label>Date Observed *
+            <input type="date" name="date" required />
+          </label>
+          <label>Approx. Age (Adult)
+            <input type="number" name="age" min="18" max="100" placeholder="e.g. 28" />
+          </label>
+          <label class="full">Location / Landmark *
+            <input type="text" name="location" required maxlength="120" placeholder="Bus stand, railway platform, market area" />
+          </label>
+          <label>Possible Origin / Language
+            <input type="text" name="originHint" maxlength="60" placeholder="e.g. Marathi, Hindi, Satara" />
+          </label>
+          <label>Optional Reference Photo (Local Preview Only)
+            <input type="file" accept="image/*" id="sightingPhoto" />
+          </label>
+          <div class="full photo-preview-wrap" id="photoPreviewWrap" hidden>
+            <img id="photoPreview" alt="Selected sighting photo preview" />
+            <small>Preview stays in this tab only — never uploaded to any server.</small>
+          </div>
+          <label class="full">Description &amp; Observations *
+            <textarea name="statement" rows="3" required maxlength="1200" placeholder="Clothing, bag markings, companions, or request for help observed…"></textarea>
+          </label>
+          <label class="full checkbox-row">
+            <input type="checkbox" name="privacyOnly" />
+            <span>Adult stated they are safe and asked to <strong>withhold location from family</strong> (route as private welfare check only).</span>
+          </label>
+          <label class="full checkbox-row">
+            <input type="checkbox" required name="synthetic" />
+            <span>I confirm these sighting details are provided in good faith for authorized human review and stored locally in this browser session.</span>
+          </label>
+          <div class="full form-actions">
+            <button type="submit" class="btn-orange">Submit Sighting Lead</button>
+          </div>
+        </form>
+        <div id="sightingResult" class="result-box" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: EMERGENCY ASSISTANCE -->
+  <div class="modal-backdrop" id="emergencyModal" hidden role="dialog" aria-modal="true" aria-labelledby="emergencyModalTitle">
+    <div class="modal-card">
+      <div class="modal-head red-head">
+        <div>
+          <h2 id="emergencyModalTitle" data-i18n="modalEmergencyTitle">Emergency Assistance</h2>
+          <p data-i18n="modalEmergencySub">Immediate danger requires direct helpline contact — never wait for software matching.</p>
+        </div>
+        <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="helpline-grid">
+          <a href="tel:112" class="helpline-card urgent">
+            <strong>112</strong>
+            <span>National Emergency<br /><small>Police · Fire · Medical (24×7)</small></span>
+          </a>
+          <a href="tel:1098" class="helpline-card">
+            <strong>1098</strong>
+            <span>Childline India<br /><small>Emergency aid for children (24×7)</small></span>
+          </a>
+          <a href="tel:181" class="helpline-card">
+            <strong>181 / 1091</strong>
+            <span>Women Helpline<br /><small>Safety &amp; rescue support</small></span>
+          </a>
+          <a href="tel:1930" class="helpline-card">
+            <strong>1930</strong>
+            <span>Cyber Crime Helpline<br /><small>Online fraud / trafficking leads</small></span>
+          </a>
+        </div>
+        <div class="safety-box">
+          <h4>Immediate Safety Protocol</h4>
+          <ul>
+            <li><strong>Do not confront or follow</strong> any suspected trafficker or contractor.</li>
+            <li>Move to a safe, well-lit public location and call <strong>112</strong> immediately.</li>
+            <li>Note the general area, vehicle number (if safe), and time without putting yourself at risk.</li>
+            <li>In Maharashtra, urgent exploitation cases should be escalated to the local Police Station and District Anti-Human Trafficking Unit (AHTU).</li>
+          </ul>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn-orange" data-action="open-sighting">Record Safe Non-Urgent Lead</button>
+          <a href="../SETU-demo.html" class="btn-outline">Try Urgent Tabletop Scenario →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: LOGIN / REGISTER -->
+  <div class="modal-backdrop" id="authModal" hidden role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-card modal-sm">
+      <div class="modal-head navy-head">
+        <div>
+          <h2 id="authModalTitle">Login / Register</h2>
+          <p>Local demo portal access — no real credentials or server auth.</p>
+        </div>
+        <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="tab-bar" role="tablist">
+          <button type="button" class="tab-btn active" data-auth-tab="citizen" role="tab">Citizen</button>
+          <button type="button" class="tab-btn" data-auth-tab="investigator" role="tab">Investigator</button>
+          <button type="button" class="tab-btn" data-auth-tab="register" role="tab">Register</button>
+        </div>
+        <form id="authForm" class="auth-form">
+          <label id="authNameWrap" hidden>Full Name
+            <input type="text" id="authName" placeholder="Enter your full name" />
+          </label>
+          <label id="authBadgeWrap" hidden>District / Unit (Simulated)
+            <select id="authDistrict"></select>
+          </label>
+          <label>Email or Mobile
+            <input type="text" id="authEmail" required placeholder="name@example.com" />
+          </label>
+          <label>Passcode (Local Demo Only)
+            <input type="password" id="authPass" required placeholder="Enter any demo passcode" />
+          </label>
+          <button type="submit" class="btn-primary full-w" id="authSubmitBtn">Sign In as Citizen (Demo)</button>
+        </form>
+        <p class="auth-disclaimer">Demo mode stores only your selected role locally in this browser tab. Do not enter real passwords or personal IDs.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: CASE DETAIL INSPECTOR -->
+  <div class="modal-backdrop" id="caseModal" hidden role="dialog" aria-modal="true" aria-labelledby="caseModalTitle">
+    <div class="modal-card">
+      <div class="modal-head navy-head">
+        <div>
+          <h2 id="caseModalTitle">Case Details</h2>
+          <p id="caseModalSub">Synthetic record preview</p>
+        </div>
+        <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      </div>
+      <div class="modal-body" id="caseModalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden role="status"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js?v=4"></script>
+</body>
+</html>
