@@ -35,6 +35,26 @@ function voicePanel(){
  <p role="status" id="voiceInfo"></p><audio id="voiceAudio" controls style="width:100%;display:none"></audio><div id="voiceDraft"></div></div></section>`
 }
 let releaseVoice=()=>{};
+function invalidateVoiceApproval(){
+ const review=$('complaint')?.elements.voiceReviewed;
+ if(!review)return;
+ const warning='The recording or transcript changed. Verify and apply it again, or clear the imported form.';
+ review.checked=false;
+ review.setCustomValidity(warning);
+ $('fiction').checked=false;
+ $('progress').textContent=warning;
+ if(!$('clearVoiceFields')){
+   const button=document.createElement('button');button.type='button';button.id='clearVoiceFields';
+   button.textContent='Clear imported form';
+   button.onclick=e=>{
+     e.preventDefault();
+     if(busy)return;
+     $('complaint').reset();$('ocrVerify').remove();clearDraft();
+     $('progress').textContent='Form cleared. Review the new recording or enter details manually.';
+   };
+   $('ocrVerify').append(button);
+ }
+}
 function initVoice(){
  const panel=$('voicePanel');if(!panel)return;
  const engine=$('voiceEngine'),file=$('voiceFile'),lang=$('voiceLang'),consent=$('voiceConsent'),audio=$('voiceAudio'),draft=$('voiceDraft'),info=$('voiceInfo'),record=$('voiceRecord'),run=$('voiceRun');
@@ -42,7 +62,7 @@ function initVoice(){
  const invalidate=()=>{
    pendingRecording=null;revision++;draft.replaceChildren();info.textContent='';audio.ontimeupdate=null;
    if($('firPreview')?.dataset.voice){clearDraft();delete $('firPreview').dataset.voice}
-   const review=$('complaint')?.elements.voiceReviewed;if(review)review.checked=false;
+   invalidateVoiceApproval();
  };
  function stop(){
    clearInterval(timer);
@@ -184,7 +204,7 @@ function initVoice(){
      draft.insertAdjacentHTML('beforeend','<p>Replay each passage. IndicConformer uses clip intervals. Whisper also offers word playback with dotted underlines for lower confidence. Verify names, numbers, locations, wages and denials. Do not combine speakers or omit context.</p><label class="tick"><input type="checkbox" id="voiceVerified"> I verified the speaker, language, identifiers and allegations including negations.</label><button class="primary stack" type="button" id="voiceApply">Extract verified text · V0.3</button>');
      draft.oninput=e=>{
        if(e.target.id!=='voiceVerified')$('voiceVerified').checked=false;
-       const review=$('complaint')?.elements.voiceReviewed;if(review){review.checked=false;pendingRecording=null}
+       if($('complaint')?.elements.voiceReviewed){invalidateVoiceApproval();pendingRecording=null}
        if($('firPreview').dataset.voice){clearDraft();delete $('firPreview').dataset.voice}
      };
      $('voiceApply').onclick=async()=>{
@@ -198,7 +218,7 @@ function initVoice(){
        pendingRecording={text,clip,parts:result.segments.map((s,i)=>({start:s.start,end:s.end,time:stamp(s.start)+' – '+stamp(s.end),text:parts[i]}))};
        await readFir(text,()=>id===revision&&panel.isConnected&&!!$('firPreview').dataset.voice);
      };
-   }catch(e){if(id===revision)info.textContent=e.message}
+   }catch(e){if(id===revision)info.textContent=e instanceof TypeError?'Local connection interrupted. Keep the laptop awake, check the SETU server and retry transcription.':e.message}
    finally{run.disabled=record.disabled=false}
  };
 }

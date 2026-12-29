@@ -4,6 +4,12 @@ SEVA Innovation Challenge prototype for reviewing missing-person reports and pos
 
 Use fictional adult records only. Matches are leads for human verification. A shared contractor or journey does not establish trafficking. There is no CCTNS or Cri-MAC connection.
 
+## Challenge release 1.0.0
+
+[Release notes](CHALLENGE.md) · [Validation report](SETU-Dashboard/validation/challenge.md) · [Test results](SETU-Dashboard/validation/challenge-results.json)
+
+The annotated Git tag `challenge-v1.0.0` freezes the whole prototype. Run `python verify_challenge.py` in a fresh checkout before setting up the models. Use Google Chrome for the tested PDF export workflow.
+
 ## Try the demo
 
 Download [SETU.html](SETU-Dashboard/SETU.html) and open it locally in Chrome or Edge. This offline demo replays two saved examples. For custom input use the live dashboard.
@@ -26,21 +32,21 @@ The restore script downloads about 1.3 GiB of pinned multilingual E5 and XLM-R b
 
 For separate training experiments run python SETU-E5/fetch.py and python SETU-XLMR/fetch_xlr.py in the repository root. Regenerate embedding and tensor caches using the respective training guides.
 
-## Frozen Hybrid Voice Intelligence Engine V0.6
+## Challenge build with Hybrid Voice V0.6
 
-The release tag is `voice-v0.6`. After setting up the main project, run the following from the repository root on Windows with Python 3.14.
+The frozen baseline is `voice-v0.6`. The challenge release includes the subsequent validation fixes. See the [challenge validation report](SETU-Dashboard/validation/challenge.md). After setting up the main project, run the following from the repository root on Windows with Python 3.14.
 
 ```powershell
-python SETU-Voice-Engine/verify_release.py
+python SETU-Voice-Engine/verify_candidate.py
 .\SETU-Voice-Engine\setup.cmd
 .\SETU-Voice-Engine\.venv\Scripts\python.exe SETU-Voice-Engine\download_medium.py
-python SETU-Voice-Engine/verify_release.py --models
+python SETU-Voice-Engine/verify_candidate.py --models
 & ".\SETU-Dashboard\Start SETU Voice.cmd"
 ```
 
 At http://127.0.0.1:8780 choose **New complaint**, **V0.6**, and Marathi or Hindi. Try [the fictional Marathi clip](SETU-Voice-Engine/benchmark/mr21.wav). Review each passage against the original recording. For English choose Whisper.
 
-The release includes [source and setup notes](SETU-Voice-Engine/README.md), [benchmark scores](SETU-Voice-Engine/natural/v6-results.md), synthetic fixtures and [SHA-256 checksums](SETU-Voice-Engine/release-v0.6.json). Model weights download separately. Evaluation recordings from external datasets and local case sessions stay outside Git. Filtering had mixed results, and named dialects have not been validated.
+The release includes [source and setup notes](SETU-Voice-Engine/README.md), [benchmark scores](SETU-Voice-Engine/natural/v6-results.md), synthetic fixtures and [SHA-256 checksums](SETU-Voice-Engine/challenge-candidate.json). Model weights download separately. Evaluation recordings from external datasets and local case sessions stay outside Git. Filtering had mixed results, and named dialects have not been validated.
 
 ## Explore
 

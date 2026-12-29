@@ -15,7 +15,7 @@ def decode(b,kind,lang,force=False,review=False):
         return out.stdout.decode('utf8')
     if kind=='pdf':
         import pypdfium2 as pdf
-        pages=[]
+        pages=[];embedded=[]
         with pdf.PdfDocument(b) as doc:
             if not 1<=len(doc)<=8:raise ValueError('Select 1–8 PDF pages for this demonstration.')
             for page in doc:
@@ -31,6 +31,7 @@ def decode(b,kind,lang,force=False,review=False):
                         warnings.append('Overlapping PDF glyphs were combined. Verify the text against the page.')
                 t=t.strip()
                 tp.close()
+                embedded.append(t)
                 if force or len(t)<20 or '\ufffd' in t:
                     w,h=page.get_size()
                     if min(w,h)<1:raise ValueError('Invalid PDF dimensions.')
@@ -57,6 +58,18 @@ def decode(b,kind,lang,force=False,review=False):
     except ValueError as exc:
         if not review or 'Multiple or conflicting identities' not in str(exc):raise
         result=dict(fields={},sources={},language=lang if lang!='auto' else 'en',text=text.strip(),warnings=[],ambiguous=True)
+    if kind=='pdf' and force and any(embedded):
+        try:reference=extract('\n'.join(embedded),lang)['fields']
+        except ValueError:reference={}
+        # Never prefer hidden PDF text over a scan. The officer checks both.
+        conflicts={k:dict(ocr=v,embedded=reference[k]) for k,v in result['fields'].items()
+                   if k in reference and v!=reference[k] and k!='statement'}
+        if conflicts:
+            result['ocrConflicts']=conflicts
+            for k,pair in conflicts.items():
+                warnings.append(f"OCR conflict for {k}. Scan read {pair['ocr']}, PDF text read {pair['embedded']}. Field withheld. Verify the original before entering it.")
+                result['fields'].pop(k,None)
+                result['sources'].pop(k,None)
     result['warnings']=list(dict.fromkeys(warnings))+result['warnings']
     return result
 if __name__=='__main__':

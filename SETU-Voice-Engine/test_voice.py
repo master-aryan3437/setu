@@ -20,7 +20,10 @@ with sync_playwright() as pw:
  result=res.value.json()
  print(result.get('error') or [s['text'] for s in result['segments']],flush=True)
  q('#voiceDraft section').nth(1).locator('button').first.click()
- page.wait_for_function("document.querySelector('#voiceAudio').currentTime>2 && !document.querySelector('#voiceAudio').paused")
+ for _ in range(100):
+     if page.evaluate("document.querySelector('#voiceAudio').currentTime>2 && !document.querySelector('#voiceAudio').paused"):break
+     page.wait_for_timeout(100)
+ else:raise AssertionError("Audio playback stalled")
  print('playback',q('#voiceAudio').evaluate('a=>a.currentTime'),flush=True)
  q('#voiceApply').click()
  assert 'review' in q('#voiceInfo').inner_text()
@@ -62,7 +65,10 @@ with sync_playwright() as pw:
  q('#sourceAudio').wait_for(state='attached')
  q('#sourceAudio').locator('..').locator('summary').click()
  q('#sourceAudio').locator('..').locator('button').nth(1).click()
- page.wait_for_function("document.querySelector('#sourceAudio').currentTime>2 && !document.querySelector('#sourceAudio').paused")
+ for _ in range(100):
+     if page.evaluate("document.querySelector('#sourceAudio').currentTime>2 && !document.querySelector('#sourceAudio').paused"):break
+     page.wait_for_timeout(100)
+ else:raise AssertionError("Audio playback stalled")
  page.get_by_role('button',name='New complaint').first.click()
  q('#voiceEngine').select_option('small2')
  q('#voiceConsent').check()

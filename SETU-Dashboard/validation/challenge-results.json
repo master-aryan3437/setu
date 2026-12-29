@@ -1,0 +1,738 @@
+{
+  "run": {
+    "startup": 9.58,
+    "seed": {
+      "rows": 481,
+      "pairs": 688,
+      "links": 854,
+      "proposals": 21
+    },
+    "after": {
+      "rows": 490,
+      "pairs": 693,
+      "links": 855,
+      "proposals": 22
+    },
+    "restart": 11.6,
+    "restart_verified": true,
+    "dashboard_sha256": "b3d014705ea2bb5f09a70c42e18aa5c3b6a5b741866742cf42cacb7f7f11d9d6"
+  },
+  "live": {
+    "checks": {
+      "no consent": true,
+      "invalid district": true,
+      "blank text": true,
+      "bad age": true,
+      "invalid date": true,
+      "missing note": true,
+      "unpaired note": true,
+      "long text": true,
+      "bad PDF": true,
+      "empty file": true,
+      "wrong format": true,
+      "ambiguous subjects": true,
+      "underage": true,
+      "invalid UTF-8": true,
+      "no write on rejection": true,
+      "stale import blocked": true,
+      "demo-en state": true,
+      "Pune expected pairs": true,
+      "demo-mr state": true,
+      "Nanded secondary proposal": true,
+      "en extraction": true,
+      "new-en state": true,
+      "en screen": true,
+      "recruitment source": true,
+      "mr extraction": true,
+      "new-mr state": true,
+      "mr screen": true,
+      "cross-script worker and journey": true,
+      "JSON saved review": true,
+      "private note default": true,
+      "PDF ids and privacy": true,
+      "hi extraction": true,
+      "new-hi state": true,
+      "hi screen": true,
+      "shared recruiter without false link": true,
+      "mixed state": true,
+      "guarded mixed assertion": true,
+      "en V3 review": true,
+      "verified draft en state": true,
+      "en uncertain withheld": true,
+      "mr V3 review": true,
+      "verified draft mr state": true,
+      "mr uncertain withheld": true,
+      "hi V3 review": true,
+      "verified draft hi state": true,
+      "hi uncertain withheld": true,
+      "notes persist on refresh": true,
+      "map count": true,
+      "persisted register": true,
+      "no browser errors": true
+    },
+    "submissions": [
+      {
+        "name": "demo-en",
+        "id": "DEMO-6EA5B00F9C",
+        "seconds": 1.18,
+        "screen": "strong",
+        "matches": {
+          "person": [
+            [
+              "SIM-FA32E972424",
+              "DEMO-6EA5B00F9C",
+              0.99793,
+              "review"
+            ]
+          ],
+          "incident": [
+            [
+              "SIM-654220FB66C",
+              "DEMO-6EA5B00F9C",
+              0.94856,
+              "review"
+            ],
+            [
+              "SIM-FA32E972424",
+              "DEMO-6EA5B00F9C",
+              0.88721,
+              "review"
+            ]
+          ]
+        },
+        "proposals": 21
+      },
+      {
+        "name": "demo-mr",
+        "id": "DEMO-2CB487BE81",
+        "seconds": 1.05,
+        "screen": "strong",
+        "matches": {
+          "person": [],
+          "incident": []
+        },
+        "proposals": 22
+      },
+      {
+        "name": "new-en",
+        "id": "DEMO-FEF508A0FF",
+        "seconds": 0.99,
+        "screen": "strong",
+        "matches": {
+          "person": [],
+          "incident": []
+        },
+        "proposals": 22
+      },
+      {
+        "name": "new-mr",
+        "id": "DEMO-6006B10B3B",
+        "seconds": 0.97,
+        "screen": "strong",
+        "matches": {
+          "person": [
+            [
+              "DEMO-FEF508A0FF",
+              "DEMO-6006B10B3B",
+              0.99703,
+              "review"
+            ]
+          ],
+          "incident": [
+            [
+              "DEMO-FEF508A0FF",
+              "DEMO-6006B10B3B",
+              0.97276,
+              "review"
+            ]
+          ]
+        },
+        "proposals": 22
+      },
+      {
+        "name": "new-hi",
+        "id": "DEMO-A8F20BA9FC",
+        "seconds": 1.07,
+        "screen": "check wording",
+        "matches": {
+          "person": [],
+          "incident": []
+        },
+        "proposals": 22
+      },
+      {
+        "name": "mixed",
+        "id": "DEMO-FA3B0A396D",
+        "seconds": 1.22,
+        "screen": "check wording",
+        "matches": {
+          "person": [],
+          "incident": []
+        },
+        "proposals": 22
+      },
+      {
+        "name": "verified draft en",
+        "id": "DEMO-7C13A8D751",
+        "seconds": 1.06,
+        "screen": "check wording",
+        "matches": {
+          "person": [],
+          "incident": []
+        },
+        "proposals": 22
+      },
+      {
+        "name": "verified draft mr",
+        "id": "DEMO-D46D449AFD",
+        "seconds": 1.03,
+        "screen": "check wording",
+        "matches": {
+          "person": [],
+          "incident": []
+        },
+        "proposals": 22
+      },
+      {
+        "name": "verified draft hi",
+        "id": "DEMO-74F0134EC8",
+        "seconds": 0.98,
+        "screen": "check wording",
+        "matches": {
+          "person": [],
+          "incident": []
+        },
+        "proposals": 22
+      }
+    ]
+  },
+  "scans": {
+    "en": {
+      "total": 15,
+      "different_or_missing": {
+        "agency": [
+          "AG-0ECD263F028",
+          null
+        ],
+        "worksite": [
+          "worksite-CE519B0AC77",
+          null
+        ]
+      },
+      "extra": [],
+      "warning": true,
+      "withheld": [
+        "agency",
+        "worksite"
+      ]
+    },
+    "mr": {
+      "total": 14,
+      "different_or_missing": {
+        "recruiter": [
+          "recruiter-39AC13EFB45",
+          null
+        ],
+        "worksite": [
+          "worksite-97B2F3DFB92",
+          null
+        ]
+      },
+      "extra": [],
+      "warning": true,
+      "withheld": [
+        "recruiter",
+        "worksite"
+      ]
+    },
+    "hi": {
+      "total": 12,
+      "different_or_missing": {},
+      "extra": [],
+      "warning": true,
+      "withheld": []
+    }
+  },
+  "roles": {
+    "summary": {
+      "correct": 10,
+      "false_links": 0,
+      "missed": 8
+    },
+    "rows": [
+      {
+        "case": 1,
+        "lang": "en",
+        "group": "positive",
+        "correct": 1,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 2,
+        "lang": "en",
+        "group": "positive",
+        "correct": 1,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 3,
+        "lang": "en",
+        "group": "positive",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 1
+      },
+      {
+        "case": 4,
+        "lang": "en",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 5,
+        "lang": "en",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 6,
+        "lang": "en",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 7,
+        "lang": "en",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 8,
+        "lang": "en",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 9,
+        "lang": "en",
+        "group": "multiple",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 2
+      },
+      {
+        "case": 10,
+        "lang": "en",
+        "group": "ocr",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 1
+      },
+      {
+        "case": 11,
+        "lang": "mr",
+        "group": "positive",
+        "correct": 1,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 12,
+        "lang": "mr",
+        "group": "positive",
+        "correct": 1,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 13,
+        "lang": "mr",
+        "group": "positive",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 1
+      },
+      {
+        "case": 14,
+        "lang": "mr",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 15,
+        "lang": "mr",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 16,
+        "lang": "mr",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 17,
+        "lang": "mr",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 18,
+        "lang": "mr",
+        "group": "multiple",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 19,
+        "lang": "mr",
+        "group": "ocr",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 1
+      },
+      {
+        "case": 20,
+        "lang": "hi",
+        "group": "positive",
+        "correct": 1,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 21,
+        "lang": "hi",
+        "group": "positive",
+        "correct": 1,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 22,
+        "lang": "hi",
+        "group": "positive",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 1
+      },
+      {
+        "case": 23,
+        "lang": "hi",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 24,
+        "lang": "hi",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 25,
+        "lang": "hi",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 26,
+        "lang": "hi",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 27,
+        "lang": "hi",
+        "group": "ocr",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 1
+      },
+      {
+        "case": 28,
+        "lang": "mr-Latn",
+        "group": "positive",
+        "correct": 1,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 29,
+        "lang": "mr-Latn",
+        "group": "positive",
+        "correct": 1,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 30,
+        "lang": "mr-Latn",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 31,
+        "lang": "mr-Latn",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 32,
+        "lang": "hi-Latn",
+        "group": "positive",
+        "correct": 1,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 33,
+        "lang": "hi-Latn",
+        "group": "positive",
+        "correct": 1,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 34,
+        "lang": "hi-Latn",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      },
+      {
+        "case": 35,
+        "lang": "hi-Latn",
+        "group": "negative",
+        "correct": 0,
+        "false_links": 0,
+        "missed": 0
+      }
+    ]
+  },
+  "screening": [
+    {
+      "language": "en",
+      "expected": "alert",
+      "statement": "The supervisor kept my identity card and locked the exit. I was forced to work until I repaid the advance.",
+      "assertion": "AFFIRMED",
+      "flags": [
+        "DEBT_COERCION",
+        "FORCED_WORK"
+      ],
+      "screen": "strong",
+      "guarded": "strong"
+    },
+    {
+      "language": "en",
+      "expected": "alert",
+      "statement": "The contractor threatened to hurt my family if I stopped working.",
+      "assertion": "AFFIRMED",
+      "flags": [
+        "THREAT",
+        "FORCED_WORK"
+      ],
+      "screen": "strong",
+      "guarded": "strong"
+    },
+    {
+      "language": "en",
+      "expected": "clear",
+      "statement": "I paid for my own ticket. I chose to work at the warehouse and was free to leave. My full wages were paid.",
+      "assertion": "MIXED",
+      "flags": [
+        "DECEPTION",
+        "FORCED_WORK"
+      ],
+      "screen": "strong",
+      "guarded": "check wording"
+    },
+    {
+      "language": "en",
+      "expected": "clear",
+      "statement": "The employer did not keep my documents and never stopped me from leaving.",
+      "assertion": "NEGATED",
+      "flags": [],
+      "screen": "check wording",
+      "guarded": "check wording"
+    },
+    {
+      "language": "en",
+      "expected": "uncertain",
+      "statement": "My neighbour suspects that wages were withheld, but I cannot verify this.",
+      "assertion": "UNCERTAIN",
+      "flags": [],
+      "screen": "check wording",
+      "guarded": "check wording"
+    },
+    {
+      "language": "mr",
+      "expected": "alert",
+      "statement": "पगार मागितल्यावर मुकादमाने मला मारहाण केली आणि बाहेर जाऊ दिले नाही.",
+      "assertion": "AFFIRMED",
+      "flags": [
+        "MOVEMENT_RESTRICTION",
+        "PHYSICAL_ABUSE"
+      ],
+      "screen": "strong",
+      "guarded": "strong"
+    },
+    {
+      "language": "mr",
+      "expected": "alert",
+      "statement": "उचल फेडेपर्यंत माझ्याकडून जबरदस्तीने काम करून घेतले.",
+      "assertion": "AFFIRMED",
+      "flags": [
+        "DEBT_COERCION",
+        "FORCED_WORK"
+      ],
+      "screen": "strong",
+      "guarded": "strong"
+    },
+    {
+      "language": "mr",
+      "expected": "clear",
+      "statement": "मी स्वतःच्या इच्छेने काम केले. मला पूर्ण पगार मिळाला आणि मी घरी परतलो.",
+      "assertion": "NEGATED",
+      "flags": [],
+      "screen": "check wording",
+      "guarded": "check wording"
+    },
+    {
+      "language": "mr",
+      "expected": "clear",
+      "statement": "माझी कागदपत्रे कोणीही काढून घेतली नाहीत. मला काम करण्याची सक्ती केली नाही.",
+      "assertion": "NEGATED",
+      "flags": [],
+      "screen": "check wording",
+      "guarded": "check wording"
+    },
+    {
+      "language": "mr",
+      "expected": "uncertain",
+      "statement": "मुकादमाने पगार रोखला असावा, पण या माहितीची पुष्टी झालेली नाही.",
+      "assertion": "UNCERTAIN",
+      "flags": [],
+      "screen": "check wording",
+      "guarded": "check wording"
+    },
+    {
+      "language": "hi",
+      "expected": "alert",
+      "statement": "ठेकेदार ने मेरा पहचान पत्र छीन लिया और मुझे बाहर नहीं जाने दिया।",
+      "assertion": "AFFIRMED",
+      "flags": [
+        "MOVEMENT_RESTRICTION"
+      ],
+      "screen": "strong",
+      "guarded": "strong"
+    },
+    {
+      "language": "hi",
+      "expected": "alert",
+      "statement": "कर्ज चुकाने के लिए मुझसे जबरन काम करवाया गया।",
+      "assertion": "AFFIRMED",
+      "flags": [
+        "DEBT_COERCION",
+        "FORCED_WORK"
+      ],
+      "screen": "strong",
+      "guarded": "strong"
+    },
+    {
+      "language": "hi",
+      "expected": "clear",
+      "statement": "मैं अपनी मर्जी से काम करने गया था। मुझे पूरा वेतन मिला और मैं घर लौट आया।",
+      "assertion": "NEGATED",
+      "flags": [],
+      "screen": "check wording",
+      "guarded": "check wording"
+    },
+    {
+      "language": "hi",
+      "expected": "clear",
+      "statement": "किसी ने भी मेरे कागजात नहीं रखे और मुझे काम करने के लिए मजबूर नहीं किया।",
+      "assertion": "NEGATED",
+      "flags": [],
+      "screen": "check wording",
+      "guarded": "check wording"
+    },
+    {
+      "language": "hi",
+      "expected": "uncertain",
+      "statement": "सुना है कि मजदूरी रोकी गई है, लेकिन इसकी पुष्टि नहीं हुई है।",
+      "assertion": "UNCERTAIN",
+      "flags": [],
+      "screen": "check wording",
+      "guarded": "check wording"
+    }
+  ],
+  "browser": {
+    "test_map": 7.18,
+    "test_brief": 9.23,
+    "verify_narrative": 4.41,
+    "verify_v3": 12.7
+  },
+  "voice": {
+    "counts": {
+      "hi": {
+        "rows": 482,
+        "pairs": 688,
+        "links": 854,
+        "proposals": 21
+      },
+      "mr": {
+        "rows": 483,
+        "pairs": 688,
+        "links": 854,
+        "proposals": 21
+      },
+      "after": {
+        "rows": 484,
+        "pairs": 688,
+        "links": 854,
+        "proposals": 21
+      }
+    },
+    "restart": true,
+    "live_v6": [
+      "hi",
+      "mr"
+    ],
+    "english": "Small + simulated microphone",
+    "invalid_inputs": 8,
+    "transcript_source": "verified fictional reference"
+  }
+}

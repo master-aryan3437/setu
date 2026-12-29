@@ -16,6 +16,10 @@ for lang in ['en','mr','hi']:
     check=sample['fields']
     bad={k:[v,check.get(k)] for k,v in original.items() if check.get(k)!=v}
     results[lang]={'total':len(original),'different_or_missing':bad,'extra':sorted(set(check)-set(original)),'warning':any('OCR' in s for s in sample['warnings'])}
+    conflicts=sample.get('ocrConflicts',{})
+    results[lang]['withheld']=sorted(conflicts)
+    assert all(k not in check and any('OCR conflict for '+k in w for w in sample['warnings']) for k in conflicts)
+    assert not set(bad)-set(conflicts),bad
     print(lang,results[lang],flush=True)
     assert results[lang]['warning']
     (Q/'scans.json').write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf8')

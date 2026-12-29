@@ -36,27 +36,34 @@ def run(audio,lang,enhanced=False,robust_mode=False):
     folder=Path(__file__).resolve().parent/'models'/'medium'
     if not (folder/'model.bin').is_file():raise ValueError('Run download_medium.py before hybrid review.')
     indic=load(lang)
-    whisper=WhisperModel(str(folder),device='cpu',compute_type='int8',cpu_threads=4,local_files_only=True)
-    result=[]
+    # Finish all Indic passes before loading Whisper to limit peak memory.
+    readings=[]
     for a,b in chunks(audio):
         clip=audio[a:b]
         first=' '.join(s['text'] for s in transcribe(indic,clip,pad=True))
+        extra={}
+        if enhanced:
+            extra['unpadded']=' '.join(s['text'] for s in transcribe(indic,clip,pad=False))
+        if robust_mode:
+            from robust import clean
+            extra['filtered']=' '.join(s['text'] for s in transcribe(indic,clean(clip),pad=True))
+        readings.append((a,b,first,extra))
+    del indic
+    whisper=WhisperModel(str(folder),device='cpu',compute_type='int8',cpu_threads=4,local_files_only=True)
+    result=[]
+    for a,b,first,extra in readings:
+        clip=audio[a:b]
         segs,_=whisper.transcribe(clip,language=lang,task='transcribe',vad_filter=True,word_timestamps=True,
              condition_on_previous_text=False,**params(lang if lang=='mr' else None))
         second=' '.join(s.text.strip() for s in segs).strip()
         if not robust_mode and not first and not second and len(audio)==len(clip):raise ValueError('Neither model returned speech. Try a clearer clip.')
-        extra={}
-        if enhanced:
+        if robust_mode:
+            from robust import analyse
+            if not any((first,second,*extra.values())) and len(audio)==len(clip):raise ValueError('No speech detected.')
+            diff=analyse(first,second,extra['unpadded'],extra['filtered'])
+        elif enhanced:
             from natural_rules import evaluate
-            third=' '.join(s['text'] for s in transcribe(indic,clip,pad=False))
-            extra['unpadded']=third
-            if robust_mode:
-                from robust import analyse,clean
-                fourth=' '.join(s['text'] for s in transcribe(indic,clean(clip),pad=True))
-                if not any((first,second,third,fourth)) and len(audio)==len(clip):raise ValueError('No speech detected.')
-                extra['filtered']=fourth
-                diff=analyse(first,second,third,fourth)
-            else:diff=evaluate(first,second,third)
+            diff=evaluate(first,second,extra['unpadded'])
         else:diff=compare(first,second)
         result.append(annotate(dict(start=a/16000,end=b/16000,text=first,alternative=second,words=[],
                                      check=True,comparison=diff,**extra)))

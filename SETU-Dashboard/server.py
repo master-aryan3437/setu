@@ -36,7 +36,7 @@ def clean(data):
     person={k:field(k) for k in ['given','surname','relative','contact','mark']}
     person['home']=district('home')
     age=field('age',3)
-    if age and (not age.isdecimal() or not 18<=int(age)<=100):raise ValueError('Use a fictional adult aged 18â€“100.')
+    if age and (not age.isdecimal() or not 18<=int(age)<=100):raise ValueError('Use a fictional adult aged 18–100.')
     person['age']=int(age) if age else None
     inc={k:field(k) for k in ['date','agency','vehicle','pickup','worksite','sector','recruiter']}
     for k in ['origin','destination']:inc[k]=district(k)
@@ -58,7 +58,13 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('Content-Type',mime);self.send_header('Cache-Control','no-store')
         self.send_header('X-Content-Type-Options','nosniff')
         self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'")
-        self.send_header('Content-Length',str(len(b)));self.end_headers();self.wfile.write(b)
+        self.send_header('Content-Length',str(len(b)))
+        try:
+            self.end_headers()
+            self.wfile.write(b)
+        except ConnectionError:
+            # The browser left while local inference was running.
+            self.close_connection=True
     def do_GET(self):
         if self.headers.get('Host')!='127.0.0.1:'+str(port):return self.reply({},403)
         path=self.path.split('?')[0]
@@ -118,7 +124,7 @@ class Handler(BaseHTTPRequestHandler):
                 result=subprocess.run([sys.executable,str(P/'document.py'),kind,lang,'1' if body.get('force') else '0']+(['--review'] if v3 else []),input=b,capture_output=True,timeout=110,check=True)
                 report=json.loads(result.stdout)
                 if (v3 or body.get('narrative') is True) and 'error' not in report:
-                    if ready!='ready':return self.reply(dict(error='Wait for Live Â· local.'),503)
+                    if ready!='ready':return self.reply(dict(error='Wait for Live · local.'),503)
                     if not lock.acquire(False):return self.reply(dict(error='Analysis busy. Retry shortly.'),409)
                     try:
                         if v3:from fir3_live import enrich
@@ -129,6 +135,9 @@ class Handler(BaseHTTPRequestHandler):
                         traceback.print_exc()
                         return self.reply(dict(error='Narrative model failed. Check the SETU terminal.'),500)
                     finally:lock.release()
+                for key in report.get('ocrConflicts',{}):
+                    report['fields'].pop(key,None)
+                    report['sources'].pop(key,None)
                 return self.reply(report,400 if 'error' in report else 200)
             except Exception:return self.reply(dict(error='Unable to process file. Try a smaller, readable document under 5 MB.'),400)
             finally:reader.release()

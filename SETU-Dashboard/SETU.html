@@ -159,9 +159,9 @@ function uploadPanel(){
  if(!live)return '<div class="notice note">FIR upload is available in the live dashboard. Open Start SETU.cmd.</div>';
  return `<section class="stack" style="margin-bottom:18px">${bar('Import a fictional FIR',chip('Local processing','blue'))}
  <div class="pad"><p>Choose a single-person report. Review the source before replacing the form. Only submitted case details are saved.</p>
- <div class="formgrid"><label class="full">PDF, DOCX, UTF-8 TXT, PNG or JPG Â· 5 MB maximum Â· up to 8 PDF pages<input id="firFile" type="file" accept=".pdf,.txt,.docx,.jpg,.jpeg,.png"></label>
+ <div class="formgrid"><label class="full">PDF, DOCX, UTF-8 TXT, PNG or JPG · 5 MB maximum · up to 8 PDF pages<input id="firFile" type="file" accept=".pdf,.txt,.docx,.jpg,.jpeg,.png"></label>
  <label>Document language<select id="firLanguage"><option value="auto">Auto detect</option><option value="mr">Marathi</option><option value="hi">Hindi</option><option value="en">English</option></select></label>
- <label>Extraction engine<select id="firEngine"><option value="rules">V0.1 Â· Labelled form</option><option value="v3">V0.3 Â· Narrative + role review</option><option value="xlmr">V0.2 Â· Narrative (XLM-R)</option></select></label>
+ <label>Extraction engine<select id="firEngine"><option value="rules">V0.1 · Labelled form</option><option value="v3">V0.3 · Narrative + role review</option><option value="xlmr">V0.2 · Narrative (XLM-R)</option></select></label>
  <label class="tick"><input type="checkbox" id="forceOCR"> Force OCR for PDF</label></div>
  <label class="tick stack"><input type="checkbox" id="firSafe"> This file contains only fictional adult data.</label>
  <div class="row stack"><button type="button" id="readFir" class="primary" onclick="readFir()">Extract details</button><span role="status" id="firMessage"></span></div>
@@ -183,7 +183,7 @@ async function readFir(excerpt=null,voiceValid=null){
  const engine=$('firEngine').value,narrative=engine==='xlmr';
  $('complaint').dataset.pending='yes';$('fiction').checked=false;
  const controls=[trigger,$('firFile'),$('firLanguage'),$('forceOCR'),$('firSafe'),$('firEngine')];
- controls.forEach(x=>x.disabled=true);msg.textContent='Reading locallyâ€¦ Scanned pages take longer.';
+ controls.forEach(x=>x.disabled=true);msg.textContent='Reading locally… Scanned pages take longer.';
  try{
  const encoded=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result.split(',')[1]);r.onerror=reject;r.readAsDataURL(file)});
  const response=await fetch('/api/extract',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind,language,force,engine,narrative,synthetic:true,data:encoded})});
@@ -197,18 +197,18 @@ async function readFir(excerpt=null,voiceValid=null){
  const pairs=Object.entries(draft.fields);
  const unfamiliar=['agency','recruiter','worksite','vehicle','pickup'].filter(k=>draft.fields[k]&&!rows.some(r=>r.incident[k]===draft.fields[k]));
  if(unfamiliar.length)draft.warnings.unshift('No exact register match for '+unfamiliar.join(', ')+'. These may be new or misread. Verify each with the original.');
- msg.textContent=(voiceValid?'Voice Â· ':excerpt?'Excerpt only Â· ':'')+pairs.length+' suggested fields Â· '+({mr:'Marathi',hi:'Hindi',en:'English'})[draft.language];
+ msg.textContent=(voiceValid?'Voice · ':excerpt?'Excerpt only · ':'')+pairs.length+' suggested fields · '+({mr:'Marathi',hi:'Hindi',en:'English'})[draft.language];
  box.innerHTML=draft.warnings.map(w=>'<div class="notice note">'+esc(w)+'</div>').join('')+
- '<div class="grid equal stack"><section class="pad"><b>Source text</b><div style="max-height:365px;overflow:auto;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.8;margin-top:12px">'+draft.text.split(/\r?\n/).map((l,i)=>'<div><span class="muted">'+(i+1)+' Â· </span>'+esc(l)+'</div>').join('')+'</div></section><section class="pad"><b>Suggested values</b><div style="max-height:365px;overflow:auto;overflow-wrap:anywhere">'+pairs.map(([k,v])=>field(title(k)+' Â· L'+draft.sources[k],v)).join('')+'</div></section></div>'+
+ '<div class="grid equal stack"><section class="pad"><b>Source text</b><div style="max-height:365px;overflow:auto;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.8;margin-top:12px">'+draft.text.split(/\r?\n/).map((l,i)=>'<div><span class="muted">'+(i+1)+' · </span>'+esc(l)+'</div>').join('')+'</div></section><section class="pad"><b>Suggested values</b><div style="max-height:365px;overflow:auto;overflow-wrap:anywhere">'+pairs.map(([k,v])=>field(title(k)+' · L'+draft.sources[k],v)).join('')+'</div></section></div>'+
  (pairs.length?'<p>Check the subject, journey date and exact wording. Unrecognised fields will be empty. Applying replaces any current entries below.</p><button type="button" class="primary" id="applyFir">Apply to editable form</button>':'');
  if(draft.entities){
  const roles={caller:'Informant',subject:'Reported person',other:'Other / excluded',filed:'Filing date',district:'Reporting district',date:'Journey date'};
  const names=e=>roles[e.role]||title(e.role);
- box.insertAdjacentHTML('beforeend','<section class="stack pad"><b>'+esc(draft.version||'V0.2')+' Â· Proposed relationships</b><p>Check the wording and identities. Each row connects the reported person to one detail. Nothing here is a verified link.</p>'+
- (draft.edges.map(e=>field(draft.entities[e.source].value+' â†’ '+names(draft.entities[e.target]),draft.entities[e.target].value)).join('')||'<p>No relationship passed both checks.</p>')+
- '<details class="stack"><summary>Entity roles Â· '+draft.entities.length+' mentions</summary>'+draft.entities.map(e=>field(names(e)+' Â· L'+e.line,e.value)).join('')+'</details>'+
- (draft.previous?'<details class="stack"><summary>Compare V0.2 Â· '+Object.keys(draft.previous).length+' suggestions</summary>'+Object.entries(draft.previous).map(([k,v])=>field(title(k),v)).join('')+'</details>':'')+
- '<details class="stack"><summary>Compare V0.1 Â· '+Object.keys(draft.baseline).length+' form fields</summary>'+Object.entries(draft.baseline).map(([k,v])=>field(title(k),v)).join('')+'</details></section>');
+ box.insertAdjacentHTML('beforeend','<section class="stack pad"><b>'+esc(draft.version||'V0.2')+' · Proposed relationships</b><p>Check the wording and identities. Each row connects the reported person to one detail. Nothing here is a verified link.</p>'+
+ (draft.edges.map(e=>field(draft.entities[e.source].value+' → '+names(draft.entities[e.target]),draft.entities[e.target].value)).join('')||'<p>No relationship passed both checks.</p>')+
+ '<details class="stack"><summary>Entity roles · '+draft.entities.length+' mentions</summary>'+draft.entities.map(e=>field(names(e)+' · L'+e.line,e.value)).join('')+'</details>'+
+ (draft.previous?'<details class="stack"><summary>Compare V0.2 · '+Object.keys(draft.previous).length+' suggestions</summary>'+Object.entries(draft.previous).map(([k,v])=>field(title(k),v)).join('')+'</details>':'')+
+ '<details class="stack"><summary>Compare V0.1 · '+Object.keys(draft.baseline).length+' form fields</summary>'+Object.entries(draft.baseline).map(([k,v])=>field(title(k),v)).join('')+'</details></section>');
  }
  if(engine==='v3'&&!voiceValid){
  box.insertAdjacentHTML('beforeend','<details class="stack pad"><summary>Review one person or a shorter excerpt</summary><p>Select a complete passage below. Include denials and corrections. Check the whole report before using any result. Extract details above restores the full document.</p><textarea readonly id="sourcePassage" rows="6" style="width:100%"></textarea><button type="button" id="readSelection">Analyse selected passage</button></details>');
@@ -279,6 +279,26 @@ function voicePanel(){
  <p role="status" id="voiceInfo"></p><audio id="voiceAudio" controls style="width:100%;display:none"></audio><div id="voiceDraft"></div></div></section>`
 }
 let releaseVoice=()=>{};
+function invalidateVoiceApproval(){
+ const review=$('complaint')?.elements.voiceReviewed;
+ if(!review)return;
+ const warning='The recording or transcript changed. Verify and apply it again, or clear the imported form.';
+ review.checked=false;
+ review.setCustomValidity(warning);
+ $('fiction').checked=false;
+ $('progress').textContent=warning;
+ if(!$('clearVoiceFields')){
+   const button=document.createElement('button');button.type='button';button.id='clearVoiceFields';
+   button.textContent='Clear imported form';
+   button.onclick=e=>{
+     e.preventDefault();
+     if(busy)return;
+     $('complaint').reset();$('ocrVerify').remove();clearDraft();
+     $('progress').textContent='Form cleared. Review the new recording or enter details manually.';
+   };
+   $('ocrVerify').append(button);
+ }
+}
 function initVoice(){
  const panel=$('voicePanel');if(!panel)return;
  const engine=$('voiceEngine'),file=$('voiceFile'),lang=$('voiceLang'),consent=$('voiceConsent'),audio=$('voiceAudio'),draft=$('voiceDraft'),info=$('voiceInfo'),record=$('voiceRecord'),run=$('voiceRun');
@@ -286,7 +306,7 @@ function initVoice(){
  const invalidate=()=>{
    pendingRecording=null;revision++;draft.replaceChildren();info.textContent='';audio.ontimeupdate=null;
    if($('firPreview')?.dataset.voice){clearDraft();delete $('firPreview').dataset.voice}
-   const review=$('complaint')?.elements.voiceReviewed;if(review)review.checked=false;
+   invalidateVoiceApproval();
  };
  function stop(){
    clearInterval(timer);
@@ -428,7 +448,7 @@ function initVoice(){
      draft.insertAdjacentHTML('beforeend','<p>Replay each passage. IndicConformer uses clip intervals. Whisper also offers word playback with dotted underlines for lower confidence. Verify names, numbers, locations, wages and denials. Do not combine speakers or omit context.</p><label class="tick"><input type="checkbox" id="voiceVerified"> I verified the speaker, language, identifiers and allegations including negations.</label><button class="primary stack" type="button" id="voiceApply">Extract verified text · V0.3</button>');
      draft.oninput=e=>{
        if(e.target.id!=='voiceVerified')$('voiceVerified').checked=false;
-       const review=$('complaint')?.elements.voiceReviewed;if(review){review.checked=false;pendingRecording=null}
+       if($('complaint')?.elements.voiceReviewed){invalidateVoiceApproval();pendingRecording=null}
        if($('firPreview').dataset.voice){clearDraft();delete $('firPreview').dataset.voice}
      };
      $('voiceApply').onclick=async()=>{
@@ -442,7 +462,7 @@ function initVoice(){
        pendingRecording={text,clip,parts:result.segments.map((s,i)=>({start:s.start,end:s.end,time:stamp(s.start)+' – '+stamp(s.end),text:parts[i]}))};
        await readFir(text,()=>id===revision&&panel.isConnected&&!!$('firPreview').dataset.voice);
      };
-   }catch(e){if(id===revision)info.textContent=e.message}
+   }catch(e){if(id===revision)info.textContent=e instanceof TypeError?'Local connection interrupted. Keep the laptop awake, check the SETU server and retry transcription.':e.message}
    finally{run.disabled=record.disabled=false}
  };
 }

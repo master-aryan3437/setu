@@ -18,3 +18,4 @@ model_qint8_avx512_vnni.onnx
 .venv/
 /SETU-Voice-Engine/models/
 /SETU-Voice-Engine/natural/local/
+/.setuqa-v6/
