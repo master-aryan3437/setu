@@ -1,0 +1,118 @@
+{
+  "model": "qwen2.5vl:3b",
+  "image_metadata": {
+    "source_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\inputs\\images\\IMG_20230624_073607.jpg",
+    "filename": "IMG_20230624_073607.jpg",
+    "format": "jpg",
+    "sha256": "383857827a069649f0eac86b2116c98e55da5eeacc9310070ebecd17c11ca21d",
+    "original_dimensions": {
+      "width": 1920,
+      "height": 2560
+    },
+    "analyzed_dimensions": {
+      "width": 576,
+      "height": 768
+    },
+    "was_resized_for_inference": true,
+    "original_file_modified": false
+  },
+  "scene": {
+    "environment": "indoor",
+    "description": "two individuals standing in front of a building with pink walls and windows.",
+    "buildings_and_surroundings": [],
+    "roads_and_locations": [],
+    "vehicles": [],
+    "furniture_and_objects": [],
+    "evidence_category": "directly_visible",
+    "uncertainty_notes": null
+  },
+  "people": [
+    {
+      "description": "wearing a white shirt and carrying a backpack.",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null,
+      "person_label": "Person 1",
+      "apparent_age_range": null,
+      "clothing": null,
+      "clothing_colours": [],
+      "clothing_patterns": [],
+      "accessories": [],
+      "hairstyle": null,
+      "posture": null,
+      "activity": null
+    },
+    {
+      "description": "wearing a light-colored shirt with a pattern and a green vest.",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null,
+      "person_label": "Person 2",
+      "apparent_age_range": null,
+      "clothing": null,
+      "clothing_colours": [],
+      "clothing_patterns": [],
+      "accessories": [],
+      "hairstyle": null,
+      "posture": null,
+      "activity": null
+    }
+  ],
+  "objects": [
+    {
+      "description": "a building with pink walls and windows.",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null,
+      "name": "building",
+      "colour": "pink",
+      "shape": "rectangular",
+      "position": "behind the individuals",
+      "relationships": "in front of"
+    }
+  ],
+  "visible_text": [
+    {
+      "description": "vivo Y02 (badge)",
+      "evidence_category": "partially_visible",
+      "confidence": null,
+      "uncertainty_notes": "if blurry or partial, explain",
+      "text": "vivo Y02",
+      "source_type": "badge"
+    }
+  ],
+  "spatial_relationships": [
+    {
+      "description": "Person 1 standing next to Person 2",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null,
+      "subject": "Person 1",
+      "relation": "standing next to",
+      "target": "Person 2"
+    }
+  ],
+  "observable_activities": [
+    {
+      "description": "posing for a photo.",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null
+    }
+  ],
+  "uncertainties": [],
+  "limitations": [],
+  "runtime_metrics": {
+    "processing_time_sec": 88.076,
+    "client_backend": "ollama_python_sdk",
+    "execution_device": "gpu_cpu_hybrid",
+    "vram_mb": 1441.4,
+    "ram_mb": 1887.1,
+    "total_model_mb": 3328.5
+  },
+  "human_verification_required": true,
+  "human_verification_warning": "AI-generated visual descriptions (Qwen2.5-VL 3B / Florence-2) are assistive observations only and REQUIRE human verification before any investigative use. No identity, ethnicity, religion, or biometric matching is performed.",
+  "privacy_notice": "Processed locally via 127.0.0.1 Ollama endpoint. No external uploads, no raw personal image logging, and original evidence files remain unmodified.",
+  "analysis_status": "completed",
+  "timestamp": "2026-12-29T23:32:15+05:30"
+}

@@ -1,0 +1,21 @@
+# SETU Visual AI — YOLOv11 Detection Module Dependencies
+# Note: Do NOT blindly reinstall torch if a working CUDA-enabled PyTorch
+# build is already present in your environment.
+# Current verified local environment:
+#   torch 2.11.0+cu128 (CUDA 12.8, NVIDIA GeForce RTX 2050)
+#   ultralytics 8.4.164 | opencv-python 5.1.0 | pillow 12.3.0
+
+ultralytics
+opencv-python
+pillow
+streamlit
+transformers==4.49.0
+accelerate
+timm
+einops
+safetensors
+huggingface-hub<1.0
+# Optional Real-ESRGAN super-resolution backend (weights download separately
+# to models/realesrgan/RealESRGAN_x2plus.pth). Note: `pyiqa` is intentionally
+# omitted from this environment because it conflicts with transformers==4.49.0.
+spandrel

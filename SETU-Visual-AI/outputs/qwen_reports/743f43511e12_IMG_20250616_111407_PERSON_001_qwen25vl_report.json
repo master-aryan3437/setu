@@ -1,0 +1,77 @@
+{
+  "model": "qwen2.5vl:3b",
+  "image_metadata": {
+    "source_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\743f43511e12_IMG_20250616_111407_PERSON_001.jpg",
+    "filename": "743f43511e12_IMG_20250616_111407_PERSON_001.jpg",
+    "format": "jpg",
+    "sha256": "8c6a76b9ae2714a9f14d7e11fbcc9d6d7eb69f478fb72a40dafe14b4ee9070ef",
+    "original_dimensions": {
+      "width": 118,
+      "height": 375
+    },
+    "analyzed_dimensions": {
+      "width": 118,
+      "height": 375
+    },
+    "was_resized_for_inference": false,
+    "original_file_modified": false
+  },
+  "scene": {
+    "environment": "indoor",
+    "description": "a person standing with a neutral expression.",
+    "buildings_and_surroundings": [],
+    "roads_and_locations": [],
+    "vehicles": [],
+    "furniture_and_objects": [],
+    "evidence_category": "directly_visible",
+    "uncertainty_notes": null
+  },
+  "people": [
+    {
+      "description": "a person wearing a white t-shirt and dark pants.",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null,
+      "person_label": "Person 1",
+      "apparent_age_range": null,
+      "clothing": null,
+      "clothing_colours": [
+        "white",
+        "dark"
+      ],
+      "clothing_patterns": [],
+      "accessories": [
+        "watch on the left wrist"
+      ],
+      "hairstyle": "short",
+      "posture": "standing with hands by the sides.",
+      "activity": "posing for a photo."
+    }
+  ],
+  "objects": [],
+  "visible_text": [],
+  "spatial_relationships": [],
+  "observable_activities": [
+    {
+      "description": "posing for a photo.",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null
+    }
+  ],
+  "uncertainties": [],
+  "limitations": [],
+  "runtime_metrics": {
+    "processing_time_sec": 152.443,
+    "client_backend": "http_loopback",
+    "execution_device": "gpu_cpu_hybrid",
+    "vram_mb": 1441.4,
+    "ram_mb": 1887.1,
+    "total_model_mb": 3328.5
+  },
+  "human_verification_required": true,
+  "human_verification_warning": "AI-generated visual descriptions (Qwen2.5-VL 3B / Florence-2) are assistive observations only and REQUIRE human verification before any investigative use. No identity, ethnicity, religion, or biometric matching is performed.",
+  "privacy_notice": "Processed locally via 127.0.0.1 Ollama endpoint. No external uploads, no raw personal image logging, and original evidence files remain unmodified.",
+  "analysis_status": "completed",
+  "timestamp": "2026-12-29T23:58:05+05:30"
+}

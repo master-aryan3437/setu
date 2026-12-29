@@ -1,0 +1,56 @@
+{
+  "original_image_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\IMG_20230624_073607_PERSON_002.jpg",
+  "original_image_sha256": "e2fae8f61edb7095f726df1144f51b468a93c9f13da887ac068426c575c7e577",
+  "image_dimensions": {
+    "width": 946,
+    "height": 1587,
+    "resolution_status": "high_resolution",
+    "low_resolution": false
+  },
+  "processing_timestamp": "2026-12-29T21:57:37+05:30",
+  "sharpness": {
+    "laplacian_variance": 136.72,
+    "tenengrad_energy": 2592.57,
+    "edge_density": 0.03117,
+    "status": "moderate_sharpness",
+    "interpretation": "Laplacian variance=136.7 (moderate sharpness). Sharpness scores are content- and resolution-dependent and are not identity evidence."
+  },
+  "blur": {
+    "blur_detected": false,
+    "blur_type": "slightly_soft",
+    "laplacian_variance": 136.72,
+    "fft_high_freq_ratio": 0.6286,
+    "gradient_anisotropy": 1.628,
+    "likely_motion_blur": false,
+    "note": "Blur indicators depend on scene texture and smooth backgrounds; they do not automatically disqualify a photograph."
+  },
+  "lighting": {
+    "mean_brightness": 188.47,
+    "contrast_std": 55.53,
+    "dynamic_range_p5_p95": 166.0,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.1166,
+    "exposure_status": "adequate",
+    "needs_correction": false
+  },
+  "noise": {
+    "estimated_noise_sigma": 1.274,
+    "noise_level": "low",
+    "jpeg_blockiness_ratio": 1.091,
+    "compression_artifacts_suspected": false,
+    "needs_denoising": false
+  },
+  "iqa_metrics": {
+    "available": false,
+    "device": "cuda:0",
+    "scores": {},
+    "note": "pyiqa is not installed in this environment; OpenCV metrics remain active."
+  },
+  "overall_interpretation": "Targeted optional review notes: Blur check reported 'slightly soft'. Quality metrics are informational and never automatically reject evidence.",
+  "recommended_enhancements": [
+    "opencv_mild_sharpen"
+  ],
+  "further_analysis_appropriate": true,
+  "modified": false,
+  "disclaimer": "Quality scores are metric-specific indicators, not accuracy percentages or identity evidence. Original photographs are always preserved unmodified."
+}

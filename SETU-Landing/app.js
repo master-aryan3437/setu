@@ -585,6 +585,184 @@
       $('photoPreviewWrap').hidden = false;
     });
 
+    // SETU Visual AI Bridge (http://127.0.0.1:8502) for Missing & Sighting modals
+    const AI_API = 'http://127.0.0.1:8502';
+    async function checkAiBridgeHealth(badgeIds) {
+      try {
+        const res = await fetch(`${AI_API}/api/health`);
+        const info = await res.json();
+        const qTxt = info.qwen_ready ? 'Qwen2.5-VL Ready' : 'Qwen2.5-VL Offline';
+        badgeIds.forEach((id) => {
+          const el = $(id);
+          if (!el) return;
+          el.classList.remove('offline');
+          el.textContent = `SETU Visual AI Online · YOLOv11 + Florence-2 + ${qTxt}`;
+        });
+        return info;
+      } catch (_) {
+        badgeIds.forEach((id) => {
+          const el = $(id);
+          if (!el) return;
+          el.classList.add('offline');
+          el.textContent = 'SETU Visual AI Bridge Offline (Manual Entry Active)';
+        });
+        return null;
+      }
+    }
+    checkAiBridgeHealth(['missingAiBridgeBadge', 'sightingAiBridgeBadge']);
+
+    function initVisualAiModal(prefix, statementId, markInputSelector) {
+      const manualBtn = $(`${prefix}ModeManual`);
+      const aiBtn = $(`${prefix}ModeAi`);
+      const panel = $(`${prefix}AiPanel`);
+      const fileInput = $(`${prefix}AiPhoto`);
+      const modelSelect = $(`${prefix}AiModel`);
+      const selectRow = $(`${prefix}AiSelectRow`);
+      const personSelect = $(`${prefix}AiPersonSelect`);
+      const personChips = $(`${prefix}AiPersonChips`);
+      const analyzeBtn = $(`${prefix}AiAnalyzeBtn`);
+      const visualGrid = $(`${prefix}AiVisualGrid`);
+      const annotatedImg = $(`${prefix}AiAnnotatedImg`);
+      const detectNote = $(`${prefix}AiDetectNote`);
+      const cropCard = $(`${prefix}AiCropCard`);
+      const cropImg = $(`${prefix}AiCropImg`);
+      const cropNote = $(`${prefix}AiCropNote`);
+      const profileGrid = $(`${prefix}AiProfileGrid`);
+      const msgEl = $(`${prefix}AiMsg`);
+      if (!manualBtn || !aiBtn || !panel) return;
+
+      let activeSessionId = null;
+
+      manualBtn.addEventListener('click', () => {
+        manualBtn.classList.add('active');
+        aiBtn.classList.remove('active');
+        panel.hidden = true;
+      });
+
+      aiBtn.addEventListener('click', () => {
+        aiBtn.classList.add('active');
+        manualBtn.classList.remove('active');
+        panel.hidden = false;
+        checkAiBridgeHealth([`${prefix}AiBridgeBadge`]);
+      });
+
+      fileInput.addEventListener('change', async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        msgEl.textContent = 'Running YOLOv11 person detection on uploaded photo…';
+        selectRow.hidden = true;
+        cropCard.hidden = true;
+        profileGrid.hidden = true;
+
+        const reader = new FileReader();
+        reader.onload = async () => {
+          try {
+            const res = await fetch(`${AI_API}/api/detect`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ filename: file.name, image_base64: reader.result }),
+            });
+            const data = await res.json();
+            if (!res.ok || !data.ok) throw new Error(data.error || 'Detection failed');
+            activeSessionId = data.session_id;
+            annotatedImg.src = data.annotated_image_data_url;
+            visualGrid.hidden = false;
+            detectNote.textContent = `YOLOv11 detected ${data.total_people_detected} person(s). Select the target person above.`;
+
+            personSelect.innerHTML = '';
+            if (personChips) personChips.innerHTML = '';
+            if (!data.people || data.people.length === 0) {
+              msgEl.textContent = 'No humans were detected by YOLOv11 in this photo. Please switch to Manual Entry or try another photo.';
+              return;
+            }
+            data.people.forEach((p, i) => {
+              const labelTxt = `Person ${i + 1} (${(p.confidence * 100).toFixed(1)}%)`;
+              const opt = document.createElement('option');
+              opt.value = p.person_id;
+              opt.textContent = `Person ${i + 1} (${p.person_id} · conf ${(p.confidence * 100).toFixed(1)}%)`;
+              personSelect.appendChild(opt);
+              if (personChips) {
+                const chip = document.createElement('button');
+                chip.type = 'button';
+                chip.className = 'ai-person-chip' + (i === 0 ? ' active' : '');
+                chip.textContent = labelTxt;
+                chip.addEventListener('click', () => {
+                  personSelect.value = p.person_id;
+                  personChips.querySelectorAll('.ai-person-chip').forEach((c) => c.classList.remove('active'));
+                  chip.classList.add('active');
+                });
+                personChips.appendChild(chip);
+              }
+            });
+            personSelect.addEventListener('change', () => {
+              if (!personChips) return;
+              const idx = personSelect.selectedIndex;
+              personChips.querySelectorAll('.ai-person-chip').forEach((c, ci) => c.classList.toggle('active', ci === idx));
+            });
+            selectRow.hidden = false;
+            msgEl.textContent = 'Select which human in the photo to profile, choose an AI model, and click Extract Visual Profile & Auto-Fill.';
+          } catch (err) {
+            msgEl.textContent = `Could not reach SETU Visual AI Bridge (http://127.0.0.1:8502): ${err.message}`;
+          }
+        };
+        reader.readAsDataURL(file);
+      });
+
+      analyzeBtn.addEventListener('click', async () => {
+        if (!activeSessionId || !personSelect.value) return;
+        const chosenModel = modelSelect.value;
+        analyzeBtn.disabled = true;
+        msgEl.textContent = `Extracting visual profile for ${personSelect.value} using ${chosenModel}…`;
+        try {
+          const res = await fetch(`${AI_API}/api/analyze`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              session_id: activeSessionId,
+              person_id: personSelect.value,
+              model_choice: chosenModel,
+            }),
+          });
+          const data = await res.json();
+          if (!res.ok || !data.ok) throw new Error(data.error || 'Analysis failed');
+
+          annotatedImg.src = data.highlighted_image_data_url;
+          cropImg.src = data.selected_crop_data_url;
+          cropCard.hidden = false;
+          cropNote.textContent = `Selected: ${data.person_id} (${data.elapsed_sec}s)`;
+
+          const auto = data.auto_fill || {};
+          const stmtEl = $(statementId);
+          if (stmtEl && auto.statement_summary) {
+            stmtEl.value = auto.statement_summary;
+          }
+          if (markInputSelector) {
+            const markEl = document.querySelector(markInputSelector);
+            if (markEl && auto.distinguishing_mark) {
+              markEl.value = auto.distinguishing_mark;
+            }
+          }
+
+          const prof = auto.structured_profile || {};
+          const entries = Object.entries(prof);
+          if (entries.length) {
+            profileGrid.innerHTML = entries
+              .map(([k, v]) => `<div class="ai-profile-item"><strong>${esc(k)}</strong>${esc(v)}</div>`)
+              .join('');
+            profileGrid.hidden = false;
+          }
+          msgEl.textContent = `Auto-filled profile for ${data.person_id} in ${data.elapsed_sec}s. Please review and edit the statement below before submitting.`;
+        } catch (err) {
+          msgEl.textContent = `Profile extraction failed: ${err.message}`;
+        } finally {
+          analyzeBtn.disabled = false;
+        }
+      });
+    }
+
+    initVisualAiModal('missing', 'missingStatement', '#missingForm input[name="mark"]');
+    initVisualAiModal('sighting', 'sightingStatement', null);
+
     // Missing Person form submission
     $('missingForm').addEventListener('submit', (e) => {
       e.preventDefault();

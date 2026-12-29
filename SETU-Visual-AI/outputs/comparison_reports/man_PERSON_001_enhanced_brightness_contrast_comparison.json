@@ -1,0 +1,65 @@
+{
+  "original_image_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\man_PERSON_001.jpg",
+  "original_image_sha256": "3fb118809100cd1fd31bb0a7ce295215cf1fedb01e860746630d5997bc9972f2",
+  "enhanced_image_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\enhanced_images\\man_PERSON_001_enhanced_brightness_contrast.jpg",
+  "processing_operations": [
+    "opencv_brightness_contrast"
+  ],
+  "processing_timestamp": "2026-12-29T22:22:27+05:30",
+  "quality_deltas": {
+    "laplacian_variance_delta": 1969.16,
+    "mean_brightness_delta": 9.39,
+    "contrast_std_delta": -5.21,
+    "noise_sigma_delta": 1.939,
+    "dimensions_before": "242x615",
+    "dimensions_after": "242x615"
+  },
+  "florence_comparison": {
+    "original_general_description": "A man is taking a picture of himself. He is holding a cell phone in his hand. He has a brown hat on his head, sunglasses on his eyes, a brown leather jacket, blue jeans, and a black belt with a white buckle on it. He also has a large bag in his left hand.",
+    "enhanced_general_description": "A man is taking a picture of himself. He is holding a cell phone in his hand. He has a brown hat on his head and sunglasses on his eyes. He also has a leather jacket on with a black belt around his waist. His jeans are blue and he has a white bag in his left hand.",
+    "consistent_attributes": {
+      "accessories.bag": "bag, handbag",
+      "accessories.glasses": "sunglasses, glasses",
+      "accessories.hat": "hat",
+      "accessories.jewellery": "ring, bracelet",
+      "accessories.other": "belt",
+      "clothing.lower_body_type": "jeans, trousers",
+      "clothing.upper_body_type": "jacket",
+      "other_observable_features.distinguishing_details": "Visible text: ITU",
+      "posture.objects_being_carried": "bag, handbag, cell phone"
+    },
+    "original_only_attributes": {
+      "posture.pose": "walking"
+    },
+    "changed_attributes": {
+      "clothing.primary_colour": {
+        "original": "brown",
+        "enhanced": "black"
+      }
+    },
+    "enhanced_only_potentially_artificial": {
+      "clothing.distinctive_details": "belt"
+    },
+    "still_uncertain_attributes": [
+      "accessories.backpack",
+      "accessories.watch",
+      "clothing.footwear",
+      "clothing.patterns_and_designs",
+      "clothing.secondary_colour",
+      "clothing.sleeve_characteristics",
+      "clothing.style",
+      "hair.approximate_length",
+      "hair.colour",
+      "hair.hairstyle",
+      "other_observable_features.facial_hair",
+      "other_observable_features.other_appearance_details",
+      "posture.body_orientation"
+    ],
+    "caution": "Attributes appearing ONLY in the enhanced image must NEVER be treated as verified original observations without human inspection of the source photo."
+  },
+  "version_attribution": {
+    "original_evidence_file": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\man_PERSON_001.jpg",
+    "enhanced_preview_file": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\enhanced_images\\man_PERSON_001_enhanced_brightness_contrast.jpg"
+  },
+  "evidence_warning": "Enhanced images are derived visual aids and MUST NOT replace original evidence. Observations appearing solely in enhanced versions require independent verification."
+}

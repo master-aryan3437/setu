@@ -1,0 +1,342 @@
+{
+  "source_image_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\743f43511e12_IMG_20250616_111407_PERSON_001.jpg",
+  "source_image_sha256": "8c6a76b9ae2714a9f14d7e11fbcc9d6d7eb69f478fb72a40dafe14b4ee9070ef",
+  "timestamp": "2026-12-29T23:58:11+05:30",
+  "human_verification_required": true,
+  "human_verification_warning": "AI-generated visual descriptions (Qwen2.5-VL 3B / Florence-2) are assistive observations only and REQUIRE human verification before any investigative use. No identity, ethnicity, religion, or biometric matching is performed.",
+  "conclusion_policy": "Neutral comparison only — neither model is automatically declared superior.",
+  "side_by_side": {
+    "scene_descriptions": {
+      "qwen25vl": "a person standing with a neutral expression.",
+      "qwen_environment": "indoor",
+      "florence2": "A man is standing outside on a sunny day. He is wearing a black cap, glasses, a white t-shirt and dark blue jeans. He has a black watch on his wrist and he is smiling."
+    },
+    "person_descriptions": {
+      "qwen25vl": [
+        "a person wearing a white t-shirt and dark pants."
+      ],
+      "florence2": [
+        "upper_body_type: t-shirt, shirt",
+        "lower_body_type: jeans, pants, trousers",
+        "footwear: footwear",
+        "accessory.glasses: glasses",
+        "accessory.watch: watch",
+        "accessory.hat: cap, hat"
+      ]
+    },
+    "object_descriptions": {
+      "qwen25vl": [],
+      "florence2_carried_objects": null
+    },
+    "colour_descriptions": {
+      "qwen25vl": [
+        "dark",
+        "white"
+      ],
+      "florence2": [
+        "white"
+      ]
+    },
+    "visible_text": {
+      "qwen25vl": [],
+      "florence2_ocr_snippet": "Visible text: W"
+    },
+    "spatial_relationships": {
+      "qwen25vl": [],
+      "florence2": []
+    }
+  },
+  "missing_observations": {
+    "missing_in_qwen25vl": [
+      "objects"
+    ],
+    "missing_in_florence2": []
+  },
+  "potential_hallucinations_or_uncorroborated": {
+    "note": "Observations reported by only one model or flagged uncertain should be verified by a human reviewer.",
+    "qwen_uncertainties": [],
+    "florence_uncertain_fields_count": 15
+  },
+  "observations_requiring_human_review": [
+    "Colour descriptions differ: Qwen=['dark', 'white'] vs Florence-2=['white'].",
+    "Visible text/OCR readings require manual verification against the original photograph."
+  ],
+  "performance": {
+    "qwen25vl": {
+      "processing_time_sec": 152.561,
+      "execution_device": "gpu_cpu_hybrid",
+      "vram_mb": 1441.4,
+      "ram_mb": 1887.1
+    },
+    "florence2": {
+      "processing_time_sec": 5.605,
+      "device": "cuda:0",
+      "peak_vram_mb": 720.4
+    }
+  },
+  "qwen_report": {
+    "model": "qwen2.5vl:3b",
+    "image_metadata": {
+      "source_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\743f43511e12_IMG_20250616_111407_PERSON_001.jpg",
+      "filename": "743f43511e12_IMG_20250616_111407_PERSON_001.jpg",
+      "format": "jpg",
+      "sha256": "8c6a76b9ae2714a9f14d7e11fbcc9d6d7eb69f478fb72a40dafe14b4ee9070ef",
+      "original_dimensions": {
+        "width": 118,
+        "height": 375
+      },
+      "analyzed_dimensions": {
+        "width": 118,
+        "height": 375
+      },
+      "was_resized_for_inference": false,
+      "original_file_modified": false
+    },
+    "scene": {
+      "environment": "indoor",
+      "description": "a person standing with a neutral expression.",
+      "buildings_and_surroundings": [],
+      "roads_and_locations": [],
+      "vehicles": [],
+      "furniture_and_objects": [],
+      "evidence_category": "directly_visible",
+      "uncertainty_notes": null
+    },
+    "people": [
+      {
+        "description": "a person wearing a white t-shirt and dark pants.",
+        "evidence_category": "directly_visible",
+        "confidence": null,
+        "uncertainty_notes": null,
+        "person_label": "Person 1",
+        "apparent_age_range": null,
+        "clothing": null,
+        "clothing_colours": [
+          "white",
+          "dark"
+        ],
+        "clothing_patterns": [],
+        "accessories": [
+          "watch on the left wrist"
+        ],
+        "hairstyle": "short",
+        "posture": "standing with hands by the sides.",
+        "activity": "posing for a photo."
+      }
+    ],
+    "objects": [],
+    "visible_text": [],
+    "spatial_relationships": [],
+    "observable_activities": [
+      {
+        "description": "posing for a photo.",
+        "evidence_category": "directly_visible",
+        "confidence": null,
+        "uncertainty_notes": null
+      }
+    ],
+    "uncertainties": [],
+    "limitations": [],
+    "runtime_metrics": {
+      "processing_time_sec": 152.443,
+      "client_backend": "http_loopback",
+      "execution_device": "gpu_cpu_hybrid",
+      "vram_mb": 1441.4,
+      "ram_mb": 1887.1,
+      "total_model_mb": 3328.5
+    },
+    "human_verification_required": true,
+    "human_verification_warning": "AI-generated visual descriptions (Qwen2.5-VL 3B / Florence-2) are assistive observations only and REQUIRE human verification before any investigative use. No identity, ethnicity, religion, or biometric matching is performed.",
+    "privacy_notice": "Processed locally via 127.0.0.1 Ollama endpoint. No external uploads, no raw personal image logging, and original evidence files remain unmodified.",
+    "analysis_status": "completed",
+    "timestamp": "2026-12-29T23:58:05+05:30",
+    "report_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\qwen_reports\\743f43511e12_IMG_20250616_111407_PERSON_001_qwen25vl_report.json"
+  },
+  "florence_report": {
+    "image_id": "743f43511e12_IMG_20250616_111407_PERSON_001.jpg",
+    "person_id": "PERSON_001",
+    "source_crop": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\743f43511e12_IMG_20250616_111407_PERSON_001.jpg",
+    "model": {
+      "name": "Florence-2",
+      "checkpoint": "microsoft/Florence-2-base-ft"
+    },
+    "general_description": "A man is standing outside on a sunny day. He is wearing a black cap, glasses, a white t-shirt and dark blue jeans. He has a black watch on his wrist and he is smiling.",
+    "clothing": {
+      "upper_body_type": {
+        "value": "t-shirt, shirt",
+        "confidence": null,
+        "visibility": "clearly_visible"
+      },
+      "style": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "primary_colour": {
+        "value": "white",
+        "confidence": null,
+        "visibility": "clearly_visible"
+      },
+      "secondary_colour": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "patterns_and_designs": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "sleeve_characteristics": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "lower_body_type": {
+        "value": "jeans, pants, trousers",
+        "confidence": null,
+        "visibility": "partially_visible"
+      },
+      "footwear": {
+        "value": "footwear",
+        "confidence": null,
+        "visibility": "partially_visible"
+      },
+      "distinctive_details": {
+        "value": "Readable text: W",
+        "confidence": null,
+        "visibility": "partially_visible"
+      }
+    },
+    "hair": {
+      "colour": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "hairstyle": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "approximate_length": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      }
+    },
+    "accessories": {
+      "glasses": {
+        "value": "glasses",
+        "confidence": null,
+        "visibility": "clearly_visible"
+      },
+      "watch": {
+        "value": "watch",
+        "confidence": null,
+        "visibility": "clearly_visible"
+      },
+      "backpack": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "bag": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "hat": {
+        "value": "cap, hat",
+        "confidence": null,
+        "visibility": "clearly_visible"
+      },
+      "jewellery": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "other": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      }
+    },
+    "posture": {
+      "pose": {
+        "value": "standing",
+        "confidence": null,
+        "visibility": "partially_visible"
+      },
+      "body_orientation": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "objects_being_carried": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      }
+    },
+    "other_observable_features": {
+      "facial_hair": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "distinguishing_details": {
+        "value": "Visible text: W",
+        "confidence": null,
+        "visibility": "partially_visible"
+      },
+      "other_appearance_details": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      }
+    },
+    "image_quality": {
+      "visibility": "full_body (upper, lower clothing, and footwear described)",
+      "blur": "slightly soft (sharpness score 104.8)",
+      "lighting": "adequate (mean brightness 114.7/255)",
+      "crop_dimensions": {
+        "width": 118,
+        "height": 375
+      },
+      "limitations": [
+        "Low crop resolution (118x375 px) limits small-detail extraction"
+      ]
+    },
+    "uncertain_or_unobservable_attributes": [
+      "clothing.style",
+      "clothing.secondary_colour",
+      "clothing.patterns_and_designs",
+      "clothing.sleeve_characteristics",
+      "hair.colour",
+      "hair.hairstyle",
+      "hair.approximate_length",
+      "accessories.backpack",
+      "accessories.bag",
+      "accessories.jewellery",
+      "accessories.other",
+      "posture.body_orientation",
+      "posture.objects_being_carried",
+      "other_observable_features.facial_hair",
+      "other_observable_features.other_appearance_details"
+    ],
+    "analysis_status": "completed",
+    "short_caption": "A man in a white shirt and black pants.",
+    "tasks_executed": [
+      "<MORE_DETAILED_CAPTION>",
+      "<CAPTION>",
+      "<DENSE_REGION_CAPTION>",
+      "<OD>",
+      "<OCR>"
+    ],
+    "device": "cuda:0",
+    "peak_vram_mb": 720.4,
+    "raw_output_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\florence_raw_outputs\\743f43511e12_IMG_20250616_111407_PERSON_001_PERSON_001_florence_v31_raw.json",
+    "report_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\attribute_reports\\743f43511e12_IMG_20250616_111407_PERSON_001_PERSON_001_attributes_v31.json"
+  }
+}

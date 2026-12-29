@@ -1,0 +1,320 @@
+{
+  "source_image_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\IMG_20231208_101915_PERSON_001.jpg",
+  "source_image_sha256": "4458811294b25d9037bb530ee8c1ca1188134bbd3e3b447be3ecec7c3b3e607d",
+  "timestamp": "2026-12-29T22:54:25+05:30",
+  "human_verification_required": true,
+  "human_verification_warning": "AI-generated visual descriptions (Qwen2.5-VL 3B / Florence-2) are assistive observations only and REQUIRE human verification before any investigative use. No identity, ethnicity, religion, or biometric matching is performed.",
+  "conclusion_policy": "Neutral comparison only — neither model is automatically declared superior.",
+  "side_by_side": {
+    "scene_descriptions": {
+      "qwen25vl": "{\n  \"scene\": {\n    \"environment\": \"indoor\",\n    \"description\": \"A person is holding a piece of cake and smiling.\",\n    \"buildings_and_surroundings\": [],\n    \"roads_and_locations\": [],\n    \"vehicles\": [],\n    \"furniture_and_objects\": [],\n    \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n    \"uncertainty_notes\": null\n  },\n  \"people\": [\n    {\n      \"person_label\": \"Person 1\",\n      \"description\": \"A person wearing a blue uniform with 'ANSEC H.R. SERVICES LTD.' on the chest and shoulder, holding a piece of cake.\",\n      \"apparent_age_range\": null,\n      \"clothing\": \"\",\n      \"clothing_colours\": [],\n      \"clothing_patterns\": [],\n      \"accessories\": [\"lanyard\", \"ID card\"],\n      \"hairstyle\": \"\",\n      \"posture\": \"standing\",\n      \"activity\": \"holding a piece of cake and smiling\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": null\n    }\n  ],\n  \"objects\": [\n    {\n      \"name\": \"cake\",\n      \"description\": \"a piece of cake with white frosting and chocolate shavings.\",\n      \"colour\": \"white, brown\",\n      \"shape\": \"round\",\n      \"position\": \"in the person's hand\",\n      \"relationships\": [\"held by Person 1\"],\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": null\n    }\n  ],\n  \"visible_text\": [\n    {\n      \"text\": \"ANSEC H.R. SERVICES LTD.\",\n      \"source_type\": \"badge\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": \"partially visible\"\n    },\n    {\n      \"text\": \"ANSEC\",\n      \"source_type\": \"label\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": \"partially visible\"\n    }\n  ],\n  \"spatial_relationships\": [\n    {\n      \"subject\": \"Person 1\",\n      \"relation\": \"holding a piece of cake\",\n      \"object\": \"cake\",\n      \"description\": \"\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain",
+      "qwen_environment": "unknown",
+      "florence2": "A man is wearing a blue uniform. He is holding a small cake in his hand. There is a window behind the man."
+    },
+    "person_descriptions": {
+      "qwen25vl": [],
+      "florence2": [
+        "upper_body_type: uniform",
+        "accessory.hat: hat"
+      ]
+    },
+    "object_descriptions": {
+      "qwen25vl": [],
+      "florence2_carried_objects": "small cake"
+    },
+    "colour_descriptions": {
+      "qwen25vl": [],
+      "florence2": [
+        "blue"
+      ]
+    },
+    "visible_text": {
+      "qwen25vl": [],
+      "florence2_ocr_snippet": "Visible text: ANSECTogetherDECEMBER12 12 13 14 15 16 17 18 19 20 21 22 23 2425 26 27 28 29 30 31AnSECunder TheAbstractof GrayAnSEC1948H.R. SERVICES LTD.AN…"
+    },
+    "spatial_relationships": {
+      "qwen25vl": [],
+      "florence2": []
+    }
+  },
+  "missing_observations": {
+    "missing_in_qwen25vl": [
+      "people",
+      "objects"
+    ],
+    "missing_in_florence2": []
+  },
+  "potential_hallucinations_or_uncorroborated": {
+    "note": "Observations reported by only one model or flagged uncertain should be verified by a human reviewer.",
+    "qwen_uncertainties": [
+      "Structured JSON parsing failed; raw response placed in scene.description for human review."
+    ],
+    "florence_uncertain_fields_count": 19
+  },
+  "observations_requiring_human_review": [
+    "Colour descriptions differ: Qwen=['none'] vs Florence-2=['blue'].",
+    "Visible text/OCR readings require manual verification against the original photograph.",
+    "Qwen2.5-VL flagged 1 uncertain observation(s)."
+  ],
+  "performance": {
+    "qwen25vl": {
+      "processing_time_sec": 92.284,
+      "execution_device": "gpu_cpu_hybrid",
+      "vram_mb": 1441.4,
+      "ram_mb": 1887.1
+    },
+    "florence2": {
+      "processing_time_sec": 23.149,
+      "device": "cuda:0",
+      "peak_vram_mb": 619.9
+    }
+  },
+  "qwen_report": {
+    "model": "qwen2.5vl:3b",
+    "image_metadata": {
+      "source_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\IMG_20231208_101915_PERSON_001.jpg",
+      "filename": "IMG_20231208_101915_PERSON_001.jpg",
+      "format": "jpg",
+      "sha256": "4458811294b25d9037bb530ee8c1ca1188134bbd3e3b447be3ecec7c3b3e607d",
+      "original_dimensions": {
+        "width": 1510,
+        "height": 1644
+      },
+      "analyzed_dimensions": {
+        "width": 705,
+        "height": 768
+      },
+      "was_resized_for_inference": true,
+      "original_file_modified": false
+    },
+    "scene": {
+      "environment": "unknown",
+      "description": "{\n  \"scene\": {\n    \"environment\": \"indoor\",\n    \"description\": \"A person is holding a piece of cake and smiling.\",\n    \"buildings_and_surroundings\": [],\n    \"roads_and_locations\": [],\n    \"vehicles\": [],\n    \"furniture_and_objects\": [],\n    \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n    \"uncertainty_notes\": null\n  },\n  \"people\": [\n    {\n      \"person_label\": \"Person 1\",\n      \"description\": \"A person wearing a blue uniform with 'ANSEC H.R. SERVICES LTD.' on the chest and shoulder, holding a piece of cake.\",\n      \"apparent_age_range\": null,\n      \"clothing\": \"\",\n      \"clothing_colours\": [],\n      \"clothing_patterns\": [],\n      \"accessories\": [\"lanyard\", \"ID card\"],\n      \"hairstyle\": \"\",\n      \"posture\": \"standing\",\n      \"activity\": \"holding a piece of cake and smiling\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": null\n    }\n  ],\n  \"objects\": [\n    {\n      \"name\": \"cake\",\n      \"description\": \"a piece of cake with white frosting and chocolate shavings.\",\n      \"colour\": \"white, brown\",\n      \"shape\": \"round\",\n      \"position\": \"in the person's hand\",\n      \"relationships\": [\"held by Person 1\"],\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": null\n    }\n  ],\n  \"visible_text\": [\n    {\n      \"text\": \"ANSEC H.R. SERVICES LTD.\",\n      \"source_type\": \"badge\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": \"partially visible\"\n    },\n    {\n      \"text\": \"ANSEC\",\n      \"source_type\": \"label\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": \"partially visible\"\n    }\n  ],\n  \"spatial_relationships\": [\n    {\n      \"subject\": \"Person 1\",\n      \"relation\": \"holding a piece of cake\",\n      \"object\": \"cake\",\n      \"description\": \"\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain",
+      "buildings_and_surroundings": [],
+      "roads_and_locations": [],
+      "vehicles": [],
+      "furniture_and_objects": [],
+      "evidence_category": "uncertain_interpretation",
+      "uncertainty_notes": "Model did not return valid JSON; raw text preserved without fabricating structured fields."
+    },
+    "people": [],
+    "objects": [],
+    "visible_text": [],
+    "spatial_relationships": [],
+    "observable_activities": [],
+    "uncertainties": [
+      {
+        "description": "Structured JSON parsing failed; raw response placed in scene.description for human review.",
+        "evidence_category": "uncertain_interpretation",
+        "confidence": null,
+        "uncertainty_notes": "Non-JSON response from vision-language model."
+      }
+    ],
+    "limitations": [],
+    "runtime_metrics": {
+      "processing_time_sec": 92.025,
+      "client_backend": "http_loopback",
+      "execution_device": "gpu_cpu_hybrid",
+      "vram_mb": 1441.4,
+      "ram_mb": 1887.1,
+      "total_model_mb": 3328.5
+    },
+    "human_verification_required": true,
+    "human_verification_warning": "AI-generated visual descriptions (Qwen2.5-VL 3B / Florence-2) are assistive observations only and REQUIRE human verification before any investigative use. No identity, ethnicity, religion, or biometric matching is performed.",
+    "privacy_notice": "Processed locally via 127.0.0.1 Ollama endpoint. No external uploads, no raw personal image logging, and original evidence files remain unmodified.",
+    "analysis_status": "completed_unstructured_fallback",
+    "timestamp": "2026-12-29T22:54:02+05:30",
+    "report_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\qwen_reports\\IMG_20231208_101915_PERSON_001_qwen25vl_report.json"
+  },
+  "florence_report": {
+    "image_id": "IMG_20231208_101915_PERSON_001.jpg",
+    "person_id": "PERSON_001",
+    "source_crop": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\IMG_20231208_101915_PERSON_001.jpg",
+    "model": {
+      "name": "Florence-2",
+      "checkpoint": "microsoft/Florence-2-base-ft"
+    },
+    "general_description": "A man is wearing a blue uniform. He is holding a small cake in his hand. There is a window behind the man.",
+    "clothing": {
+      "upper_body_type": {
+        "value": "uniform",
+        "confidence": null,
+        "visibility": "clearly_visible"
+      },
+      "style": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "primary_colour": {
+        "value": "blue",
+        "confidence": null,
+        "visibility": "clearly_visible"
+      },
+      "secondary_colour": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "patterns_and_designs": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "sleeve_characteristics": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "lower_body_type": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "footwear": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "distinctive_details": {
+        "value": "Readable text: ANSECTogetherDECEMBER12 12 13 14 15 16 17 18 19 20 21 22 23 2425 26 27 28 29 30 31AnSECunder TheAbstractof GrayAnSEC1948H.R. SERVICES LTD.AN…",
+        "confidence": null,
+        "visibility": "clearly_visible"
+      }
+    },
+    "hair": {
+      "colour": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "hairstyle": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "approximate_length": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      }
+    },
+    "accessories": {
+      "glasses": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "watch": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "backpack": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "bag": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "hat": {
+        "value": "hat",
+        "confidence": null,
+        "visibility": "clearly_visible"
+      },
+      "jewellery": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "other": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      }
+    },
+    "posture": {
+      "pose": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "body_orientation": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "objects_being_carried": {
+        "value": "small cake",
+        "confidence": null,
+        "visibility": "partially_visible"
+      }
+    },
+    "other_observable_features": {
+      "facial_hair": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      },
+      "distinguishing_details": {
+        "value": "Visible text: ANSECTogetherDECEMBER12 12 13 14 15 16 17 18 19 20 21 22 23 2425 26 27 28 29 30 31AnSECunder TheAbstractof GrayAnSEC1948H.R. SERVICES LTD.AN…",
+        "confidence": null,
+        "visibility": "clearly_visible"
+      },
+      "other_appearance_details": {
+        "value": null,
+        "confidence": null,
+        "visibility": "not_visible"
+      }
+    },
+    "image_quality": {
+      "visibility": "partial (upper body visible; lower body and footwear not visible/described)",
+      "blur": "clear (sharpness score 302.5)",
+      "lighting": "adequate (mean brightness 142.0/255)",
+      "crop_dimensions": {
+        "width": 1510,
+        "height": 1644
+      },
+      "limitations": [
+        "Lower-body clothing and footwear are not clearly visible or not described"
+      ]
+    },
+    "uncertain_or_unobservable_attributes": [
+      "clothing.style",
+      "clothing.secondary_colour",
+      "clothing.patterns_and_designs",
+      "clothing.sleeve_characteristics",
+      "clothing.lower_body_type",
+      "clothing.footwear",
+      "hair.colour",
+      "hair.hairstyle",
+      "hair.approximate_length",
+      "accessories.glasses",
+      "accessories.watch",
+      "accessories.backpack",
+      "accessories.bag",
+      "accessories.jewellery",
+      "accessories.other",
+      "posture.pose",
+      "posture.body_orientation",
+      "other_observable_features.facial_hair",
+      "other_observable_features.other_appearance_details"
+    ],
+    "analysis_status": "completed",
+    "short_caption": "A man in an Ansec uniform holding a cake.",
+    "tasks_executed": [
+      "<MORE_DETAILED_CAPTION>",
+      "<CAPTION>",
+      "<DENSE_REGION_CAPTION>",
+      "<OD>",
+      "<OCR>"
+    ],
+    "device": "cuda:0",
+    "peak_vram_mb": 619.9,
+    "raw_output_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\florence_raw_outputs\\IMG_20231208_101915_PERSON_001_PERSON_001_florence_v31_raw_20261229_225425.json",
+    "report_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\attribute_reports\\IMG_20231208_101915_PERSON_001_PERSON_001_attributes_v31_20261229_225425.json"
+  }
+}

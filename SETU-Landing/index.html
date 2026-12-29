@@ -689,12 +689,22 @@
         <button type="button" class="modal-close" data-close aria-label="Close">×</button>
       </div>
       <div class="modal-body">
+        <div class="gov-form-banner">
+          <span><span class="gov-form-badge">Form MP-01</span> Government of Maharashtra · Missing Person Intake &amp; Visual Profile Desk</span>
+          <span id="missingAiBridgeBadge" class="ai-status-pill">Checking SETU Visual AI…</span>
+        </div>
+        <div class="gov-stepper">
+          <div class="gov-step"><span class="gov-step-num">1</span> Case &amp; Location</div>
+          <div class="gov-step accent"><span class="gov-step-num">2</span> Manual or AI Photo Profile</div>
+          <div class="gov-step"><span class="gov-step-num">3</span> Review &amp; Submit</div>
+        </div>
         <div class="preset-row">
           <span data-i18n="loadSample">Try a SETU example case:</span>
           <button type="button" class="btn-chip" id="loadPuneBtn">Load Pune Example (EN)</button>
           <button type="button" class="btn-chip" id="loadNandedBtn">Load Nanded Example (MR)</button>
         </div>
         <form id="missingForm" class="form-grid">
+          <div class="gov-section-title">Section A · Official Case &amp; Location Details</div>
           <label>Reporting District *
             <select name="district" id="mDistrict" required></select>
           </label>
@@ -735,8 +745,55 @@
           <label>Agency / Contractor Token
             <input type="text" name="agency" maxlength="60" placeholder="e.g. AG-..." />
           </label>
+          <div class="gov-section-title">Section B · Description &amp; Visual Profile Entry</div>
+          <div class="full mode-switch" role="group" aria-label="Description entry mode">
+            <button type="button" class="mode-btn active" id="missingModeManual">
+              Option 1 · Manual Description Entry
+              <small>Type physical appearance, clothing, and circumstances directly</small>
+            </button>
+            <button type="button" class="mode-btn ai-mode" id="missingModeAi">
+              Option 2 · Auto-Fill via SETU AI <span class="mode-pill">Smart AI</span>
+              <small>Upload photo → Tap missing person → Auto-fill profile</small>
+            </button>
+          </div>
+          <div class="ai-assist-panel" id="missingAiPanel" hidden>
+            <div class="ai-controls-row">
+              <label>Select AI Analysis Model
+                <select id="missingAiModel">
+                  <option value="florence2">Florence-2 (Fast Clothing &amp; Attributes, ~22s)</option>
+                  <option value="qwen25vl">Qwen2.5-VL 3B (Detailed Scene, Text &amp; Context, ~90s)</option>
+                  <option value="both">Both Models (Sequential Cross-Check)</option>
+                </select>
+              </label>
+              <label class="ai-upload-box">Upload Photograph (JPG / PNG / WEBP)
+                <input type="file" accept=".jpg,.jpeg,.png,.webp,image/*" id="missingAiPhoto" />
+              </label>
+            </div>
+            <div class="ai-controls-row" id="missingAiSelectRow" hidden>
+              <div>
+                <strong style="font-size:12px;color:#0b2d6b;">Tap Missing Human Detected in Photo (YOLOv11):</strong>
+                <div class="ai-person-chips" id="missingAiPersonChips"></div>
+                <select id="missingAiPersonSelect" style="margin-top:6px;"></select>
+              </div>
+              <div style="display:flex;align-items:flex-end;">
+                <button type="button" class="btn-primary" id="missingAiAnalyzeBtn" style="width:100%;">Extract Visual Profile &amp; Auto-Fill</button>
+              </div>
+            </div>
+            <div class="ai-visual-grid" id="missingAiVisualGrid" hidden>
+              <div class="ai-preview-card">
+                <img id="missingAiAnnotatedImg" alt="YOLOv11 detected people" />
+                <small id="missingAiDetectNote">Detected people numbered by YOLOv11.</small>
+              </div>
+              <div class="ai-preview-card" id="missingAiCropCard" hidden>
+                <img id="missingAiCropImg" alt="Selected missing person crop" />
+                <small id="missingAiCropNote">Selected person crop.</small>
+              </div>
+            </div>
+            <div class="ai-profile-grid" id="missingAiProfileGrid" hidden></div>
+            <div class="ai-msg-banner" id="missingAiMsg">Choose an AI model and upload a photograph to detect people automatically.</div>
+          </div>
           <label class="full">Statement / Circumstances *
-            <textarea name="statement" rows="3" required maxlength="1200" placeholder="Describe when/where the person was last seen or any statement received."></textarea>
+            <textarea name="statement" id="missingStatement" rows="4" required maxlength="1200" placeholder="Describe when/where the person was last seen, clothing, accessories, or any statement received."></textarea>
           </label>
           <label class="full checkbox-row">
             <input type="checkbox" required name="confirmed" />
@@ -763,10 +820,20 @@
         <button type="button" class="modal-close" data-close aria-label="Close">×</button>
       </div>
       <div class="modal-body">
+        <div class="gov-form-banner">
+          <span><span class="gov-form-badge">Form SG-01</span> Government of Maharashtra · Citizen Sighting &amp; Visual Verification</span>
+          <span id="sightingAiBridgeBadge" class="ai-status-pill">Checking SETU Visual AI…</span>
+        </div>
+        <div class="gov-stepper">
+          <div class="gov-step"><span class="gov-step-num">1</span> Sighting Location</div>
+          <div class="gov-step accent"><span class="gov-step-num">2</span> Manual or AI Photo Profile</div>
+          <div class="gov-step"><span class="gov-step-num">3</span> Review &amp; Submit</div>
+        </div>
         <div class="alert-strip">
           <strong>Immediate danger?</strong> Call <a href="tel:112">112</a> now. Do not follow or confront anyone.
         </div>
         <form id="sightingForm" class="form-grid">
+          <div class="gov-section-title">Section A · Sighting Location &amp; Time</div>
           <label>District Observed *
             <select name="district" id="sDistrict" required></select>
           </label>
@@ -789,8 +856,55 @@
             <img id="photoPreview" alt="Selected sighting photo preview" />
             <small>Preview stays in this tab only — never uploaded to any server.</small>
           </div>
+          <div class="gov-section-title">Section B · Visual Description &amp; Profile Entry</div>
+          <div class="full mode-switch" role="group" aria-label="Sighting description mode">
+            <button type="button" class="mode-btn active" id="sightingModeManual">
+              Option 1 · Manual Description Entry
+              <small>Enter clothing, bag markings, and observations manually</small>
+            </button>
+            <button type="button" class="mode-btn ai-mode" id="sightingModeAi">
+              Option 2 · Auto-Fill via SETU AI <span class="mode-pill">Smart AI</span>
+              <small>Upload photo → Tap sighted person → Auto-fill profile</small>
+            </button>
+          </div>
+          <div class="ai-assist-panel" id="sightingAiPanel" hidden>
+            <div class="ai-controls-row">
+              <label>Select AI Analysis Model
+                <select id="sightingAiModel">
+                  <option value="florence2">Florence-2 (Fast Clothing &amp; Attributes, ~22s)</option>
+                  <option value="qwen25vl">Qwen2.5-VL 3B (Detailed Scene, Text &amp; Context, ~90s)</option>
+                  <option value="both">Both Models (Sequential Cross-Check)</option>
+                </select>
+              </label>
+              <label class="ai-upload-box">Upload Sighting Photo (JPG / PNG / WEBP)
+                <input type="file" accept=".jpg,.jpeg,.png,.webp,image/*" id="sightingAiPhoto" />
+              </label>
+            </div>
+            <div class="ai-controls-row" id="sightingAiSelectRow" hidden>
+              <div>
+                <strong style="font-size:12px;color:#0b2d6b;">Tap Sighted Human Detected in Photo (YOLOv11):</strong>
+                <div class="ai-person-chips" id="sightingAiPersonChips"></div>
+                <select id="sightingAiPersonSelect" style="margin-top:6px;"></select>
+              </div>
+              <div style="display:flex;align-items:flex-end;">
+                <button type="button" class="btn-orange" id="sightingAiAnalyzeBtn" style="width:100%;">Extract Visual Profile &amp; Auto-Fill</button>
+              </div>
+            </div>
+            <div class="ai-visual-grid" id="sightingAiVisualGrid" hidden>
+              <div class="ai-preview-card">
+                <img id="sightingAiAnnotatedImg" alt="YOLOv11 detected people" />
+                <small id="sightingAiDetectNote">Detected people numbered by YOLOv11.</small>
+              </div>
+              <div class="ai-preview-card" id="sightingAiCropCard" hidden>
+                <img id="sightingAiCropImg" alt="Selected sighted person crop" />
+                <small id="sightingAiCropNote">Selected person crop.</small>
+              </div>
+            </div>
+            <div class="ai-profile-grid" id="sightingAiProfileGrid" hidden></div>
+            <div class="ai-msg-banner" id="sightingAiMsg">Choose an AI model and upload a photograph to detect people automatically.</div>
+          </div>
           <label class="full">Description &amp; Observations *
-            <textarea name="statement" rows="3" required maxlength="1200" placeholder="Clothing, bag markings, companions, or request for help observed…"></textarea>
+            <textarea name="statement" id="sightingStatement" rows="4" required maxlength="1200" placeholder="Clothing, bag markings, companions, or request for help observed…"></textarea>
           </label>
           <label class="full checkbox-row">
             <input type="checkbox" name="privacyOnly" />

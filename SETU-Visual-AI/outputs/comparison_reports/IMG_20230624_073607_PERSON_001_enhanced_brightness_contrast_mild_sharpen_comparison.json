@@ -1,0 +1,68 @@
+{
+  "original_image_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\IMG_20230624_073607_PERSON_001.jpg",
+  "original_image_sha256": "8c0e764183c075ed794884285085fb7255f64207852181b3ef2a96fee41ca042",
+  "enhanced_image_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\enhanced_images\\IMG_20230624_073607_PERSON_001_enhanced_brightness_contrast_mild_sharpen.jpg",
+  "processing_operations": [
+    "opencv_brightness_contrast",
+    "opencv_mild_sharpen"
+  ],
+  "processing_timestamp": "2026-12-29T21:39:57+05:30",
+  "quality_deltas": {
+    "laplacian_variance_delta": 950.3,
+    "mean_brightness_delta": -13.28,
+    "contrast_std_delta": 3.87,
+    "noise_sigma_delta": 2.76,
+    "dimensions_before": "1032x1832",
+    "dimensions_after": "1032x1832"
+  },
+  "florence_comparison": {
+    "original_general_description": "A boy is standing outside on a sunny day. He is wearing a short sleeve white shirt with blue designs on it. The boy has short dark colored hair. He has brown eyes and a brown mustache. Part of a red rug can be seen on the ground behind the boy.",
+    "enhanced_general_description": "A man is standing outside on a sunny day. He is wearing a white shirt with black dots on it. The man has dark brown hair and brown eyes. He has a brown shirt under his shirt.",
+    "consistent_attributes": {
+      "clothing.primary_colour": "white",
+      "clothing.upper_body_type": "shirt",
+      "other_observable_features.other_appearance_details": "brown eyes",
+      "posture.pose": "standing"
+    },
+    "original_only_attributes": {
+      "clothing.patterns_and_designs": "designs",
+      "clothing.sleeve_characteristics": "short sleeve",
+      "hair.approximate_length": "short",
+      "other_observable_features.facial_hair": "brown mustache"
+    },
+    "changed_attributes": {
+      "clothing.secondary_colour": {
+        "original": "blue",
+        "enhanced": "black"
+      },
+      "hair.colour": {
+        "original": "dark colored",
+        "enhanced": "brown, dark"
+      }
+    },
+    "enhanced_only_potentially_artificial": {},
+    "still_uncertain_attributes": [
+      "accessories.backpack",
+      "accessories.bag",
+      "accessories.glasses",
+      "accessories.hat",
+      "accessories.jewellery",
+      "accessories.other",
+      "accessories.watch",
+      "clothing.distinctive_details",
+      "clothing.footwear",
+      "clothing.lower_body_type",
+      "clothing.style",
+      "hair.hairstyle",
+      "other_observable_features.distinguishing_details",
+      "posture.body_orientation",
+      "posture.objects_being_carried"
+    ],
+    "caution": "Attributes appearing ONLY in the enhanced image must NEVER be treated as verified original observations without human inspection of the source photo."
+  },
+  "version_attribution": {
+    "original_evidence_file": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\IMG_20230624_073607_PERSON_001.jpg",
+    "enhanced_preview_file": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\enhanced_images\\IMG_20230624_073607_PERSON_001_enhanced_brightness_contrast_mild_sharpen.jpg"
+  },
+  "evidence_warning": "Enhanced images are derived visual aids and MUST NOT replace original evidence. Observations appearing solely in enhanced versions require independent verification."
+}

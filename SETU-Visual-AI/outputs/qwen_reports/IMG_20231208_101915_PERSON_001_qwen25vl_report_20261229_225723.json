@@ -1,0 +1,123 @@
+{
+  "model": "qwen2.5vl:3b",
+  "image_metadata": {
+    "source_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\IMG_20231208_101915_PERSON_001.jpg",
+    "filename": "IMG_20231208_101915_PERSON_001.jpg",
+    "format": "jpg",
+    "sha256": "4458811294b25d9037bb530ee8c1ca1188134bbd3e3b447be3ecec7c3b3e607d",
+    "original_dimensions": {
+      "width": 1510,
+      "height": 1644
+    },
+    "analyzed_dimensions": {
+      "width": 705,
+      "height": 768
+    },
+    "was_resized_for_inference": true,
+    "original_file_modified": false
+  },
+  "scene": {
+    "environment": "indoor",
+    "description": "a person wearing a blue uniform with 'ANSEC H.R. SERVICES LTD.' on the chest and shoulder patches.",
+    "buildings_and_surroundings": [],
+    "roads_and_locations": [],
+    "vehicles": [],
+    "furniture_and_objects": [],
+    "evidence_category": "directly_visible",
+    "uncertainty_notes": null
+  },
+  "people": [
+    {
+      "description": "a person wearing a blue uniform with 'ANSEC H.R. SERVICES LTD.' on the chest and shoulder patches.",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null,
+      "person_label": "Person 1",
+      "apparent_age_range": null,
+      "clothing": null,
+      "clothing_colours": [],
+      "clothing_patterns": [],
+      "accessories": [
+        "lanyard",
+        "badge"
+      ],
+      "hairstyle": null,
+      "posture": "standing",
+      "activity": "holding a piece of cake"
+    }
+  ],
+  "objects": [
+    {
+      "description": "a piece of cake with white frosting and chocolate shavings.",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null,
+      "name": "cake",
+      "colour": "['white', 'chocolate']",
+      "shape": "square",
+      "position": "in Person 1's hand",
+      "relationships": null
+    }
+  ],
+  "visible_text": [
+    {
+      "description": "ANSEC H.R. SERVICES LTD. (badge)",
+      "evidence_category": "partially_visible",
+      "confidence": null,
+      "uncertainty_notes": "if blurry or partial, explain",
+      "text": "ANSEC H.R. SERVICES LTD.",
+      "source_type": "badge"
+    },
+    {
+      "description": "ANSEC (badge)",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": "Vision-language reading; verify against original pixels.",
+      "text": "ANSEC",
+      "source_type": "badge"
+    }
+  ],
+  "spatial_relationships": [
+    {
+      "description": "Person 1 holding cake",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null,
+      "subject": "Person 1",
+      "relation": "holding",
+      "target": "cake"
+    },
+    {
+      "description": "Person 1 wearing uniform",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null,
+      "subject": "Person 1",
+      "relation": "wearing",
+      "target": "uniform"
+    }
+  ],
+  "observable_activities": [
+    {
+      "description": "holding a piece of cake",
+      "evidence_category": "directly_visible",
+      "confidence": null,
+      "uncertainty_notes": null
+    }
+  ],
+  "uncertainties": [],
+  "limitations": [],
+  "runtime_metrics": {
+    "processing_time_sec": 93.612,
+    "client_backend": "http_loopback",
+    "execution_device": "gpu_cpu_hybrid",
+    "vram_mb": 1441.4,
+    "ram_mb": 1887.1,
+    "total_model_mb": 3328.5
+  },
+  "human_verification_required": true,
+  "human_verification_warning": "AI-generated visual descriptions (Qwen2.5-VL 3B / Florence-2) are assistive observations only and REQUIRE human verification before any investigative use. No identity, ethnicity, religion, or biometric matching is performed.",
+  "privacy_notice": "Processed locally via 127.0.0.1 Ollama endpoint. No external uploads, no raw personal image logging, and original evidence files remain unmodified.",
+  "analysis_status": "completed",
+  "timestamp": "2026-12-29T22:57:23+05:30"
+}

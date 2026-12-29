@@ -1,0 +1,56 @@
+{
+  "model": "qwen2.5vl:3b",
+  "image_metadata": {
+    "source_path": "C:\\Users\\aryan\\OneDrive\\Desktop\\setu\\SETU-Visual-AI\\outputs\\person_crops\\IMG_20231208_101915_PERSON_001.jpg",
+    "filename": "IMG_20231208_101915_PERSON_001.jpg",
+    "format": "jpg",
+    "sha256": "4458811294b25d9037bb530ee8c1ca1188134bbd3e3b447be3ecec7c3b3e607d",
+    "original_dimensions": {
+      "width": 1510,
+      "height": 1644
+    },
+    "analyzed_dimensions": {
+      "width": 705,
+      "height": 768
+    },
+    "was_resized_for_inference": true,
+    "original_file_modified": false
+  },
+  "scene": {
+    "environment": "unknown",
+    "description": "{\n  \"scene\": {\n    \"environment\": \"indoor\",\n    \"description\": \"A person is holding a piece of cake and smiling.\",\n    \"buildings_and_surroundings\": [],\n    \"roads_and_locations\": [],\n    \"vehicles\": [],\n    \"furniture_and_objects\": [],\n    \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n    \"uncertainty_notes\": null\n  },\n  \"people\": [\n    {\n      \"person_label\": \"Person 1\",\n      \"description\": \"A person wearing a blue uniform with 'ANSEC H.R. SERVICES LTD.' on the chest and shoulder, holding a piece of cake.\",\n      \"apparent_age_range\": null,\n      \"clothing\": \"\",\n      \"clothing_colours\": [],\n      \"clothing_patterns\": [],\n      \"accessories\": [\"lanyard\", \"ID card\"],\n      \"hairstyle\": \"\",\n      \"posture\": \"standing\",\n      \"activity\": \"holding a piece of cake and smiling\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": null\n    }\n  ],\n  \"objects\": [\n    {\n      \"name\": \"cake\",\n      \"description\": \"a piece of cake with white frosting and chocolate shavings.\",\n      \"colour\": \"white, brown\",\n      \"shape\": \"round\",\n      \"position\": \"in the person's hand\",\n      \"relationships\": [\"held by Person 1\"],\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": null\n    }\n  ],\n  \"visible_text\": [\n    {\n      \"text\": \"ANSEC H.R. SERVICES LTD.\",\n      \"source_type\": \"badge\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": \"partially visible\"\n    },\n    {\n      \"text\": \"ANSEC\",\n      \"source_type\": \"label\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain_interpretation\",\n      \"uncertainty_notes\": \"partially visible\"\n    }\n  ],\n  \"spatial_relationships\": [\n    {\n      \"subject\": \"Person 1\",\n      \"relation\": \"holding a piece of cake\",\n      \"object\": \"cake\",\n      \"description\": \"\",\n      \"evidence_category\": \"directly_visible | partially_visible | uncertain",
+    "buildings_and_surroundings": [],
+    "roads_and_locations": [],
+    "vehicles": [],
+    "furniture_and_objects": [],
+    "evidence_category": "uncertain_interpretation",
+    "uncertainty_notes": "Model did not return valid JSON; raw text preserved without fabricating structured fields."
+  },
+  "people": [],
+  "objects": [],
+  "visible_text": [],
+  "spatial_relationships": [],
+  "observable_activities": [],
+  "uncertainties": [
+    {
+      "description": "Structured JSON parsing failed; raw response placed in scene.description for human review.",
+      "evidence_category": "uncertain_interpretation",
+      "confidence": null,
+      "uncertainty_notes": "Non-JSON response from vision-language model."
+    }
+  ],
+  "limitations": [],
+  "runtime_metrics": {
+    "processing_time_sec": 92.025,
+    "client_backend": "http_loopback",
+    "execution_device": "gpu_cpu_hybrid",
+    "vram_mb": 1441.4,
+    "ram_mb": 1887.1,
+    "total_model_mb": 3328.5
+  },
+  "human_verification_required": true,
+  "human_verification_warning": "AI-generated visual descriptions (Qwen2.5-VL 3B / Florence-2) are assistive observations only and REQUIRE human verification before any investigative use. No identity, ethnicity, religion, or biometric matching is performed.",
+  "privacy_notice": "Processed locally via 127.0.0.1 Ollama endpoint. No external uploads, no raw personal image logging, and original evidence files remain unmodified.",
+  "analysis_status": "completed_unstructured_fallback",
+  "timestamp": "2026-12-29T22:54:02+05:30"
+}
